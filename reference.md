@@ -1,6 +1,6 @@
 # Reference
 ## Account v2
-<details><summary><code>client.account_v2.<a href="src/drakula_trade/account_v2/client.py">account_get_wallets</a>() -> WalletsResponse</code></summary>
+<details><summary><code>client.account_v2.<a href="src/opendex/account_v2/client.py">account_get_wallets</a>() -> WalletsResponse</code></summary>
 <dl>
 <dd>
 
@@ -13,9 +13,9 @@
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -48,7 +48,7 @@ client.account_v2.account_get_wallets()
 </dl>
 </details>
 
-<details><summary><code>client.account_v2.<a href="src/drakula_trade/account_v2/client.py">account_update_wallet_selected</a>(...)</code></summary>
+<details><summary><code>client.account_v2.<a href="src/opendex/account_v2/client.py">account_update_wallet_selected</a>(...)</code></summary>
 <dl>
 <dd>
 
@@ -61,9 +61,9 @@ client.account_v2.account_get_wallets()
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -125,7 +125,7 @@ client.account_v2.account_update_wallet_selected(
 </details>
 
 ## Autobuy v2
-<details><summary><code>client.autobuy_v2.<a href="src/drakula_trade/autobuy_v2/client.py">autobuy_list_bots</a>() -> typing.List[AutobuyBotResponse]</code></summary>
+<details><summary><code>client.autobuy_v2.<a href="src/opendex/autobuy_v2/client.py">autobuy_list_bots</a>() -> typing.List[AutobuyBotResponse]</code></summary>
 <dl>
 <dd>
 
@@ -138,9 +138,9 @@ client.account_v2.account_update_wallet_selected(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -173,7 +173,7 @@ client.autobuy_v2.autobuy_list_bots()
 </dl>
 </details>
 
-<details><summary><code>client.autobuy_v2.<a href="src/drakula_trade/autobuy_v2/client.py">autobuy_create_bot</a>(...) -> IdResponse</code></summary>
+<details><summary><code>client.autobuy_v2.<a href="src/opendex/autobuy_v2/client.py">autobuy_create_bot</a>(...) -> IdResponse</code></summary>
 <dl>
 <dd>
 
@@ -186,9 +186,9 @@ client.autobuy_v2.autobuy_list_bots()
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi, CreateChainConfig, SwapAmountType_Native, PrioritySettings, V2PositionRequest, V2SellTargetType_Multiple
+from opendex import OpenDexApi, CreateChainConfig, SwapAmountType_Native, PrioritySettings, V2PositionRequest, V2SellTargetType_Multiple
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -281,7 +281,7 @@ client.autobuy_v2.autobuy_create_bot(
 </dl>
 </details>
 
-<details><summary><code>client.autobuy_v2.<a href="src/drakula_trade/autobuy_v2/client.py">autobuy_get_bot</a>(...) -> AutobuyBotResponse</code></summary>
+<details><summary><code>client.autobuy_v2.<a href="src/opendex/autobuy_v2/client.py">autobuy_get_bot</a>(...) -> AutobuyBotResponse</code></summary>
 <dl>
 <dd>
 
@@ -294,9 +294,9 @@ client.autobuy_v2.autobuy_create_bot(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -339,7 +339,7 @@ client.autobuy_v2.autobuy_get_bot(
 </dl>
 </details>
 
-<details><summary><code>client.autobuy_v2.<a href="src/drakula_trade/autobuy_v2/client.py">autobuy_delete_bot</a>(...) -> IdResponse</code></summary>
+<details><summary><code>client.autobuy_v2.<a href="src/opendex/autobuy_v2/client.py">autobuy_delete_bot</a>(...) -> IdResponse</code></summary>
 <dl>
 <dd>
 
@@ -352,9 +352,9 @@ client.autobuy_v2.autobuy_get_bot(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -397,7 +397,7 @@ client.autobuy_v2.autobuy_delete_bot(
 </dl>
 </details>
 
-<details><summary><code>client.autobuy_v2.<a href="src/drakula_trade/autobuy_v2/client.py">autobuy_update_chain_config</a>(...) -> IdResponse</code></summary>
+<details><summary><code>client.autobuy_v2.<a href="src/opendex/autobuy_v2/client.py">autobuy_update_chain_config</a>(...) -> IdResponse</code></summary>
 <dl>
 <dd>
 
@@ -410,9 +410,9 @@ client.autobuy_v2.autobuy_delete_bot(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -488,7 +488,7 @@ client.autobuy_v2.autobuy_update_chain_config(
 </dl>
 </details>
 
-<details><summary><code>client.autobuy_v2.<a href="src/drakula_trade/autobuy_v2/client.py">autobuy_update_position</a>(...) -> IdResponse</code></summary>
+<details><summary><code>client.autobuy_v2.<a href="src/opendex/autobuy_v2/client.py">autobuy_update_position</a>(...) -> IdResponse</code></summary>
 <dl>
 <dd>
 
@@ -501,9 +501,9 @@ client.autobuy_v2.autobuy_update_chain_config(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -554,7 +554,7 @@ client.autobuy_v2.autobuy_update_position(
 </dl>
 </details>
 
-<details><summary><code>client.autobuy_v2.<a href="src/drakula_trade/autobuy_v2/client.py">autobuy_get_bot_stats</a>(...) -> AutobuyBotDetailedStatsResponse</code></summary>
+<details><summary><code>client.autobuy_v2.<a href="src/opendex/autobuy_v2/client.py">autobuy_get_bot_stats</a>(...) -> AutobuyBotDetailedStatsResponse</code></summary>
 <dl>
 <dd>
 
@@ -567,9 +567,9 @@ client.autobuy_v2.autobuy_update_position(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -612,7 +612,7 @@ client.autobuy_v2.autobuy_get_bot_stats(
 </dl>
 </details>
 
-<details><summary><code>client.autobuy_v2.<a href="src/drakula_trade/autobuy_v2/client.py">autobuy_update_bot_status</a>(...) -> IdResponse</code></summary>
+<details><summary><code>client.autobuy_v2.<a href="src/opendex/autobuy_v2/client.py">autobuy_update_bot_status</a>(...) -> IdResponse</code></summary>
 <dl>
 <dd>
 
@@ -625,9 +625,9 @@ client.autobuy_v2.autobuy_get_bot_stats(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -679,7 +679,7 @@ client.autobuy_v2.autobuy_update_bot_status(
 </dl>
 </details>
 
-<details><summary><code>client.autobuy_v2.<a href="src/drakula_trade/autobuy_v2/client.py">autobuy_update_stop_loss</a>(...) -> IdResponse</code></summary>
+<details><summary><code>client.autobuy_v2.<a href="src/opendex/autobuy_v2/client.py">autobuy_update_stop_loss</a>(...) -> IdResponse</code></summary>
 <dl>
 <dd>
 
@@ -692,9 +692,9 @@ client.autobuy_v2.autobuy_update_bot_status(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -745,7 +745,7 @@ client.autobuy_v2.autobuy_update_stop_loss(
 </dl>
 </details>
 
-<details><summary><code>client.autobuy_v2.<a href="src/drakula_trade/autobuy_v2/client.py">autobuy_add_target</a>(...) -> IdResponse</code></summary>
+<details><summary><code>client.autobuy_v2.<a href="src/opendex/autobuy_v2/client.py">autobuy_add_target</a>(...) -> IdResponse</code></summary>
 <dl>
 <dd>
 
@@ -758,9 +758,9 @@ client.autobuy_v2.autobuy_update_stop_loss(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi, V2SellTargetType_Multiple
+from opendex import OpenDexApi, V2SellTargetType_Multiple
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -815,7 +815,7 @@ client.autobuy_v2.autobuy_add_target(
 </dl>
 </details>
 
-<details><summary><code>client.autobuy_v2.<a href="src/drakula_trade/autobuy_v2/client.py">autobuy_delete_target</a>(...) -> IdResponse</code></summary>
+<details><summary><code>client.autobuy_v2.<a href="src/opendex/autobuy_v2/client.py">autobuy_delete_target</a>(...) -> IdResponse</code></summary>
 <dl>
 <dd>
 
@@ -828,9 +828,9 @@ client.autobuy_v2.autobuy_add_target(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -882,7 +882,7 @@ client.autobuy_v2.autobuy_delete_target(
 </dl>
 </details>
 
-<details><summary><code>client.autobuy_v2.<a href="src/drakula_trade/autobuy_v2/client.py">autobuy_update_target</a>(...) -> IdResponse</code></summary>
+<details><summary><code>client.autobuy_v2.<a href="src/opendex/autobuy_v2/client.py">autobuy_update_target</a>(...) -> IdResponse</code></summary>
 <dl>
 <dd>
 
@@ -895,9 +895,9 @@ client.autobuy_v2.autobuy_delete_target(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi, V2SellTargetType_Multiple
+from opendex import OpenDexApi, V2SellTargetType_Multiple
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -961,7 +961,7 @@ client.autobuy_v2.autobuy_update_target(
 </dl>
 </details>
 
-<details><summary><code>client.autobuy_v2.<a href="src/drakula_trade/autobuy_v2/client.py">autobuy_get_bot_active_trades</a>(...) -> PaginatedTradeResponse</code></summary>
+<details><summary><code>client.autobuy_v2.<a href="src/opendex/autobuy_v2/client.py">autobuy_get_bot_active_trades</a>(...) -> PaginatedTradeResponse</code></summary>
 <dl>
 <dd>
 
@@ -974,9 +974,9 @@ client.autobuy_v2.autobuy_update_target(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -1035,7 +1035,7 @@ client.autobuy_v2.autobuy_get_bot_active_trades(
 </dl>
 </details>
 
-<details><summary><code>client.autobuy_v2.<a href="src/drakula_trade/autobuy_v2/client.py">autobuy_get_bot_completed_trades</a>(...) -> PaginatedTradeResponse</code></summary>
+<details><summary><code>client.autobuy_v2.<a href="src/opendex/autobuy_v2/client.py">autobuy_get_bot_completed_trades</a>(...) -> PaginatedTradeResponse</code></summary>
 <dl>
 <dd>
 
@@ -1048,9 +1048,9 @@ client.autobuy_v2.autobuy_get_bot_active_trades(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -1109,7 +1109,7 @@ client.autobuy_v2.autobuy_get_bot_completed_trades(
 </dl>
 </details>
 
-<details><summary><code>client.autobuy_v2.<a href="src/drakula_trade/autobuy_v2/client.py">autobuy_get_stats</a>() -> BotStatsResponse</code></summary>
+<details><summary><code>client.autobuy_v2.<a href="src/opendex/autobuy_v2/client.py">autobuy_get_stats</a>() -> BotStatsResponse</code></summary>
 <dl>
 <dd>
 
@@ -1122,9 +1122,9 @@ client.autobuy_v2.autobuy_get_bot_completed_trades(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -1157,7 +1157,7 @@ client.autobuy_v2.autobuy_get_stats()
 </dl>
 </details>
 
-<details><summary><code>client.autobuy_v2.<a href="src/drakula_trade/autobuy_v2/client.py">autobuy_get_all_active_trades</a>(...) -> PaginatedTradeResponse</code></summary>
+<details><summary><code>client.autobuy_v2.<a href="src/opendex/autobuy_v2/client.py">autobuy_get_all_active_trades</a>(...) -> PaginatedTradeResponse</code></summary>
 <dl>
 <dd>
 
@@ -1170,9 +1170,9 @@ client.autobuy_v2.autobuy_get_stats()
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -1221,7 +1221,7 @@ client.autobuy_v2.autobuy_get_all_active_trades()
 </dl>
 </details>
 
-<details><summary><code>client.autobuy_v2.<a href="src/drakula_trade/autobuy_v2/client.py">autobuy_get_all_completed_trades</a>(...) -> PaginatedTradeResponse</code></summary>
+<details><summary><code>client.autobuy_v2.<a href="src/opendex/autobuy_v2/client.py">autobuy_get_all_completed_trades</a>(...) -> PaginatedTradeResponse</code></summary>
 <dl>
 <dd>
 
@@ -1234,9 +1234,9 @@ client.autobuy_v2.autobuy_get_all_active_trades()
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -1286,7 +1286,7 @@ client.autobuy_v2.autobuy_get_all_completed_trades()
 </details>
 
 ## Callers v2
-<details><summary><code>client.callers_v2.<a href="src/drakula_trade/callers_v2/client.py">callers_list_builtin</a>(...) -> PaginatedBuiltinCallerResponse</code></summary>
+<details><summary><code>client.callers_v2.<a href="src/opendex/callers_v2/client.py">callers_list_builtin</a>(...) -> PaginatedBuiltinCallerResponse</code></summary>
 <dl>
 <dd>
 
@@ -1299,9 +1299,9 @@ client.autobuy_v2.autobuy_get_all_completed_trades()
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -1350,7 +1350,7 @@ client.callers_v2.callers_list_builtin()
 </dl>
 </details>
 
-<details><summary><code>client.callers_v2.<a href="src/drakula_trade/callers_v2/client.py">callers_leaderboard</a>(...) -> PaginatedLeaderboardResponse</code></summary>
+<details><summary><code>client.callers_v2.<a href="src/opendex/callers_v2/client.py">callers_leaderboard</a>(...) -> PaginatedLeaderboardResponse</code></summary>
 <dl>
 <dd>
 
@@ -1390,9 +1390,9 @@ Covers all caller types: built-in callers, user-connected Telegram chats, custom
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -1544,7 +1544,7 @@ Unauthenticated requests always return built-in callers regardless of this flag.
 </dl>
 </details>
 
-<details><summary><code>client.callers_v2.<a href="src/drakula_trade/callers_v2/client.py">callers_list_senders</a>(...) -> PaginatedCallerSenderResponse</code></summary>
+<details><summary><code>client.callers_v2.<a href="src/opendex/callers_v2/client.py">callers_list_senders</a>(...) -> PaginatedCallerSenderResponse</code></summary>
 <dl>
 <dd>
 
@@ -1557,9 +1557,9 @@ Unauthenticated requests always return built-in callers regardless of this flag.
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -1608,7 +1608,7 @@ client.callers_v2.callers_list_senders()
 </dl>
 </details>
 
-<details><summary><code>client.callers_v2.<a href="src/drakula_trade/callers_v2/client.py">callers_list_telegram_chats</a>(...) -> PaginatedTelegramChatCallerResponse</code></summary>
+<details><summary><code>client.callers_v2.<a href="src/opendex/callers_v2/client.py">callers_list_telegram_chats</a>(...) -> PaginatedTelegramChatCallerResponse</code></summary>
 <dl>
 <dd>
 
@@ -1621,9 +1621,9 @@ client.callers_v2.callers_list_senders()
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -1672,7 +1672,7 @@ client.callers_v2.callers_list_telegram_chats()
 </dl>
 </details>
 
-<details><summary><code>client.callers_v2.<a href="src/drakula_trade/callers_v2/client.py">callers_list_user_lists</a>(...) -> PaginatedUserListCallerResponse</code></summary>
+<details><summary><code>client.callers_v2.<a href="src/opendex/callers_v2/client.py">callers_list_user_lists</a>(...) -> PaginatedUserListCallerResponse</code></summary>
 <dl>
 <dd>
 
@@ -1685,9 +1685,9 @@ client.callers_v2.callers_list_telegram_chats()
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -1736,7 +1736,7 @@ client.callers_v2.callers_list_user_lists()
 </dl>
 </details>
 
-<details><summary><code>client.callers_v2.<a href="src/drakula_trade/callers_v2/client.py">callers_list_wallets</a>(...) -> PaginatedWalletCallerResponse</code></summary>
+<details><summary><code>client.callers_v2.<a href="src/opendex/callers_v2/client.py">callers_list_wallets</a>(...) -> PaginatedWalletCallerResponse</code></summary>
 <dl>
 <dd>
 
@@ -1749,9 +1749,9 @@ client.callers_v2.callers_list_user_lists()
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -1801,7 +1801,7 @@ client.callers_v2.callers_list_wallets()
 </details>
 
 ## Copytrade v2
-<details><summary><code>client.copytrade_v2.<a href="src/drakula_trade/copytrade_v2/client.py">copytrade_list_bots</a>() -> typing.List[CopytradeBotResponse]</code></summary>
+<details><summary><code>client.copytrade_v2.<a href="src/opendex/copytrade_v2/client.py">copytrade_list_bots</a>() -> typing.List[CopytradeBotResponse]</code></summary>
 <dl>
 <dd>
 
@@ -1814,9 +1814,9 @@ client.callers_v2.callers_list_wallets()
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -1849,7 +1849,7 @@ client.copytrade_v2.copytrade_list_bots()
 </dl>
 </details>
 
-<details><summary><code>client.copytrade_v2.<a href="src/drakula_trade/copytrade_v2/client.py">copytrade_create_bot</a>(...) -> IdResponse</code></summary>
+<details><summary><code>client.copytrade_v2.<a href="src/opendex/copytrade_v2/client.py">copytrade_create_bot</a>(...) -> IdResponse</code></summary>
 <dl>
 <dd>
 
@@ -1862,9 +1862,9 @@ client.copytrade_v2.copytrade_list_bots()
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi, V2CopyTradeAmountType_Fixed, SwapAmountType_Native, V2PositionRequest, V2SellTargetType_Multiple
+from opendex import OpenDexApi, V2CopyTradeAmountType_Fixed, SwapAmountType_Native, V2PositionRequest, V2SellTargetType_Multiple
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -1957,7 +1957,7 @@ client.copytrade_v2.copytrade_create_bot(
 </dl>
 </details>
 
-<details><summary><code>client.copytrade_v2.<a href="src/drakula_trade/copytrade_v2/client.py">copytrade_get_bot</a>(...) -> CopytradeBotResponse</code></summary>
+<details><summary><code>client.copytrade_v2.<a href="src/opendex/copytrade_v2/client.py">copytrade_get_bot</a>(...) -> CopytradeBotResponse</code></summary>
 <dl>
 <dd>
 
@@ -1970,9 +1970,9 @@ client.copytrade_v2.copytrade_create_bot(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -2015,7 +2015,7 @@ client.copytrade_v2.copytrade_get_bot(
 </dl>
 </details>
 
-<details><summary><code>client.copytrade_v2.<a href="src/drakula_trade/copytrade_v2/client.py">copytrade_delete_bot</a>(...) -> IdResponse</code></summary>
+<details><summary><code>client.copytrade_v2.<a href="src/opendex/copytrade_v2/client.py">copytrade_delete_bot</a>(...) -> IdResponse</code></summary>
 <dl>
 <dd>
 
@@ -2028,9 +2028,9 @@ client.copytrade_v2.copytrade_get_bot(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -2073,7 +2073,7 @@ client.copytrade_v2.copytrade_delete_bot(
 </dl>
 </details>
 
-<details><summary><code>client.copytrade_v2.<a href="src/drakula_trade/copytrade_v2/client.py">copytrade_update_amount</a>(...) -> IdResponse</code></summary>
+<details><summary><code>client.copytrade_v2.<a href="src/opendex/copytrade_v2/client.py">copytrade_update_amount</a>(...) -> IdResponse</code></summary>
 <dl>
 <dd>
 
@@ -2086,9 +2086,9 @@ client.copytrade_v2.copytrade_delete_bot(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi, V2CopyTradeAmountType_Fixed, SwapAmountType_Native
+from opendex import OpenDexApi, V2CopyTradeAmountType_Fixed, SwapAmountType_Native
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -2144,7 +2144,7 @@ client.copytrade_v2.copytrade_update_amount(
 </dl>
 </details>
 
-<details><summary><code>client.copytrade_v2.<a href="src/drakula_trade/copytrade_v2/client.py">copytrade_update_position</a>(...) -> IdResponse</code></summary>
+<details><summary><code>client.copytrade_v2.<a href="src/opendex/copytrade_v2/client.py">copytrade_update_position</a>(...) -> IdResponse</code></summary>
 <dl>
 <dd>
 
@@ -2157,9 +2157,9 @@ client.copytrade_v2.copytrade_update_amount(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -2210,7 +2210,7 @@ client.copytrade_v2.copytrade_update_position(
 </dl>
 </details>
 
-<details><summary><code>client.copytrade_v2.<a href="src/drakula_trade/copytrade_v2/client.py">copytrade_get_bot_stats</a>(...) -> CopytradeBotDetailedStatsResponse</code></summary>
+<details><summary><code>client.copytrade_v2.<a href="src/opendex/copytrade_v2/client.py">copytrade_get_bot_stats</a>(...) -> CopytradeBotDetailedStatsResponse</code></summary>
 <dl>
 <dd>
 
@@ -2223,9 +2223,9 @@ client.copytrade_v2.copytrade_update_position(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -2268,7 +2268,7 @@ client.copytrade_v2.copytrade_get_bot_stats(
 </dl>
 </details>
 
-<details><summary><code>client.copytrade_v2.<a href="src/drakula_trade/copytrade_v2/client.py">copytrade_update_bot_status</a>(...) -> IdResponse</code></summary>
+<details><summary><code>client.copytrade_v2.<a href="src/opendex/copytrade_v2/client.py">copytrade_update_bot_status</a>(...) -> IdResponse</code></summary>
 <dl>
 <dd>
 
@@ -2281,9 +2281,9 @@ client.copytrade_v2.copytrade_get_bot_stats(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -2335,7 +2335,7 @@ client.copytrade_v2.copytrade_update_bot_status(
 </dl>
 </details>
 
-<details><summary><code>client.copytrade_v2.<a href="src/drakula_trade/copytrade_v2/client.py">copytrade_update_stop_loss</a>(...) -> IdResponse</code></summary>
+<details><summary><code>client.copytrade_v2.<a href="src/opendex/copytrade_v2/client.py">copytrade_update_stop_loss</a>(...) -> IdResponse</code></summary>
 <dl>
 <dd>
 
@@ -2348,9 +2348,9 @@ client.copytrade_v2.copytrade_update_bot_status(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -2401,7 +2401,7 @@ client.copytrade_v2.copytrade_update_stop_loss(
 </dl>
 </details>
 
-<details><summary><code>client.copytrade_v2.<a href="src/drakula_trade/copytrade_v2/client.py">copytrade_add_target</a>(...) -> IdResponse</code></summary>
+<details><summary><code>client.copytrade_v2.<a href="src/opendex/copytrade_v2/client.py">copytrade_add_target</a>(...) -> IdResponse</code></summary>
 <dl>
 <dd>
 
@@ -2414,9 +2414,9 @@ client.copytrade_v2.copytrade_update_stop_loss(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi, V2SellTargetType_Multiple
+from opendex import OpenDexApi, V2SellTargetType_Multiple
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -2471,7 +2471,7 @@ client.copytrade_v2.copytrade_add_target(
 </dl>
 </details>
 
-<details><summary><code>client.copytrade_v2.<a href="src/drakula_trade/copytrade_v2/client.py">copytrade_delete_target</a>(...) -> IdResponse</code></summary>
+<details><summary><code>client.copytrade_v2.<a href="src/opendex/copytrade_v2/client.py">copytrade_delete_target</a>(...) -> IdResponse</code></summary>
 <dl>
 <dd>
 
@@ -2484,9 +2484,9 @@ client.copytrade_v2.copytrade_add_target(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -2538,7 +2538,7 @@ client.copytrade_v2.copytrade_delete_target(
 </dl>
 </details>
 
-<details><summary><code>client.copytrade_v2.<a href="src/drakula_trade/copytrade_v2/client.py">copytrade_update_target</a>(...) -> IdResponse</code></summary>
+<details><summary><code>client.copytrade_v2.<a href="src/opendex/copytrade_v2/client.py">copytrade_update_target</a>(...) -> IdResponse</code></summary>
 <dl>
 <dd>
 
@@ -2551,9 +2551,9 @@ client.copytrade_v2.copytrade_delete_target(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi, V2SellTargetType_Multiple
+from opendex import OpenDexApi, V2SellTargetType_Multiple
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -2617,7 +2617,7 @@ client.copytrade_v2.copytrade_update_target(
 </dl>
 </details>
 
-<details><summary><code>client.copytrade_v2.<a href="src/drakula_trade/copytrade_v2/client.py">copytrade_get_bot_active_trades</a>(...) -> PaginatedTradeResponse</code></summary>
+<details><summary><code>client.copytrade_v2.<a href="src/opendex/copytrade_v2/client.py">copytrade_get_bot_active_trades</a>(...) -> PaginatedTradeResponse</code></summary>
 <dl>
 <dd>
 
@@ -2630,9 +2630,9 @@ client.copytrade_v2.copytrade_update_target(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -2691,7 +2691,7 @@ client.copytrade_v2.copytrade_get_bot_active_trades(
 </dl>
 </details>
 
-<details><summary><code>client.copytrade_v2.<a href="src/drakula_trade/copytrade_v2/client.py">copytrade_get_bot_completed_trades</a>(...) -> PaginatedTradeResponse</code></summary>
+<details><summary><code>client.copytrade_v2.<a href="src/opendex/copytrade_v2/client.py">copytrade_get_bot_completed_trades</a>(...) -> PaginatedTradeResponse</code></summary>
 <dl>
 <dd>
 
@@ -2704,9 +2704,9 @@ client.copytrade_v2.copytrade_get_bot_active_trades(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -2765,7 +2765,7 @@ client.copytrade_v2.copytrade_get_bot_completed_trades(
 </dl>
 </details>
 
-<details><summary><code>client.copytrade_v2.<a href="src/drakula_trade/copytrade_v2/client.py">copytrade_get_stats</a>() -> BotStatsResponse</code></summary>
+<details><summary><code>client.copytrade_v2.<a href="src/opendex/copytrade_v2/client.py">copytrade_get_stats</a>() -> BotStatsResponse</code></summary>
 <dl>
 <dd>
 
@@ -2778,9 +2778,9 @@ client.copytrade_v2.copytrade_get_bot_completed_trades(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -2813,7 +2813,7 @@ client.copytrade_v2.copytrade_get_stats()
 </dl>
 </details>
 
-<details><summary><code>client.copytrade_v2.<a href="src/drakula_trade/copytrade_v2/client.py">copytrade_get_all_active_trades</a>(...) -> PaginatedTradeResponse</code></summary>
+<details><summary><code>client.copytrade_v2.<a href="src/opendex/copytrade_v2/client.py">copytrade_get_all_active_trades</a>(...) -> PaginatedTradeResponse</code></summary>
 <dl>
 <dd>
 
@@ -2826,9 +2826,9 @@ client.copytrade_v2.copytrade_get_stats()
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -2877,7 +2877,7 @@ client.copytrade_v2.copytrade_get_all_active_trades()
 </dl>
 </details>
 
-<details><summary><code>client.copytrade_v2.<a href="src/drakula_trade/copytrade_v2/client.py">copytrade_get_all_completed_trades</a>(...) -> PaginatedTradeResponse</code></summary>
+<details><summary><code>client.copytrade_v2.<a href="src/opendex/copytrade_v2/client.py">copytrade_get_all_completed_trades</a>(...) -> PaginatedTradeResponse</code></summary>
 <dl>
 <dd>
 
@@ -2890,9 +2890,9 @@ client.copytrade_v2.copytrade_get_all_active_trades()
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -2941,7 +2941,7 @@ client.copytrade_v2.copytrade_get_all_completed_trades()
 </dl>
 </details>
 
-<details><summary><code>client.copytrade_v2.<a href="src/drakula_trade/copytrade_v2/client.py">copytrade_list_wallets</a>() -> typing.List[CopyWalletResponse]</code></summary>
+<details><summary><code>client.copytrade_v2.<a href="src/opendex/copytrade_v2/client.py">copytrade_list_wallets</a>() -> typing.List[CopyWalletResponse]</code></summary>
 <dl>
 <dd>
 
@@ -2954,9 +2954,9 @@ client.copytrade_v2.copytrade_get_all_completed_trades()
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -2989,7 +2989,7 @@ client.copytrade_v2.copytrade_list_wallets()
 </dl>
 </details>
 
-<details><summary><code>client.copytrade_v2.<a href="src/drakula_trade/copytrade_v2/client.py">copytrade_add_wallet</a>(...) -> IdResponse</code></summary>
+<details><summary><code>client.copytrade_v2.<a href="src/opendex/copytrade_v2/client.py">copytrade_add_wallet</a>(...) -> IdResponse</code></summary>
 <dl>
 <dd>
 
@@ -3002,9 +3002,9 @@ client.copytrade_v2.copytrade_list_wallets()
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -3065,7 +3065,7 @@ client.copytrade_v2.copytrade_add_wallet(
 </dl>
 </details>
 
-<details><summary><code>client.copytrade_v2.<a href="src/drakula_trade/copytrade_v2/client.py">copytrade_bulk_add_wallets</a>(...) -> BulkAddResponse</code></summary>
+<details><summary><code>client.copytrade_v2.<a href="src/opendex/copytrade_v2/client.py">copytrade_bulk_add_wallets</a>(...) -> BulkAddResponse</code></summary>
 <dl>
 <dd>
 
@@ -3078,9 +3078,9 @@ client.copytrade_v2.copytrade_add_wallet(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi, WalletEntry
+from opendex import OpenDexApi, WalletEntry
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -3137,7 +3137,7 @@ client.copytrade_v2.copytrade_bulk_add_wallets(
 </dl>
 </details>
 
-<details><summary><code>client.copytrade_v2.<a href="src/drakula_trade/copytrade_v2/client.py">copytrade_remove_wallet</a>(...) -> IdResponse</code></summary>
+<details><summary><code>client.copytrade_v2.<a href="src/opendex/copytrade_v2/client.py">copytrade_remove_wallet</a>(...) -> IdResponse</code></summary>
 <dl>
 <dd>
 
@@ -3150,9 +3150,9 @@ client.copytrade_v2.copytrade_bulk_add_wallets(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -3196,7 +3196,7 @@ client.copytrade_v2.copytrade_remove_wallet(
 </details>
 
 ## Pages v2
-<details><summary><code>client.pages_v2.<a href="src/drakula_trade/pages_v2/client.py">pages_autobots</a>() -> AutobotsPageResponse</code></summary>
+<details><summary><code>client.pages_v2.<a href="src/opendex/pages_v2/client.py">pages_autobots</a>() -> AutobotsPageResponse</code></summary>
 <dl>
 <dd>
 
@@ -3223,9 +3223,9 @@ Returns the user's autobuy and copytrade bots, aggregate stats per bot, source c
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -3258,7 +3258,7 @@ client.pages_v2.pages_autobots()
 </dl>
 </details>
 
-<details><summary><code>client.pages_v2.<a href="src/drakula_trade/pages_v2/client.py">pages_memepool</a>() -> MemepoolPageResponse</code></summary>
+<details><summary><code>client.pages_v2.<a href="src/opendex/pages_v2/client.py">pages_memepool</a>() -> MemepoolPageResponse</code></summary>
 <dl>
 <dd>
 
@@ -3285,9 +3285,9 @@ Returns the first page of each bonding-curve phase (new, graduating, graduated) 
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -3320,7 +3320,7 @@ client.pages_v2.pages_memepool()
 </dl>
 </details>
 
-<details><summary><code>client.pages_v2.<a href="src/drakula_trade/pages_v2/client.py">pages_scanner</a>() -> ScannerPageResponse</code></summary>
+<details><summary><code>client.pages_v2.<a href="src/opendex/pages_v2/client.py">pages_scanner</a>() -> ScannerPageResponse</code></summary>
 <dl>
 <dd>
 
@@ -3347,9 +3347,9 @@ Returns the first page of each scanner tab (new, hot, volume, gainers) using def
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -3382,7 +3382,7 @@ client.pages_v2.pages_scanner()
 </dl>
 </details>
 
-<details><summary><code>client.pages_v2.<a href="src/drakula_trade/pages_v2/client.py">pages_terminal</a>(...) -> TerminalPageResponse</code></summary>
+<details><summary><code>client.pages_v2.<a href="src/opendex/pages_v2/client.py">pages_terminal</a>(...) -> TerminalPageResponse</code></summary>
 <dl>
 <dd>
 
@@ -3409,9 +3409,9 @@ Aggregates token info, stats, trades, traders, holders, candles, dev tokens, saf
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -3463,7 +3463,7 @@ client.pages_v2.pages_terminal(
 </dl>
 </details>
 
-<details><summary><code>client.pages_v2.<a href="src/drakula_trade/pages_v2/client.py">pages_trading</a>() -> TradingPageResponse</code></summary>
+<details><summary><code>client.pages_v2.<a href="src/opendex/pages_v2/client.py">pages_trading</a>() -> TradingPageResponse</code></summary>
 <dl>
 <dd>
 
@@ -3490,9 +3490,9 @@ Returns the first page of active and completed trades, the user's trade config p
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -3525,7 +3525,7 @@ client.pages_v2.pages_trading()
 </dl>
 </details>
 
-<details><summary><code>client.pages_v2.<a href="src/drakula_trade/pages_v2/client.py">pages_user</a>() -> UserPageResponse</code></summary>
+<details><summary><code>client.pages_v2.<a href="src/opendex/pages_v2/client.py">pages_user</a>() -> UserPageResponse</code></summary>
 <dl>
 <dd>
 
@@ -3552,9 +3552,9 @@ Aggregates profile (stats, PnL, rank), wallets, favourites, trade config presets
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -3587,7 +3587,7 @@ client.pages_v2.pages_user()
 </dl>
 </details>
 
-<details><summary><code>client.pages_v2.<a href="src/drakula_trade/pages_v2/client.py">pages_wallet</a>() -> WalletPageResponse</code></summary>
+<details><summary><code>client.pages_v2.<a href="src/opendex/pages_v2/client.py">pages_wallet</a>() -> WalletPageResponse</code></summary>
 <dl>
 <dd>
 
@@ -3614,9 +3614,9 @@ Returns the authenticated user's connected wallets with per-token balances, the 
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -3649,7 +3649,7 @@ client.pages_v2.pages_wallet()
 </dl>
 </details>
 
-<details><summary><code>client.pages_v2.<a href="src/drakula_trade/pages_v2/client.py">pages_wallet_connect</a>(...) -> WalletPageResponse</code></summary>
+<details><summary><code>client.pages_v2.<a href="src/opendex/pages_v2/client.py">pages_wallet_connect</a>(...) -> WalletPageResponse</code></summary>
 <dl>
 <dd>
 
@@ -3678,9 +3678,9 @@ The `x-org-id` header is injected by the gateway based on the request domain —
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -3732,7 +3732,7 @@ client.pages_v2.pages_wallet_connect(
 </dl>
 </details>
 
-<details><summary><code>client.pages_v2.<a href="src/drakula_trade/pages_v2/client.py">pages_watchlist</a>() -> WatchlistPageResponse</code></summary>
+<details><summary><code>client.pages_v2.<a href="src/opendex/pages_v2/client.py">pages_watchlist</a>() -> WatchlistPageResponse</code></summary>
 <dl>
 <dd>
 
@@ -3759,9 +3759,9 @@ Returns the watchlist feed for each tab (callers, copy-trade, telegram, user-lis
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -3795,7 +3795,7 @@ client.pages_v2.pages_watchlist()
 </details>
 
 ## Referral v2
-<details><summary><code>client.referral_v2.<a href="src/drakula_trade/referral_v2/client.py">referral_cashback</a>(...) -> WithdrawResponse</code></summary>
+<details><summary><code>client.referral_v2.<a href="src/opendex/referral_v2/client.py">referral_cashback</a>(...) -> WithdrawResponse</code></summary>
 <dl>
 <dd>
 
@@ -3808,9 +3808,9 @@ client.pages_v2.pages_watchlist()
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -3854,7 +3854,7 @@ client.referral_v2.referral_cashback(
 </dl>
 </details>
 
-<details><summary><code>client.referral_v2.<a href="src/drakula_trade/referral_v2/client.py">referral_get_code</a>() -> ReferralCodeResponse</code></summary>
+<details><summary><code>client.referral_v2.<a href="src/opendex/referral_v2/client.py">referral_get_code</a>() -> ReferralCodeResponse</code></summary>
 <dl>
 <dd>
 
@@ -3867,9 +3867,9 @@ client.referral_v2.referral_cashback(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -3902,7 +3902,7 @@ client.referral_v2.referral_get_code()
 </dl>
 </details>
 
-<details><summary><code>client.referral_v2.<a href="src/drakula_trade/referral_v2/client.py">referral_get_commissions</a>(...) -> PaginatedCommissionResponse</code></summary>
+<details><summary><code>client.referral_v2.<a href="src/opendex/referral_v2/client.py">referral_get_commissions</a>(...) -> PaginatedCommissionResponse</code></summary>
 <dl>
 <dd>
 
@@ -3915,9 +3915,9 @@ client.referral_v2.referral_get_code()
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -3966,7 +3966,7 @@ client.referral_v2.referral_get_commissions()
 </dl>
 </details>
 
-<details><summary><code>client.referral_v2.<a href="src/drakula_trade/referral_v2/client.py">referral_get_commissions_summary</a>() -> CommissionSummaryResponse</code></summary>
+<details><summary><code>client.referral_v2.<a href="src/opendex/referral_v2/client.py">referral_get_commissions_summary</a>() -> CommissionSummaryResponse</code></summary>
 <dl>
 <dd>
 
@@ -3979,9 +3979,9 @@ client.referral_v2.referral_get_commissions()
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -4014,7 +4014,7 @@ client.referral_v2.referral_get_commissions_summary()
 </dl>
 </details>
 
-<details><summary><code>client.referral_v2.<a href="src/drakula_trade/referral_v2/client.py">referral_get_fee_rate</a>(...) -> FeeRateResponse</code></summary>
+<details><summary><code>client.referral_v2.<a href="src/opendex/referral_v2/client.py">referral_get_fee_rate</a>(...) -> FeeRateResponse</code></summary>
 <dl>
 <dd>
 
@@ -4027,9 +4027,9 @@ client.referral_v2.referral_get_commissions_summary()
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -4072,7 +4072,7 @@ client.referral_v2.referral_get_fee_rate(
 </dl>
 </details>
 
-<details><summary><code>client.referral_v2.<a href="src/drakula_trade/referral_v2/client.py">referral_get_referrer</a>() -> ReferrerResponse</code></summary>
+<details><summary><code>client.referral_v2.<a href="src/opendex/referral_v2/client.py">referral_get_referrer</a>() -> ReferrerResponse</code></summary>
 <dl>
 <dd>
 
@@ -4085,9 +4085,9 @@ client.referral_v2.referral_get_fee_rate(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -4120,7 +4120,7 @@ client.referral_v2.referral_get_referrer()
 </dl>
 </details>
 
-<details><summary><code>client.referral_v2.<a href="src/drakula_trade/referral_v2/client.py">referral_set_referrer</a>(...)</code></summary>
+<details><summary><code>client.referral_v2.<a href="src/opendex/referral_v2/client.py">referral_set_referrer</a>(...)</code></summary>
 <dl>
 <dd>
 
@@ -4133,9 +4133,9 @@ client.referral_v2.referral_get_referrer()
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -4178,7 +4178,7 @@ client.referral_v2.referral_set_referrer(
 </dl>
 </details>
 
-<details><summary><code>client.referral_v2.<a href="src/drakula_trade/referral_v2/client.py">referral_resolve_code</a>(...) -> ResolvedReferralResponse</code></summary>
+<details><summary><code>client.referral_v2.<a href="src/opendex/referral_v2/client.py">referral_resolve_code</a>(...) -> ResolvedReferralResponse</code></summary>
 <dl>
 <dd>
 
@@ -4191,9 +4191,9 @@ client.referral_v2.referral_set_referrer(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -4236,7 +4236,7 @@ client.referral_v2.referral_resolve_code(
 </dl>
 </details>
 
-<details><summary><code>client.referral_v2.<a href="src/drakula_trade/referral_v2/client.py">referral_withdraw</a>(...) -> WithdrawResponse</code></summary>
+<details><summary><code>client.referral_v2.<a href="src/opendex/referral_v2/client.py">referral_withdraw</a>(...) -> WithdrawResponse</code></summary>
 <dl>
 <dd>
 
@@ -4249,9 +4249,9 @@ client.referral_v2.referral_resolve_code(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -4296,7 +4296,7 @@ client.referral_v2.referral_withdraw(
 </details>
 
 ## Scanner v2
-<details><summary><code>client.scanner_v2.<a href="src/drakula_trade/scanner_v2/client.py">scanner_list</a>(...) -> ScannerResponse</code></summary>
+<details><summary><code>client.scanner_v2.<a href="src/opendex/scanner_v2/client.py">scanner_list</a>(...) -> ScannerResponse</code></summary>
 <dl>
 <dd>
 
@@ -4309,9 +4309,9 @@ client.referral_v2.referral_withdraw(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -5144,7 +5144,7 @@ client.scanner_v2.scanner_list()
 </dl>
 </details>
 
-<details><summary><code>client.scanner_v2.<a href="src/drakula_trade/scanner_v2/client.py">scanner_gainers</a>(...) -> ScannerResponse</code></summary>
+<details><summary><code>client.scanner_v2.<a href="src/opendex/scanner_v2/client.py">scanner_gainers</a>(...) -> ScannerResponse</code></summary>
 <dl>
 <dd>
 
@@ -5157,9 +5157,9 @@ client.scanner_v2.scanner_list()
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -5992,7 +5992,7 @@ client.scanner_v2.scanner_gainers()
 </dl>
 </details>
 
-<details><summary><code>client.scanner_v2.<a href="src/drakula_trade/scanner_v2/client.py">scanner_hot</a>(...) -> ScannerResponse</code></summary>
+<details><summary><code>client.scanner_v2.<a href="src/opendex/scanner_v2/client.py">scanner_hot</a>(...) -> ScannerResponse</code></summary>
 <dl>
 <dd>
 
@@ -6005,9 +6005,9 @@ client.scanner_v2.scanner_gainers()
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -6840,7 +6840,7 @@ client.scanner_v2.scanner_hot()
 </dl>
 </details>
 
-<details><summary><code>client.scanner_v2.<a href="src/drakula_trade/scanner_v2/client.py">scanner_new</a>(...) -> ScannerResponse</code></summary>
+<details><summary><code>client.scanner_v2.<a href="src/opendex/scanner_v2/client.py">scanner_new</a>(...) -> ScannerResponse</code></summary>
 <dl>
 <dd>
 
@@ -6853,9 +6853,9 @@ client.scanner_v2.scanner_hot()
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -7688,7 +7688,7 @@ client.scanner_v2.scanner_new()
 </dl>
 </details>
 
-<details><summary><code>client.scanner_v2.<a href="src/drakula_trade/scanner_v2/client.py">scanner_search</a>(...) -> SearchResponse</code></summary>
+<details><summary><code>client.scanner_v2.<a href="src/opendex/scanner_v2/client.py">scanner_search</a>(...) -> SearchResponse</code></summary>
 <dl>
 <dd>
 
@@ -7701,9 +7701,9 @@ client.scanner_v2.scanner_new()
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -7762,7 +7762,7 @@ client.scanner_v2.scanner_search(
 </dl>
 </details>
 
-<details><summary><code>client.scanner_v2.<a href="src/drakula_trade/scanner_v2/client.py">scanner_trenches</a>(...) -> ScannerResponse</code></summary>
+<details><summary><code>client.scanner_v2.<a href="src/opendex/scanner_v2/client.py">scanner_trenches</a>(...) -> ScannerResponse</code></summary>
 <dl>
 <dd>
 
@@ -7823,9 +7823,9 @@ Returns bonding-curve (meme) tokens filtered by lifecycle phase. Any supplied fi
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -8668,7 +8668,7 @@ client.scanner_v2.scanner_trenches(
 </dl>
 </details>
 
-<details><summary><code>client.scanner_v2.<a href="src/drakula_trade/scanner_v2/client.py">scanner_volume</a>(...) -> ScannerResponse</code></summary>
+<details><summary><code>client.scanner_v2.<a href="src/opendex/scanner_v2/client.py">scanner_volume</a>(...) -> ScannerResponse</code></summary>
 <dl>
 <dd>
 
@@ -8681,9 +8681,9 @@ client.scanner_v2.scanner_trenches(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -9517,7 +9517,7 @@ client.scanner_v2.scanner_volume()
 </details>
 
 ## Telegram v2
-<details><summary><code>client.telegram_v2.<a href="src/drakula_trade/telegram_v2/client.py">telegram_list_chats</a>() -> TelegramChatsResponse</code></summary>
+<details><summary><code>client.telegram_v2.<a href="src/opendex/telegram_v2/client.py">telegram_list_chats</a>() -> TelegramChatsResponse</code></summary>
 <dl>
 <dd>
 
@@ -9530,9 +9530,9 @@ client.scanner_v2.scanner_volume()
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -9565,7 +9565,7 @@ client.telegram_v2.telegram_list_chats()
 </dl>
 </details>
 
-<details><summary><code>client.telegram_v2.<a href="src/drakula_trade/telegram_v2/client.py">telegram_sync_chats</a>() -> TelegramChatsResponse</code></summary>
+<details><summary><code>client.telegram_v2.<a href="src/opendex/telegram_v2/client.py">telegram_sync_chats</a>() -> TelegramChatsResponse</code></summary>
 <dl>
 <dd>
 
@@ -9578,9 +9578,9 @@ client.telegram_v2.telegram_list_chats()
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -9613,7 +9613,7 @@ client.telegram_v2.telegram_sync_chats()
 </dl>
 </details>
 
-<details><summary><code>client.telegram_v2.<a href="src/drakula_trade/telegram_v2/client.py">telegram_set_chat_enabled</a>(...) -> SetEnabledResponse</code></summary>
+<details><summary><code>client.telegram_v2.<a href="src/opendex/telegram_v2/client.py">telegram_set_chat_enabled</a>(...) -> SetEnabledResponse</code></summary>
 <dl>
 <dd>
 
@@ -9626,9 +9626,9 @@ client.telegram_v2.telegram_sync_chats()
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -9680,7 +9680,7 @@ client.telegram_v2.telegram_set_chat_enabled(
 </dl>
 </details>
 
-<details><summary><code>client.telegram_v2.<a href="src/drakula_trade/telegram_v2/client.py">telegram_get_filter</a>(...) -> FilterResponse</code></summary>
+<details><summary><code>client.telegram_v2.<a href="src/opendex/telegram_v2/client.py">telegram_get_filter</a>(...) -> FilterResponse</code></summary>
 <dl>
 <dd>
 
@@ -9693,9 +9693,9 @@ client.telegram_v2.telegram_set_chat_enabled(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -9738,7 +9738,7 @@ client.telegram_v2.telegram_get_filter(
 </dl>
 </details>
 
-<details><summary><code>client.telegram_v2.<a href="src/drakula_trade/telegram_v2/client.py">telegram_update_filter</a>(...) -> UpdateFilterResponse</code></summary>
+<details><summary><code>client.telegram_v2.<a href="src/opendex/telegram_v2/client.py">telegram_update_filter</a>(...) -> UpdateFilterResponse</code></summary>
 <dl>
 <dd>
 
@@ -9751,9 +9751,9 @@ client.telegram_v2.telegram_get_filter(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -9860,7 +9860,7 @@ client.telegram_v2.telegram_update_filter(
 </dl>
 </details>
 
-<details><summary><code>client.telegram_v2.<a href="src/drakula_trade/telegram_v2/client.py">telegram_chat_participants</a>(...) -> ParticipantsResponse</code></summary>
+<details><summary><code>client.telegram_v2.<a href="src/opendex/telegram_v2/client.py">telegram_chat_participants</a>(...) -> ParticipantsResponse</code></summary>
 <dl>
 <dd>
 
@@ -9873,9 +9873,9 @@ client.telegram_v2.telegram_update_filter(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -9918,7 +9918,7 @@ client.telegram_v2.telegram_chat_participants(
 </dl>
 </details>
 
-<details><summary><code>client.telegram_v2.<a href="src/drakula_trade/telegram_v2/client.py">telegram_chat_topics</a>(...) -> TopicsResponse</code></summary>
+<details><summary><code>client.telegram_v2.<a href="src/opendex/telegram_v2/client.py">telegram_chat_topics</a>(...) -> TopicsResponse</code></summary>
 <dl>
 <dd>
 
@@ -9931,9 +9931,9 @@ client.telegram_v2.telegram_chat_participants(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -9976,7 +9976,7 @@ client.telegram_v2.telegram_chat_topics(
 </dl>
 </details>
 
-<details><summary><code>client.telegram_v2.<a href="src/drakula_trade/telegram_v2/client.py">telegram_login</a>(...) -> LoginResponse</code></summary>
+<details><summary><code>client.telegram_v2.<a href="src/opendex/telegram_v2/client.py">telegram_login</a>(...) -> LoginResponse</code></summary>
 <dl>
 <dd>
 
@@ -9989,9 +9989,9 @@ client.telegram_v2.telegram_chat_topics(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -10034,7 +10034,7 @@ client.telegram_v2.telegram_login(
 </dl>
 </details>
 
-<details><summary><code>client.telegram_v2.<a href="src/drakula_trade/telegram_v2/client.py">telegram_login_status</a>() -> LoginStatusResponse</code></summary>
+<details><summary><code>client.telegram_v2.<a href="src/opendex/telegram_v2/client.py">telegram_login_status</a>() -> LoginStatusResponse</code></summary>
 <dl>
 <dd>
 
@@ -10047,9 +10047,9 @@ client.telegram_v2.telegram_login(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -10082,7 +10082,7 @@ client.telegram_v2.telegram_login_status()
 </dl>
 </details>
 
-<details><summary><code>client.telegram_v2.<a href="src/drakula_trade/telegram_v2/client.py">telegram_verify_login</a>(...) -> LoginResponse</code></summary>
+<details><summary><code>client.telegram_v2.<a href="src/opendex/telegram_v2/client.py">telegram_verify_login</a>(...) -> LoginResponse</code></summary>
 <dl>
 <dd>
 
@@ -10095,9 +10095,9 @@ client.telegram_v2.telegram_login_status()
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -10157,7 +10157,7 @@ client.telegram_v2.telegram_verify_login(
 </dl>
 </details>
 
-<details><summary><code>client.telegram_v2.<a href="src/drakula_trade/telegram_v2/client.py">telegram_logout</a>() -> LogoutResponse</code></summary>
+<details><summary><code>client.telegram_v2.<a href="src/opendex/telegram_v2/client.py">telegram_logout</a>() -> LogoutResponse</code></summary>
 <dl>
 <dd>
 
@@ -10170,9 +10170,9 @@ client.telegram_v2.telegram_verify_login(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -10206,7 +10206,7 @@ client.telegram_v2.telegram_logout()
 </details>
 
 ## Token v2
-<details><summary><code>client.token_v2.<a href="src/drakula_trade/token_v2/client.py">token_image</a>(...) -> typing.Iterator[bytes]</code></summary>
+<details><summary><code>client.token_v2.<a href="src/opendex/token_v2/client.py">token_image</a>(...) -> typing.Iterator[bytes]</code></summary>
 <dl>
 <dd>
 
@@ -10233,9 +10233,9 @@ Proxied token image with CDN fallback chain. Responses are cached for 10 minutes
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -10287,7 +10287,7 @@ client.token_v2.token_image(
 </dl>
 </details>
 
-<details><summary><code>client.token_v2.<a href="src/drakula_trade/token_v2/client.py">token_multi</a>(...) -> MultiTokenResponse</code></summary>
+<details><summary><code>client.token_v2.<a href="src/opendex/token_v2/client.py">token_multi</a>(...) -> MultiTokenResponse</code></summary>
 <dl>
 <dd>
 
@@ -10300,9 +10300,9 @@ client.token_v2.token_image(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi, MultiTokenLookup
+from opendex import OpenDexApi, MultiTokenLookup
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -10350,7 +10350,7 @@ client.token_v2.token_multi(
 </dl>
 </details>
 
-<details><summary><code>client.token_v2.<a href="src/drakula_trade/token_v2/client.py">token_overview</a>(...) -> TokenInfoResponse</code></summary>
+<details><summary><code>client.token_v2.<a href="src/opendex/token_v2/client.py">token_overview</a>(...) -> TokenInfoResponse</code></summary>
 <dl>
 <dd>
 
@@ -10363,9 +10363,9 @@ client.token_v2.token_multi(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -10417,7 +10417,7 @@ client.token_v2.token_overview(
 </dl>
 </details>
 
-<details><summary><code>client.token_v2.<a href="src/drakula_trade/token_v2/client.py">token_calls</a>(...) -> TokenCallsResponse</code></summary>
+<details><summary><code>client.token_v2.<a href="src/opendex/token_v2/client.py">token_calls</a>(...) -> TokenCallsResponse</code></summary>
 <dl>
 <dd>
 
@@ -10430,9 +10430,9 @@ client.token_v2.token_overview(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -10500,7 +10500,7 @@ client.token_v2.token_calls(
 </dl>
 </details>
 
-<details><summary><code>client.token_v2.<a href="src/drakula_trade/token_v2/client.py">token_candles</a>(...) -> CandlesResponse</code></summary>
+<details><summary><code>client.token_v2.<a href="src/opendex/token_v2/client.py">token_candles</a>(...) -> CandlesResponse</code></summary>
 <dl>
 <dd>
 
@@ -10513,9 +10513,9 @@ client.token_v2.token_calls(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -10600,7 +10600,7 @@ client.token_v2.token_candles(
 </dl>
 </details>
 
-<details><summary><code>client.token_v2.<a href="src/drakula_trade/token_v2/client.py">token_dev_tokens</a>(...) -> DevTokensResponse</code></summary>
+<details><summary><code>client.token_v2.<a href="src/opendex/token_v2/client.py">token_dev_tokens</a>(...) -> DevTokensResponse</code></summary>
 <dl>
 <dd>
 
@@ -10613,9 +10613,9 @@ client.token_v2.token_candles(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -10667,7 +10667,7 @@ client.token_v2.token_dev_tokens(
 </dl>
 </details>
 
-<details><summary><code>client.token_v2.<a href="src/drakula_trade/token_v2/client.py">token_holders</a>(...) -> HoldersResponse</code></summary>
+<details><summary><code>client.token_v2.<a href="src/opendex/token_v2/client.py">token_holders</a>(...) -> HoldersResponse</code></summary>
 <dl>
 <dd>
 
@@ -10680,9 +10680,9 @@ client.token_v2.token_dev_tokens(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -10750,7 +10750,7 @@ client.token_v2.token_holders(
 </dl>
 </details>
 
-<details><summary><code>client.token_v2.<a href="src/drakula_trade/token_v2/client.py">token_pairs</a>(...) -> PairsResponse</code></summary>
+<details><summary><code>client.token_v2.<a href="src/opendex/token_v2/client.py">token_pairs</a>(...) -> PairsResponse</code></summary>
 <dl>
 <dd>
 
@@ -10763,9 +10763,9 @@ client.token_v2.token_holders(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -10817,7 +10817,7 @@ client.token_v2.token_pairs(
 </dl>
 </details>
 
-<details><summary><code>client.token_v2.<a href="src/drakula_trade/token_v2/client.py">token_safety</a>(...) -> SafetyResponse</code></summary>
+<details><summary><code>client.token_v2.<a href="src/opendex/token_v2/client.py">token_safety</a>(...) -> SafetyResponse</code></summary>
 <dl>
 <dd>
 
@@ -10830,9 +10830,9 @@ client.token_v2.token_pairs(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -10884,7 +10884,7 @@ client.token_v2.token_safety(
 </dl>
 </details>
 
-<details><summary><code>client.token_v2.<a href="src/drakula_trade/token_v2/client.py">token_stats</a>(...) -> StandaloneStatsResponse</code></summary>
+<details><summary><code>client.token_v2.<a href="src/opendex/token_v2/client.py">token_stats</a>(...) -> StandaloneStatsResponse</code></summary>
 <dl>
 <dd>
 
@@ -10897,9 +10897,9 @@ client.token_v2.token_safety(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -10951,7 +10951,7 @@ client.token_v2.token_stats(
 </dl>
 </details>
 
-<details><summary><code>client.token_v2.<a href="src/drakula_trade/token_v2/client.py">token_traders</a>(...) -> TradersResponse</code></summary>
+<details><summary><code>client.token_v2.<a href="src/opendex/token_v2/client.py">token_traders</a>(...) -> TradersResponse</code></summary>
 <dl>
 <dd>
 
@@ -10964,9 +10964,9 @@ client.token_v2.token_stats(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -11042,7 +11042,7 @@ client.token_v2.token_traders(
 </dl>
 </details>
 
-<details><summary><code>client.token_v2.<a href="src/drakula_trade/token_v2/client.py">token_trades</a>(...) -> TradesResponse</code></summary>
+<details><summary><code>client.token_v2.<a href="src/opendex/token_v2/client.py">token_trades</a>(...) -> TradesResponse</code></summary>
 <dl>
 <dd>
 
@@ -11055,9 +11055,9 @@ client.token_v2.token_traders(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -11166,7 +11166,7 @@ client.token_v2.token_trades(
 </details>
 
 ## Trade v2
-<details><summary><code>client.trade_v2.<a href="src/drakula_trade/trade_v2/client.py">trade_list_active</a>(...) -> PaginatedTradeResponse</code></summary>
+<details><summary><code>client.trade_v2.<a href="src/opendex/trade_v2/client.py">trade_list_active</a>(...) -> PaginatedTradeResponse</code></summary>
 <dl>
 <dd>
 
@@ -11179,9 +11179,9 @@ client.token_v2.token_trades(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -11248,7 +11248,7 @@ client.trade_v2.trade_list_active(
 </dl>
 </details>
 
-<details><summary><code>client.trade_v2.<a href="src/drakula_trade/trade_v2/client.py">trade_list_completed</a>(...) -> PaginatedTradeResponse</code></summary>
+<details><summary><code>client.trade_v2.<a href="src/opendex/trade_v2/client.py">trade_list_completed</a>(...) -> PaginatedTradeResponse</code></summary>
 <dl>
 <dd>
 
@@ -11261,9 +11261,9 @@ client.trade_v2.trade_list_active(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -11330,7 +11330,7 @@ client.trade_v2.trade_list_completed(
 </dl>
 </details>
 
-<details><summary><code>client.trade_v2.<a href="src/drakula_trade/trade_v2/client.py">trade_create_buy</a>(...) -> TradeIdResponse</code></summary>
+<details><summary><code>client.trade_v2.<a href="src/opendex/trade_v2/client.py">trade_create_buy</a>(...) -> TradeIdResponse</code></summary>
 <dl>
 <dd>
 
@@ -11343,9 +11343,9 @@ client.trade_v2.trade_list_completed(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -11446,7 +11446,7 @@ client.trade_v2.trade_create_buy(
 </dl>
 </details>
 
-<details><summary><code>client.trade_v2.<a href="src/drakula_trade/trade_v2/client.py">trade_get_fee_estimate</a>(...) -> FeeEstimateResponse</code></summary>
+<details><summary><code>client.trade_v2.<a href="src/opendex/trade_v2/client.py">trade_get_fee_estimate</a>(...) -> FeeEstimateResponse</code></summary>
 <dl>
 <dd>
 
@@ -11459,9 +11459,9 @@ client.trade_v2.trade_create_buy(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -11513,7 +11513,7 @@ client.trade_v2.trade_get_fee_estimate(
 </dl>
 </details>
 
-<details><summary><code>client.trade_v2.<a href="src/drakula_trade/trade_v2/client.py">trade_create_sell</a>(...) -> TradeIdResponse</code></summary>
+<details><summary><code>client.trade_v2.<a href="src/opendex/trade_v2/client.py">trade_create_sell</a>(...) -> TradeIdResponse</code></summary>
 <dl>
 <dd>
 
@@ -11526,9 +11526,9 @@ client.trade_v2.trade_get_fee_estimate(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi, CreateSellType_FromTrade
+from opendex import OpenDexApi, CreateSellType_FromTrade
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -11608,7 +11608,7 @@ client.trade_v2.trade_create_sell(
 </dl>
 </details>
 
-<details><summary><code>client.trade_v2.<a href="src/drakula_trade/trade_v2/client.py">trade_get</a>(...) -> TradeResponse</code></summary>
+<details><summary><code>client.trade_v2.<a href="src/opendex/trade_v2/client.py">trade_get</a>(...) -> TradeResponse</code></summary>
 <dl>
 <dd>
 
@@ -11621,9 +11621,9 @@ client.trade_v2.trade_create_sell(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -11666,7 +11666,7 @@ client.trade_v2.trade_get(
 </dl>
 </details>
 
-<details><summary><code>client.trade_v2.<a href="src/drakula_trade/trade_v2/client.py">trade_abort</a>(...) -> TradeIdResponse</code></summary>
+<details><summary><code>client.trade_v2.<a href="src/opendex/trade_v2/client.py">trade_abort</a>(...) -> TradeIdResponse</code></summary>
 <dl>
 <dd>
 
@@ -11679,9 +11679,9 @@ client.trade_v2.trade_get(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -11724,7 +11724,7 @@ client.trade_v2.trade_abort(
 </dl>
 </details>
 
-<details><summary><code>client.trade_v2.<a href="src/drakula_trade/trade_v2/client.py">trade_dismiss</a>(...) -> TradeIdResponse</code></summary>
+<details><summary><code>client.trade_v2.<a href="src/opendex/trade_v2/client.py">trade_dismiss</a>(...) -> TradeIdResponse</code></summary>
 <dl>
 <dd>
 
@@ -11737,9 +11737,9 @@ client.trade_v2.trade_abort(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -11782,7 +11782,7 @@ client.trade_v2.trade_dismiss(
 </dl>
 </details>
 
-<details><summary><code>client.trade_v2.<a href="src/drakula_trade/trade_v2/client.py">trade_update_position</a>(...) -> IdResponse</code></summary>
+<details><summary><code>client.trade_v2.<a href="src/opendex/trade_v2/client.py">trade_update_position</a>(...) -> IdResponse</code></summary>
 <dl>
 <dd>
 
@@ -11795,9 +11795,9 @@ client.trade_v2.trade_dismiss(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -11848,7 +11848,7 @@ client.trade_v2.trade_update_position(
 </dl>
 </details>
 
-<details><summary><code>client.trade_v2.<a href="src/drakula_trade/trade_v2/client.py">trade_update_stop_loss</a>(...) -> IdResponse</code></summary>
+<details><summary><code>client.trade_v2.<a href="src/opendex/trade_v2/client.py">trade_update_stop_loss</a>(...) -> IdResponse</code></summary>
 <dl>
 <dd>
 
@@ -11861,9 +11861,9 @@ client.trade_v2.trade_update_position(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -11914,7 +11914,7 @@ client.trade_v2.trade_update_stop_loss(
 </dl>
 </details>
 
-<details><summary><code>client.trade_v2.<a href="src/drakula_trade/trade_v2/client.py">trade_add_target</a>(...) -> IdResponse</code></summary>
+<details><summary><code>client.trade_v2.<a href="src/opendex/trade_v2/client.py">trade_add_target</a>(...) -> IdResponse</code></summary>
 <dl>
 <dd>
 
@@ -11927,9 +11927,9 @@ client.trade_v2.trade_update_stop_loss(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi, V2SellTargetType_Multiple
+from opendex import OpenDexApi, V2SellTargetType_Multiple
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -11984,7 +11984,7 @@ client.trade_v2.trade_add_target(
 </dl>
 </details>
 
-<details><summary><code>client.trade_v2.<a href="src/drakula_trade/trade_v2/client.py">trade_delete_target</a>(...) -> IdResponse</code></summary>
+<details><summary><code>client.trade_v2.<a href="src/opendex/trade_v2/client.py">trade_delete_target</a>(...) -> IdResponse</code></summary>
 <dl>
 <dd>
 
@@ -11997,9 +11997,9 @@ client.trade_v2.trade_add_target(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -12051,7 +12051,7 @@ client.trade_v2.trade_delete_target(
 </dl>
 </details>
 
-<details><summary><code>client.trade_v2.<a href="src/drakula_trade/trade_v2/client.py">trade_update_target</a>(...) -> IdResponse</code></summary>
+<details><summary><code>client.trade_v2.<a href="src/opendex/trade_v2/client.py">trade_update_target</a>(...) -> IdResponse</code></summary>
 <dl>
 <dd>
 
@@ -12064,9 +12064,9 @@ client.trade_v2.trade_delete_target(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi, V2SellTargetType_Multiple
+from opendex import OpenDexApi, V2SellTargetType_Multiple
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -12131,7 +12131,7 @@ client.trade_v2.trade_update_target(
 </details>
 
 ## User List v2
-<details><summary><code>client.user_list_v2.<a href="src/drakula_trade/user_list_v2/client.py">user_list_list</a>(...) -> PaginatedUserListResponse</code></summary>
+<details><summary><code>client.user_list_v2.<a href="src/opendex/user_list_v2/client.py">user_list_list</a>(...) -> PaginatedUserListResponse</code></summary>
 <dl>
 <dd>
 
@@ -12144,9 +12144,9 @@ client.trade_v2.trade_update_target(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -12195,7 +12195,7 @@ client.user_list_v2.user_list_list()
 </dl>
 </details>
 
-<details><summary><code>client.user_list_v2.<a href="src/drakula_trade/user_list_v2/client.py">user_list_create</a>(...) -> IdResponse</code></summary>
+<details><summary><code>client.user_list_v2.<a href="src/opendex/user_list_v2/client.py">user_list_create</a>(...) -> IdResponse</code></summary>
 <dl>
 <dd>
 
@@ -12208,9 +12208,9 @@ client.user_list_v2.user_list_list()
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi, TokenFilter
+from opendex import OpenDexApi, TokenFilter
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -12254,7 +12254,7 @@ client.user_list_v2.user_list_create(
 </dl>
 </details>
 
-<details><summary><code>client.user_list_v2.<a href="src/drakula_trade/user_list_v2/client.py">user_list_update</a>(...) -> IdResponse</code></summary>
+<details><summary><code>client.user_list_v2.<a href="src/opendex/user_list_v2/client.py">user_list_update</a>(...) -> IdResponse</code></summary>
 <dl>
 <dd>
 
@@ -12267,9 +12267,9 @@ client.user_list_v2.user_list_create(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi, TokenFilter
+from opendex import OpenDexApi, TokenFilter
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -12322,7 +12322,7 @@ client.user_list_v2.user_list_update(
 </dl>
 </details>
 
-<details><summary><code>client.user_list_v2.<a href="src/drakula_trade/user_list_v2/client.py">user_list_delete</a>(...) -> IdResponse</code></summary>
+<details><summary><code>client.user_list_v2.<a href="src/opendex/user_list_v2/client.py">user_list_delete</a>(...) -> IdResponse</code></summary>
 <dl>
 <dd>
 
@@ -12335,9 +12335,9 @@ client.user_list_v2.user_list_update(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -12381,7 +12381,7 @@ client.user_list_v2.user_list_delete(
 </details>
 
 ## User v2
-<details><summary><code>client.user_v2.<a href="src/drakula_trade/user_v2/client.py">user_get_favourites</a>(...) -> PaginatedFavouriteResponse</code></summary>
+<details><summary><code>client.user_v2.<a href="src/opendex/user_v2/client.py">user_get_favourites</a>(...) -> PaginatedFavouriteResponse</code></summary>
 <dl>
 <dd>
 
@@ -12394,9 +12394,9 @@ client.user_list_v2.user_list_delete(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -12445,7 +12445,7 @@ client.user_v2.user_get_favourites()
 </dl>
 </details>
 
-<details><summary><code>client.user_v2.<a href="src/drakula_trade/user_v2/client.py">user_add_favourite</a>(...)</code></summary>
+<details><summary><code>client.user_v2.<a href="src/opendex/user_v2/client.py">user_add_favourite</a>(...)</code></summary>
 <dl>
 <dd>
 
@@ -12458,9 +12458,9 @@ client.user_v2.user_get_favourites()
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -12512,7 +12512,7 @@ client.user_v2.user_add_favourite(
 </dl>
 </details>
 
-<details><summary><code>client.user_v2.<a href="src/drakula_trade/user_v2/client.py">user_remove_favourite</a>(...)</code></summary>
+<details><summary><code>client.user_v2.<a href="src/opendex/user_v2/client.py">user_remove_favourite</a>(...)</code></summary>
 <dl>
 <dd>
 
@@ -12525,9 +12525,9 @@ client.user_v2.user_add_favourite(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -12579,7 +12579,7 @@ client.user_v2.user_remove_favourite(
 </dl>
 </details>
 
-<details><summary><code>client.user_v2.<a href="src/drakula_trade/user_v2/client.py">user_get_followers</a>(...) -> PaginatedProfileResponse</code></summary>
+<details><summary><code>client.user_v2.<a href="src/opendex/user_v2/client.py">user_get_followers</a>(...) -> PaginatedProfileResponse</code></summary>
 <dl>
 <dd>
 
@@ -12592,9 +12592,9 @@ client.user_v2.user_remove_favourite(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -12643,7 +12643,7 @@ client.user_v2.user_get_followers()
 </dl>
 </details>
 
-<details><summary><code>client.user_v2.<a href="src/drakula_trade/user_v2/client.py">user_get_following</a>(...) -> PaginatedProfileResponse</code></summary>
+<details><summary><code>client.user_v2.<a href="src/opendex/user_v2/client.py">user_get_following</a>(...) -> PaginatedProfileResponse</code></summary>
 <dl>
 <dd>
 
@@ -12656,9 +12656,9 @@ client.user_v2.user_get_followers()
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -12707,7 +12707,7 @@ client.user_v2.user_get_following()
 </dl>
 </details>
 
-<details><summary><code>client.user_v2.<a href="src/drakula_trade/user_v2/client.py">user_get_profile</a>() -> ProfileResponse</code></summary>
+<details><summary><code>client.user_v2.<a href="src/opendex/user_v2/client.py">user_get_profile</a>() -> ProfileResponse</code></summary>
 <dl>
 <dd>
 
@@ -12720,9 +12720,9 @@ client.user_v2.user_get_following()
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -12755,7 +12755,7 @@ client.user_v2.user_get_profile()
 </dl>
 </details>
 
-<details><summary><code>client.user_v2.<a href="src/drakula_trade/user_v2/client.py">user_upload_profile_picture</a>(...) -> ProfilePictureResponse</code></summary>
+<details><summary><code>client.user_v2.<a href="src/opendex/user_v2/client.py">user_upload_profile_picture</a>(...) -> ProfilePictureResponse</code></summary>
 <dl>
 <dd>
 
@@ -12768,9 +12768,9 @@ client.user_v2.user_get_profile()
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -12813,7 +12813,7 @@ client.user_v2.user_upload_profile_picture(
 </dl>
 </details>
 
-<details><summary><code>client.user_v2.<a href="src/drakula_trade/user_v2/client.py">user_search</a>(...) -> typing.List[ProfileResponse]</code></summary>
+<details><summary><code>client.user_v2.<a href="src/opendex/user_v2/client.py">user_search</a>(...) -> typing.List[ProfileResponse]</code></summary>
 <dl>
 <dd>
 
@@ -12826,9 +12826,9 @@ client.user_v2.user_upload_profile_picture(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -12869,7 +12869,7 @@ client.user_v2.user_search()
 </dl>
 </details>
 
-<details><summary><code>client.user_v2.<a href="src/drakula_trade/user_v2/client.py">user_get_settings</a>() -> SettingsResponse</code></summary>
+<details><summary><code>client.user_v2.<a href="src/opendex/user_v2/client.py">user_get_settings</a>() -> SettingsResponse</code></summary>
 <dl>
 <dd>
 
@@ -12882,9 +12882,9 @@ client.user_v2.user_search()
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -12917,7 +12917,7 @@ client.user_v2.user_get_settings()
 </dl>
 </details>
 
-<details><summary><code>client.user_v2.<a href="src/drakula_trade/user_v2/client.py">user_update_settings</a>(...) -> SettingsResponse</code></summary>
+<details><summary><code>client.user_v2.<a href="src/opendex/user_v2/client.py">user_update_settings</a>(...) -> SettingsResponse</code></summary>
 <dl>
 <dd>
 
@@ -12930,9 +12930,9 @@ client.user_v2.user_get_settings()
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi, UserSettings
+from opendex import OpenDexApi, UserSettings
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -12980,7 +12980,7 @@ client.user_v2.user_update_settings(
 </dl>
 </details>
 
-<details><summary><code>client.user_v2.<a href="src/drakula_trade/user_v2/client.py">user_get_stats</a>() -> TradeStatsResponse</code></summary>
+<details><summary><code>client.user_v2.<a href="src/opendex/user_v2/client.py">user_get_stats</a>() -> TradeStatsResponse</code></summary>
 <dl>
 <dd>
 
@@ -12993,9 +12993,9 @@ client.user_v2.user_update_settings(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -13028,7 +13028,7 @@ client.user_v2.user_get_stats()
 </dl>
 </details>
 
-<details><summary><code>client.user_v2.<a href="src/drakula_trade/user_v2/client.py">user_get_trade_configs</a>() -> TradeConfigsResponse</code></summary>
+<details><summary><code>client.user_v2.<a href="src/opendex/user_v2/client.py">user_get_trade_configs</a>() -> TradeConfigsResponse</code></summary>
 <dl>
 <dd>
 
@@ -13041,9 +13041,9 @@ client.user_v2.user_get_stats()
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -13076,7 +13076,7 @@ client.user_v2.user_get_trade_configs()
 </dl>
 </details>
 
-<details><summary><code>client.user_v2.<a href="src/drakula_trade/user_v2/client.py">user_create_trade_config</a>(...) -> V2TradeConfigResponse</code></summary>
+<details><summary><code>client.user_v2.<a href="src/opendex/user_v2/client.py">user_create_trade_config</a>(...) -> V2TradeConfigResponse</code></summary>
 <dl>
 <dd>
 
@@ -13103,9 +13103,9 @@ Creates a new trade config preset. Max 10 configs per user. If `default` is `tru
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi, V2TradeConfig
+from opendex import OpenDexApi, V2TradeConfig
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -13165,7 +13165,7 @@ client.user_v2.user_create_trade_config(
 </dl>
 </details>
 
-<details><summary><code>client.user_v2.<a href="src/drakula_trade/user_v2/client.py">user_get_default_trade_config</a>() -> V2TradeConfigResponse</code></summary>
+<details><summary><code>client.user_v2.<a href="src/opendex/user_v2/client.py">user_get_default_trade_config</a>() -> V2TradeConfigResponse</code></summary>
 <dl>
 <dd>
 
@@ -13192,9 +13192,9 @@ Returns the trade config marked as `default: true`, if one exists. The default c
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -13227,7 +13227,7 @@ client.user_v2.user_get_default_trade_config()
 </dl>
 </details>
 
-<details><summary><code>client.user_v2.<a href="src/drakula_trade/user_v2/client.py">user_update_trade_config</a>(...) -> V2TradeConfigResponse</code></summary>
+<details><summary><code>client.user_v2.<a href="src/opendex/user_v2/client.py">user_update_trade_config</a>(...) -> V2TradeConfigResponse</code></summary>
 <dl>
 <dd>
 
@@ -13254,9 +13254,9 @@ Updates an existing trade config. All fields are optional — only provided fiel
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -13323,7 +13323,7 @@ client.user_v2.user_update_trade_config(
 </dl>
 </details>
 
-<details><summary><code>client.user_v2.<a href="src/drakula_trade/user_v2/client.py">user_delete_trade_config</a>(...)</code></summary>
+<details><summary><code>client.user_v2.<a href="src/opendex/user_v2/client.py">user_delete_trade_config</a>(...)</code></summary>
 <dl>
 <dd>
 
@@ -13336,9 +13336,9 @@ client.user_v2.user_update_trade_config(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -13381,7 +13381,7 @@ client.user_v2.user_delete_trade_config(
 </dl>
 </details>
 
-<details><summary><code>client.user_v2.<a href="src/drakula_trade/user_v2/client.py">user_get_transaction_errors</a>(...) -> PaginatedTransactionErrorResponse</code></summary>
+<details><summary><code>client.user_v2.<a href="src/opendex/user_v2/client.py">user_get_transaction_errors</a>(...) -> PaginatedTransactionErrorResponse</code></summary>
 <dl>
 <dd>
 
@@ -13394,9 +13394,9 @@ client.user_v2.user_delete_trade_config(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -13461,7 +13461,7 @@ client.user_v2.user_get_transaction_errors()
 </dl>
 </details>
 
-<details><summary><code>client.user_v2.<a href="src/drakula_trade/user_v2/client.py">user_set_username</a>(...)</code></summary>
+<details><summary><code>client.user_v2.<a href="src/opendex/user_v2/client.py">user_set_username</a>(...)</code></summary>
 <dl>
 <dd>
 
@@ -13474,9 +13474,9 @@ client.user_v2.user_get_transaction_errors()
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -13519,7 +13519,7 @@ client.user_v2.user_set_username(
 </dl>
 </details>
 
-<details><summary><code>client.user_v2.<a href="src/drakula_trade/user_v2/client.py">user_get_profile_by_id</a>(...) -> ProfileResponse</code></summary>
+<details><summary><code>client.user_v2.<a href="src/opendex/user_v2/client.py">user_get_profile_by_id</a>(...) -> ProfileResponse</code></summary>
 <dl>
 <dd>
 
@@ -13532,9 +13532,9 @@ client.user_v2.user_set_username(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -13577,7 +13577,7 @@ client.user_v2.user_get_profile_by_id(
 </dl>
 </details>
 
-<details><summary><code>client.user_v2.<a href="src/drakula_trade/user_v2/client.py">user_follow</a>(...)</code></summary>
+<details><summary><code>client.user_v2.<a href="src/opendex/user_v2/client.py">user_follow</a>(...)</code></summary>
 <dl>
 <dd>
 
@@ -13590,9 +13590,9 @@ client.user_v2.user_get_profile_by_id(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -13635,7 +13635,7 @@ client.user_v2.user_follow(
 </dl>
 </details>
 
-<details><summary><code>client.user_v2.<a href="src/drakula_trade/user_v2/client.py">user_unfollow</a>(...)</code></summary>
+<details><summary><code>client.user_v2.<a href="src/opendex/user_v2/client.py">user_unfollow</a>(...)</code></summary>
 <dl>
 <dd>
 
@@ -13648,9 +13648,9 @@ client.user_v2.user_follow(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -13694,7 +13694,7 @@ client.user_v2.user_unfollow(
 </details>
 
 ## Wallet v2
-<details><summary><code>client.wallet_v2.<a href="src/drakula_trade/wallet_v2/client.py">wallet_leaderboard</a>(...) -> LeaderboardResponse</code></summary>
+<details><summary><code>client.wallet_v2.<a href="src/opendex/wallet_v2/client.py">wallet_leaderboard</a>(...) -> LeaderboardResponse</code></summary>
 <dl>
 <dd>
 
@@ -13707,9 +13707,9 @@ client.user_v2.user_unfollow(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -13858,7 +13858,7 @@ client.wallet_v2.wallet_leaderboard(
 </dl>
 </details>
 
-<details><summary><code>client.wallet_v2.<a href="src/drakula_trade/wallet_v2/client.py">wallet_overview</a>(...) -> WalletOverviewResponse</code></summary>
+<details><summary><code>client.wallet_v2.<a href="src/opendex/wallet_v2/client.py">wallet_overview</a>(...) -> WalletOverviewResponse</code></summary>
 <dl>
 <dd>
 
@@ -13871,9 +13871,9 @@ client.wallet_v2.wallet_leaderboard(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -13934,7 +13934,7 @@ client.wallet_v2.wallet_overview(
 </dl>
 </details>
 
-<details><summary><code>client.wallet_v2.<a href="src/drakula_trade/wallet_v2/client.py">wallet_swaps</a>(...) -> PaginatedWalletSwapResponse</code></summary>
+<details><summary><code>client.wallet_v2.<a href="src/opendex/wallet_v2/client.py">wallet_swaps</a>(...) -> PaginatedWalletSwapResponse</code></summary>
 <dl>
 <dd>
 
@@ -13947,9 +13947,9 @@ client.wallet_v2.wallet_overview(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -14017,7 +14017,7 @@ client.wallet_v2.wallet_swaps(
 </dl>
 </details>
 
-<details><summary><code>client.wallet_v2.<a href="src/drakula_trade/wallet_v2/client.py">v2wallet_tokens</a>(...) -> WalletTokensResponse</code></summary>
+<details><summary><code>client.wallet_v2.<a href="src/opendex/wallet_v2/client.py">v2wallet_tokens</a>(...) -> WalletTokensResponse</code></summary>
 <dl>
 <dd>
 
@@ -14030,9 +14030,9 @@ client.wallet_v2.wallet_swaps(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -14117,7 +14117,7 @@ client.wallet_v2.v2wallet_tokens(
 </dl>
 </details>
 
-<details><summary><code>client.wallet_v2.<a href="src/drakula_trade/wallet_v2/client.py">wallet_token_pnl</a>(...) -> WalletTokenPnlDetailResponse</code></summary>
+<details><summary><code>client.wallet_v2.<a href="src/opendex/wallet_v2/client.py">wallet_token_pnl</a>(...) -> WalletTokenPnlDetailResponse</code></summary>
 <dl>
 <dd>
 
@@ -14130,9 +14130,9 @@ client.wallet_v2.v2wallet_tokens(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -14202,7 +14202,7 @@ client.wallet_v2.wallet_token_pnl(
 </dl>
 </details>
 
-<details><summary><code>client.wallet_v2.<a href="src/drakula_trade/wallet_v2/client.py">wallet_token_swaps</a>(...) -> PaginatedTokenSwapResponse</code></summary>
+<details><summary><code>client.wallet_v2.<a href="src/opendex/wallet_v2/client.py">wallet_token_swaps</a>(...) -> PaginatedTokenSwapResponse</code></summary>
 <dl>
 <dd>
 
@@ -14215,9 +14215,9 @@ client.wallet_v2.wallet_token_pnl(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -14295,7 +14295,7 @@ client.wallet_v2.wallet_token_swaps(
 </details>
 
 ## Watchlist v2
-<details><summary><code>client.watchlist_v2.<a href="src/drakula_trade/watchlist_v2/client.py">watchlist_get_builtin_calls</a>(...) -> WatchlistCallResponse</code></summary>
+<details><summary><code>client.watchlist_v2.<a href="src/opendex/watchlist_v2/client.py">watchlist_get_builtin_calls</a>(...) -> WatchlistCallResponse</code></summary>
 <dl>
 <dd>
 
@@ -14308,9 +14308,9 @@ client.wallet_v2.wallet_token_swaps(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -14438,7 +14438,7 @@ client.watchlist_v2.watchlist_get_builtin_calls(
 </dl>
 </details>
 
-<details><summary><code>client.watchlist_v2.<a href="src/drakula_trade/watchlist_v2/client.py">watchlist_get_calls</a>(...) -> WatchlistCallResponse</code></summary>
+<details><summary><code>client.watchlist_v2.<a href="src/opendex/watchlist_v2/client.py">watchlist_get_calls</a>(...) -> WatchlistCallResponse</code></summary>
 <dl>
 <dd>
 
@@ -14451,9 +14451,9 @@ client.watchlist_v2.watchlist_get_builtin_calls(
 <dd>
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )

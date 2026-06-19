@@ -1,9 +1,9 @@
-# DrakulaTrade Python Library
+# OpenDexTrade Python Library
 
-[![fern shield](https://img.shields.io/badge/%F0%9F%8C%BF-Built%20with%20Fern-brightgreen)](https://buildwithfern.com?utm_source=github&utm_medium=github&utm_campaign=readme&utm_source=DrakulaTrade%2FPython)
-[![pypi](https://img.shields.io/pypi/v/drakula_trade)](https://pypi.python.org/pypi/drakula_trade)
+[![fern shield](https://img.shields.io/badge/%F0%9F%8C%BF-Built%20with%20Fern-brightgreen)](https://buildwithfern.com?utm_source=github&utm_medium=github&utm_campaign=readme&utm_source=OpenDexTrade%2FPython)
+[![pypi](https://img.shields.io/pypi/v/opendex)](https://pypi.python.org/pypi/opendex)
 
-The DrakulaTrade Python library provides convenient access to the DrakulaTrade APIs from Python.
+The OpenDexTrade Python library provides convenient access to the OpenDexTrade APIs from Python.
 
 ## Table of Contents
 
@@ -22,7 +22,7 @@ The DrakulaTrade Python library provides convenient access to the DrakulaTrade A
 ## Installation
 
 ```sh
-pip install drakula_trade
+pip install opendex
 ```
 
 ## Reference
@@ -34,9 +34,9 @@ A full reference for this library is available [here](./reference.md).
 Instantiate and use the client with the following:
 
 ```python
-from drakula_trade import DrakulaTradeApi, CreateChainConfig, SwapAmountType_Native, PrioritySettings, V2PositionRequest, V2SellTargetType_Multiple
+from opendex import OpenDexApi, CreateChainConfig, SwapAmountType_Native, PrioritySettings, V2PositionRequest, V2SellTargetType_Multiple
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -79,9 +79,9 @@ The SDK also exports an `async` client so that you can make non-blocking calls t
 ```python
 import asyncio
 
-from drakula_trade import AsyncDrakulaTradeApi
+from opendex import AsyncOpenDexApi
 
-client = AsyncDrakulaTradeApi(
+client = AsyncOpenDexApi(
     token="<token>",
     base_url="https://yourhost.com/path/to/api",
 )
@@ -128,7 +128,7 @@ When the API returns a non-success status code (4xx or 5xx response), a subclass
 will be thrown.
 
 ```python
-from drakula_trade.core.api_error import ApiError
+from opendex.core.api_error import ApiError
 
 try:
     client.autobuy_v2.autobuy_create_bot(...)
@@ -145,9 +145,9 @@ The SDK provides access to raw response data, including headers, through the `.w
 The `.with_raw_response` property returns a "raw" client that can be used to access the `.headers` and `.data` attributes.
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(...)
+client = OpenDexApi(...)
 response = client.autobuy_v2.with_raw_response.autobuy_create_bot(...)
 print(response.headers)  # access the response headers
 print(response.status_code)  # access the response status code
@@ -189,9 +189,9 @@ client.autobuy_v2.autobuy_create_bot(..., request_options={
 The SDK defaults to a 60 second timeout. You can configure this with a timeout option at the client or request level.
 
 ```python
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(..., timeout=20.0)
+client = OpenDexApi(..., timeout=20.0)
 
 # Override timeout for a specific method
 client.autobuy_v2.autobuy_create_bot(..., request_options={
@@ -206,9 +206,9 @@ and transports.
 
 ```python
 import httpx
-from drakula_trade import DrakulaTradeApi
+from opendex import OpenDexApi
 
-client = DrakulaTradeApi(
+client = OpenDexApi(
     ...,
     httpx_client=httpx.Client(
         proxy="http://my.test.proxy.example.com",

@@ -75,9 +75,9 @@ class TradeV2Client:
 
         Examples
         --------
-        from drakula_trade import DrakulaTradeApi
+        from opendex import OpenDexApi
 
-        client = DrakulaTradeApi(
+        client = OpenDexApi(
             token="YOUR_TOKEN",
             base_url="https://yourhost.com/path/to/api",
         )
@@ -120,9 +120,9 @@ class TradeV2Client:
 
         Examples
         --------
-        from drakula_trade import DrakulaTradeApi
+        from opendex import OpenDexApi
 
-        client = DrakulaTradeApi(
+        client = OpenDexApi(
             token="YOUR_TOKEN",
             base_url="https://yourhost.com/path/to/api",
         )
@@ -179,9 +179,9 @@ class TradeV2Client:
 
         Examples
         --------
-        from drakula_trade import DrakulaTradeApi
+        from opendex import OpenDexApi
 
-        client = DrakulaTradeApi(
+        client = OpenDexApi(
             token="YOUR_TOKEN",
             base_url="https://yourhost.com/path/to/api",
         )
@@ -225,9 +225,9 @@ class TradeV2Client:
 
         Examples
         --------
-        from drakula_trade import DrakulaTradeApi
+        from opendex import OpenDexApi
 
-        client = DrakulaTradeApi(
+        client = OpenDexApi(
             token="YOUR_TOKEN",
             base_url="https://yourhost.com/path/to/api",
         )
@@ -273,9 +273,9 @@ class TradeV2Client:
 
         Examples
         --------
-        from drakula_trade import CreateSellType_FromTrade, DrakulaTradeApi
+        from opendex import CreateSellType_FromTrade, OpenDexApi
 
-        client = DrakulaTradeApi(
+        client = OpenDexApi(
             token="YOUR_TOKEN",
             base_url="https://yourhost.com/path/to/api",
         )
@@ -314,9 +314,9 @@ class TradeV2Client:
 
         Examples
         --------
-        from drakula_trade import DrakulaTradeApi
+        from opendex import OpenDexApi
 
-        client = DrakulaTradeApi(
+        client = OpenDexApi(
             token="YOUR_TOKEN",
             base_url="https://yourhost.com/path/to/api",
         )
@@ -343,9 +343,9 @@ class TradeV2Client:
 
         Examples
         --------
-        from drakula_trade import DrakulaTradeApi
+        from opendex import OpenDexApi
 
-        client = DrakulaTradeApi(
+        client = OpenDexApi(
             token="YOUR_TOKEN",
             base_url="https://yourhost.com/path/to/api",
         )
@@ -374,9 +374,9 @@ class TradeV2Client:
 
         Examples
         --------
-        from drakula_trade import DrakulaTradeApi
+        from opendex import OpenDexApi
 
-        client = DrakulaTradeApi(
+        client = OpenDexApi(
             token="YOUR_TOKEN",
             base_url="https://yourhost.com/path/to/api",
         )
@@ -456,9 +456,9 @@ class TradeV2Client:
 
         Examples
         --------
-        from drakula_trade import DrakulaTradeApi
+        from opendex import OpenDexApi
 
-        client = DrakulaTradeApi(
+        client = OpenDexApi(
             token="YOUR_TOKEN",
             base_url="https://yourhost.com/path/to/api",
         )
@@ -512,9 +512,9 @@ class TradeV2Client:
 
         Examples
         --------
-        from drakula_trade import DrakulaTradeApi
+        from opendex import OpenDexApi
 
-        client = DrakulaTradeApi(
+        client = OpenDexApi(
             token="YOUR_TOKEN",
             base_url="https://yourhost.com/path/to/api",
         )
@@ -547,9 +547,9 @@ class TradeV2Client:
 
         Examples
         --------
-        from drakula_trade import DrakulaTradeApi, V2SellTargetType_Multiple
+        from opendex import OpenDexApi, V2SellTargetType_Multiple
 
-        client = DrakulaTradeApi(
+        client = OpenDexApi(
             token="YOUR_TOKEN",
             base_url="https://yourhost.com/path/to/api",
         )
@@ -584,9 +584,9 @@ class TradeV2Client:
 
         Examples
         --------
-        from drakula_trade import DrakulaTradeApi
+        from opendex import OpenDexApi
 
-        client = DrakulaTradeApi(
+        client = OpenDexApi(
             token="YOUR_TOKEN",
             base_url="https://yourhost.com/path/to/api",
         )
@@ -625,9 +625,9 @@ class TradeV2Client:
 
         Examples
         --------
-        from drakula_trade import DrakulaTradeApi, V2SellTargetType_Multiple
+        from opendex import OpenDexApi, V2SellTargetType_Multiple
 
-        client = DrakulaTradeApi(
+        client = OpenDexApi(
             token="YOUR_TOKEN",
             base_url="https://yourhost.com/path/to/api",
         )
@@ -693,9 +693,9 @@ class AsyncTradeV2Client:
         --------
         import asyncio
 
-        from drakula_trade import AsyncDrakulaTradeApi
+        from opendex import AsyncOpenDexApi
 
-        client = AsyncDrakulaTradeApi(
+        client = AsyncOpenDexApi(
             token="YOUR_TOKEN",
             base_url="https://yourhost.com/path/to/api",
         )
@@ -746,9 +746,9 @@ class AsyncTradeV2Client:
         --------
         import asyncio
 
-        from drakula_trade import AsyncDrakulaTradeApi
+        from opendex import AsyncOpenDexApi
 
-        client = AsyncDrakulaTradeApi(
+        client = AsyncOpenDexApi(
             token="YOUR_TOKEN",
             base_url="https://yourhost.com/path/to/api",
         )
@@ -813,9 +813,9 @@ class AsyncTradeV2Client:
         --------
         import asyncio
 
-        from drakula_trade import AsyncDrakulaTradeApi
+        from opendex import AsyncOpenDexApi
 
-        client = AsyncDrakulaTradeApi(
+        client = AsyncOpenDexApi(
             token="YOUR_TOKEN",
             base_url="https://yourhost.com/path/to/api",
         )
@@ -867,9 +867,9 @@ class AsyncTradeV2Client:
         --------
         import asyncio
 
-        from drakula_trade import AsyncDrakulaTradeApi
+        from opendex import AsyncOpenDexApi
 
-        client = AsyncDrakulaTradeApi(
+        client = AsyncOpenDexApi(
             token="YOUR_TOKEN",
             base_url="https://yourhost.com/path/to/api",
         )
@@ -923,9 +923,9 @@ class AsyncTradeV2Client:
         --------
         import asyncio
 
-        from drakula_trade import AsyncDrakulaTradeApi, CreateSellType_FromTrade
+        from opendex import AsyncOpenDexApi, CreateSellType_FromTrade
 
-        client = AsyncDrakulaTradeApi(
+        client = AsyncOpenDexApi(
             token="YOUR_TOKEN",
             base_url="https://yourhost.com/path/to/api",
         )
@@ -974,9 +974,9 @@ class AsyncTradeV2Client:
         --------
         import asyncio
 
-        from drakula_trade import AsyncDrakulaTradeApi
+        from opendex import AsyncOpenDexApi
 
-        client = AsyncDrakulaTradeApi(
+        client = AsyncOpenDexApi(
             token="YOUR_TOKEN",
             base_url="https://yourhost.com/path/to/api",
         )
@@ -1013,9 +1013,9 @@ class AsyncTradeV2Client:
         --------
         import asyncio
 
-        from drakula_trade import AsyncDrakulaTradeApi
+        from opendex import AsyncOpenDexApi
 
-        client = AsyncDrakulaTradeApi(
+        client = AsyncOpenDexApi(
             token="YOUR_TOKEN",
             base_url="https://yourhost.com/path/to/api",
         )
@@ -1052,9 +1052,9 @@ class AsyncTradeV2Client:
         --------
         import asyncio
 
-        from drakula_trade import AsyncDrakulaTradeApi
+        from opendex import AsyncOpenDexApi
 
-        client = AsyncDrakulaTradeApi(
+        client = AsyncOpenDexApi(
             token="YOUR_TOKEN",
             base_url="https://yourhost.com/path/to/api",
         )
@@ -1142,9 +1142,9 @@ class AsyncTradeV2Client:
         --------
         import asyncio
 
-        from drakula_trade import AsyncDrakulaTradeApi
+        from opendex import AsyncOpenDexApi
 
-        client = AsyncDrakulaTradeApi(
+        client = AsyncOpenDexApi(
             token="YOUR_TOKEN",
             base_url="https://yourhost.com/path/to/api",
         )
@@ -1206,9 +1206,9 @@ class AsyncTradeV2Client:
         --------
         import asyncio
 
-        from drakula_trade import AsyncDrakulaTradeApi
+        from opendex import AsyncOpenDexApi
 
-        client = AsyncDrakulaTradeApi(
+        client = AsyncOpenDexApi(
             token="YOUR_TOKEN",
             base_url="https://yourhost.com/path/to/api",
         )
@@ -1249,9 +1249,9 @@ class AsyncTradeV2Client:
         --------
         import asyncio
 
-        from drakula_trade import AsyncDrakulaTradeApi, V2SellTargetType_Multiple
+        from opendex import AsyncOpenDexApi, V2SellTargetType_Multiple
 
-        client = AsyncDrakulaTradeApi(
+        client = AsyncOpenDexApi(
             token="YOUR_TOKEN",
             base_url="https://yourhost.com/path/to/api",
         )
@@ -1294,9 +1294,9 @@ class AsyncTradeV2Client:
         --------
         import asyncio
 
-        from drakula_trade import AsyncDrakulaTradeApi
+        from opendex import AsyncOpenDexApi
 
-        client = AsyncDrakulaTradeApi(
+        client = AsyncOpenDexApi(
             token="YOUR_TOKEN",
             base_url="https://yourhost.com/path/to/api",
         )
@@ -1343,9 +1343,9 @@ class AsyncTradeV2Client:
         --------
         import asyncio
 
-        from drakula_trade import AsyncDrakulaTradeApi, V2SellTargetType_Multiple
+        from opendex import AsyncOpenDexApi, V2SellTargetType_Multiple
 
-        client = AsyncDrakulaTradeApi(
+        client = AsyncOpenDexApi(
             token="YOUR_TOKEN",
             base_url="https://yourhost.com/path/to/api",
         )

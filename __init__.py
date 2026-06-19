@@ -424,12 +424,12 @@ if typing.TYPE_CHECKING:
         watchlist_v2,
     )
     from ._default_clients import DefaultAioHttpClient, DefaultAsyncHttpxClient
-    from .client import AsyncDrakulaTradeApi, DrakulaTradeApi
+    from .client import AsyncOpenDexApi, OpenDexApi
 _dynamic_imports: typing.Dict[str, str] = {
     "ActivityFilter": ".types",
     "ActivityWindow": ".types",
     "Address": ".types",
-    "AsyncDrakulaTradeApi": ".client",
+    "AsyncOpenDexApi": ".client",
     "AutobotsPageResponse": ".types",
     "AutobuyBotDetailedStatsResponse": ".types",
     "AutobuyBotResponse": ".types",
@@ -477,7 +477,7 @@ _dynamic_imports: typing.Dict[str, str] = {
     "DevTokensStats": ".types",
     "DexFilter": ".types",
     "DialogChatSerde": ".types",
-    "DrakulaTradeApi": ".client",
+    "OpenDexApi": ".client",
     "ErrorResponse": ".types",
     "FavouriteResponse": ".types",
     "FeeEstimateResponse": ".types",
@@ -869,7 +869,7 @@ __all__ = [
     "ActivityFilter",
     "ActivityWindow",
     "Address",
-    "AsyncDrakulaTradeApi",
+    "AsyncOpenDexApi",
     "AutobotsPageResponse",
     "AutobuyBotDetailedStatsResponse",
     "AutobuyBotResponse",
@@ -917,7 +917,7 @@ __all__ = [
     "DevTokensStats",
     "DexFilter",
     "DialogChatSerde",
-    "DrakulaTradeApi",
+    "OpenDexApi",
     "ErrorResponse",
     "FavouriteResponse",
     "FeeEstimateResponse",
