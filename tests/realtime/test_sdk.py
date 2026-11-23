@@ -1,0 +1,86 @@
+from __future__ import annotations
+
+import unittest
+
+try:
+    import httpx
+    from opendex import create_opendex_sdk
+except ImportError:  # pragma: no cover - optional dependency in minimal envs
+    httpx = None  # type: ignore[assignment]
+    create_opendex_sdk = None  # type: ignore[assignment]
+
+ADDRESS = "So11111111111111111111111111111111111111112"
+
+
+@unittest.skipUnless(httpx is not None, "httpx is not installed")
+class CombinedSdkTests(unittest.TestCase):
+    def test_rest_snapshot_and_realtime_bootstrap(self) -> None:
+        requests: list[httpx.Request] = []
+
+        def handler(request: httpx.Request) -> httpx.Response:
+            requests.append(request)
+            return httpx.Response(200, json={"swaps": [{"id": "snap-1"}]})
+
+        client = httpx.Client(transport=httpx.MockTransport(handler))
+        sdk = create_opendex_sdk(
+            base_url="https://api.test",
+            api_key="key",
+            token="jwt",
+            client=client,
+        )
+        session = sdk.create_session(
+            rules=sdk.realtime.standard_rules(),
+            topics=[{"name": f"token:SOL:{ADDRESS}:swaps", "auth": "none"}],
+        )
+        session.connect()
+        handle = sdk.realtime.bootstrap_token_swaps(
+            session,
+            {"chain": "SOL", "address": ADDRESS},
+            {},
+        )
+        subscribe = session.sent[-1]
+        session.receive(
+            {
+                "type": "subscribed",
+                "topic": subscribe["topic"],
+                "subId": "s-1",
+                "requestId": subscribe["requestId"],
+            }
+        )
+
+        self.assertEqual(handle.status, "ready")
+        self.assertEqual(handle.snapshot(), [{"id": "snap-1"}])
+        self.assertEqual(len(requests), 1)
+        self.assertEqual(
+            str(requests[0].url),
+            f"https://api.test/v2/token/SOL/{ADDRESS}/swaps",
+        )
+        self.assertEqual(requests[0].headers["Authorization"], "Bearer jwt")
+        self.assertEqual(requests[0].headers["X-API-Key"], "key")
+
+    def test_scanner_snapshot_uses_json_body(self) -> None:
+        requests: list[httpx.Request] = []
+
+        def handler(request: httpx.Request) -> httpx.Response:
+            requests.append(request)
+            return httpx.Response(200, json={"tokens": [], "stats": {}})
+
+        client = httpx.Client(transport=httpx.MockTransport(handler))
+        sdk = create_opendex_sdk(base_url="https://api.test", client=client)
+        result = sdk.snapshots(
+            "scanner_tokens",
+            {"view": "new", "timeFrame": "1H", "endCursor": "c1"},
+            {"topic": "scanner:tokens", "keyParams": {}, "reason": "initial"},
+        )
+
+        self.assertEqual(result, {"tokens": [], "stats": {}})
+        self.assertEqual(str(requests[0].url), "https://api.test/v2/scanner/tokens")
+        self.assertEqual(requests[0].method, "POST")
+        self.assertEqual(
+            requests[0].content,
+            b'{"view":"new","timeFrame":"1H","cursor":"c1"}',
+        )
+
+
+if __name__ == "__main__":
+    unittest.main()

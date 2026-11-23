@@ -1,0 +1,16 @@
+[project]
+name = "opendex"
+version = "0.1.0"
+description = "OpenDEX REST and realtime SDK"
+requires-python = ">=3.10"
+dependencies = [
+    "httpx>=0.27",
+    "pydantic>=2",
+    "typing-extensions>=4.0",
+]
+
+[project.optional-dependencies]
+websockets = ["websockets>=12"]
+
+[tool.setuptools.packages.find]
+include = ["opendex*"]

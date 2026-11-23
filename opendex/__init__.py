@@ -1,0 +1,39 @@
+"""OpenDEX SDK: generated REST client plus the realtime runtime.
+
+The REST half pulls in httpx/pydantic. It is loaded lazily so the realtime
+runtime remains usable with the standard library alone.
+"""
+
+from __future__ import annotations
+
+import importlib
+from typing import Any
+
+from . import realtime
+
+__all__ = [
+    "OpendexApi",
+    "OpenDexSdk",
+    "RestSnapshotSource",
+    "create_opendex_sdk",
+    "realtime",
+    "rest",
+]
+
+
+def __getattr__(name: str) -> Any:
+    if name == "rest":
+        module = importlib.import_module(f"{__name__}.rest")
+        globals()["rest"] = module
+        return module
+    if name == "OpendexApi":
+        module = importlib.import_module(f"{__name__}.rest.client")
+        value = module.OpendexApi
+        globals()[name] = value
+        return value
+    if name in {"OpenDexSdk", "RestSnapshotSource", "create_opendex_sdk"}:
+        module = importlib.import_module(f"{__name__}.sdk")
+        value = getattr(module, name)
+        globals()[name] = value
+        return value
+    raise AttributeError(f"module {__name__!r} has no attribute {name!r}")
