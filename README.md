@@ -47,10 +47,33 @@ source resolves the rule's OpenAPI operation id through `REST_OPERATIONS`, maps
 - `sdk.rest.auth_v2` — challenge, sign-in, refresh, mobile connect
 - `sdk.realtime` — `RealtimeSession`, generated topic helpers, rules, bootstrap helpers
 - `sdk.snapshots` — REST-backed snapshot source
+- `sdk.withdrawals` — exact-decimal wallet withdrawal preparation
 - `sdk.create_session(...)` — realtime session with snapshots wired
 
 REST resources use Fern cursor pagination (`SyncPager` / `AsyncPager`) where the
 OpenAPI declares it.
+
+## Withdrawals
+
+All referral, wallet, Hyperliquid, and Polymarket withdrawal methods are generated.
+For the legacy two-step wallet flow, use the exact-decimal helper so an 18-decimal RH
+amount is not rounded through `float`:
+
+```python
+prepared = sdk.prepare_wallet_withdrawal_exact(
+    amount="0.123456789012345678",
+    chain="RH",
+    destination_address=address,
+    withdraw_native=True,
+)
+confirmed = sdk.confirm_wallet_withdrawal(
+    transaction_to_sign=prepared.transaction_to_sign,
+    signature=signature,
+)
+```
+
+`managed_transfer` takes atomic units as a string and does not need the helper.
+`referral_create_withdrawal` requires `idempotency_key`.
 
 ## Test
 

@@ -8,6 +8,9 @@ import httpx
 from .realtime import RealtimeSession
 from .realtime.rest_operations_generated import REST_OPERATIONS
 from .rest.client import OpendexApi
+from .rest.types.wallet_withdraw_confirm_response import WalletWithdrawConfirmResponse
+from .rest.types.wallet_withdraw_response import WalletWithdrawResponse
+from .withdrawals import WalletWithdrawalClient
 
 
 def _value(value: Any) -> Any:
@@ -98,10 +101,23 @@ class OpenDexSdk:
     rest: OpendexApi
     realtime: Any
     snapshots: RestSnapshotSource
+    withdrawals: WalletWithdrawalClient
 
     def create_session(self, **options: Any) -> RealtimeSession:
         options.setdefault("snapshot_provider", self.snapshots)
         return RealtimeSession(**options)
+
+    def prepare_wallet_withdrawal_exact(self, **options: Any) -> WalletWithdrawResponse:
+        """Prepare a withdrawal with an exact decimal ``amount`` string."""
+
+        return self.withdrawals.prepare(**options)
+
+    def confirm_wallet_withdrawal(
+        self, **options: Any
+    ) -> WalletWithdrawConfirmResponse:
+        """Confirm a prepared withdrawal through the generated REST client."""
+
+        return self.rest.user_v2.confirm_wallet_withdrawal(**options)
 
 
 def create_opendex_sdk(
@@ -133,4 +149,16 @@ def create_opendex_sdk(
         headers=headers,
         client=http_client,
     )
-    return OpenDexSdk(rest=rest, realtime=realtime, snapshots=snapshots)
+    withdrawals = WalletWithdrawalClient(
+        base_url=base_url,
+        token=token,
+        api_key=api_key,
+        headers=headers,
+        client=http_client,
+    )
+    return OpenDexSdk(
+        rest=rest,
+        realtime=realtime,
+        snapshots=snapshots,
+        withdrawals=withdrawals,
+    )

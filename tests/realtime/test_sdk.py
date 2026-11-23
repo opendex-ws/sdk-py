@@ -58,6 +58,83 @@ class CombinedSdkTests(unittest.TestCase):
         self.assertEqual(requests[0].headers["Authorization"], "Bearer jwt")
         self.assertEqual(requests[0].headers["X-API-Key"], "key")
 
+    def test_exact_wallet_withdrawal_preserves_decimal_amount(self) -> None:
+        requests: list[httpx.Request] = []
+
+        def handler(request: httpx.Request) -> httpx.Response:
+            requests.append(request)
+            return httpx.Response(
+                200,
+                json={
+                    "transactionToSign": "tx",
+                    "sourceAddress": ADDRESS,
+                    "signatureModel": "server",
+                },
+            )
+
+        client = httpx.Client(transport=httpx.MockTransport(handler))
+        sdk = create_opendex_sdk(
+            base_url="https://api.test",
+            api_key="key",
+            token="jwt",
+            client=client,
+        )
+        prepared = sdk.prepare_wallet_withdrawal_exact(
+            amount="0.123456789012345678",
+            chain="RH",
+            destination_address=ADDRESS,
+            withdraw_native=True,
+        )
+
+        self.assertEqual(prepared.transaction_to_sign, "tx")
+        self.assertEqual(len(requests), 1)
+        self.assertEqual(str(requests[0].url), "https://api.test/v2/user/wallets/withdraw")
+        self.assertEqual(requests[0].headers["Authorization"], "Bearer jwt")
+        self.assertEqual(requests[0].headers["X-API-Key"], "key")
+        self.assertIn(b'"amount": 0.123456789012345678', requests[0].content)
+        self.assertNotIn(b"__OPENDEX_EXACT_AMOUNT__", requests[0].content)
+        self.assertNotIn(b'"amount": "', requests[0].content)
+
+    def test_exact_token_withdrawal_uses_token_address(self) -> None:
+        requests: list[httpx.Request] = []
+
+        def handler(request: httpx.Request) -> httpx.Response:
+            requests.append(request)
+            return httpx.Response(
+                200,
+                json={
+                    "transactionToSign": "tx",
+                    "sourceAddress": ADDRESS,
+                    "signatureModel": "server",
+                },
+            )
+
+        client = httpx.Client(transport=httpx.MockTransport(handler))
+        sdk = create_opendex_sdk(base_url="https://api.test", client=client)
+        sdk.prepare_wallet_withdrawal_exact(
+            amount="1.25",
+            chain="SOL",
+            destination_address=ADDRESS,
+            token_address=ADDRESS,
+        )
+
+        self.assertIn(b'"tokenAddress"', requests[0].content)
+        self.assertNotIn(b'"withdrawNative"', requests[0].content)
+
+    def test_exact_wallet_withdrawal_rejects_float_shape(self) -> None:
+        def handler(request: httpx.Request) -> httpx.Response:
+            raise AssertionError("request should not be sent")
+
+        client = httpx.Client(transport=httpx.MockTransport(handler))
+        sdk = create_opendex_sdk(base_url="https://api.test", client=client)
+        with self.assertRaises(ValueError):
+            sdk.prepare_wallet_withdrawal_exact(
+                amount="1e-9",
+                chain="SOL",
+                destination_address=ADDRESS,
+                withdraw_native=True,
+            )
+
     def test_scanner_snapshot_uses_json_body(self) -> None:
         requests: list[httpx.Request] = []
 
