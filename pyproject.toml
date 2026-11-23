@@ -14,3 +14,6 @@ websockets = ["websockets>=12"]
 
 [tool.setuptools.packages.find]
 include = ["opendex*"]
+
+[tool.setuptools.package-data]
+opendex = ["py.typed"]

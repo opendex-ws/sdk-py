@@ -13,10 +13,12 @@ from . import realtime
 
 __all__ = [
     "OpendexApi",
+    "AsyncOpenDexSdk",
     "OpenDexSdk",
     "RestSnapshotSource",
     "WalletWithdrawalClient",
     "create_opendex_sdk",
+    "create_opendex_sdk_async",
     "realtime",
     "rest",
 ]
@@ -32,7 +34,13 @@ def __getattr__(name: str) -> Any:
         value = module.OpendexApi
         globals()[name] = value
         return value
-    if name in {"OpenDexSdk", "RestSnapshotSource", "create_opendex_sdk"}:
+    if name in {
+        "AsyncOpenDexSdk",
+        "OpenDexSdk",
+        "RestSnapshotSource",
+        "create_opendex_sdk",
+        "create_opendex_sdk_async",
+    }:
         module = importlib.import_module(f"{__name__}.sdk")
         value = getattr(module, name)
         globals()[name] = value

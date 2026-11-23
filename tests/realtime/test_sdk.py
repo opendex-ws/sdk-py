@@ -1,13 +1,15 @@
 from __future__ import annotations
 
+import asyncio
 import unittest
 
 try:
     import httpx
-    from opendex import create_opendex_sdk
+    from opendex import create_opendex_sdk, create_opendex_sdk_async
 except ImportError:  # pragma: no cover - optional dependency in minimal envs
     httpx = None  # type: ignore[assignment]
     create_opendex_sdk = None  # type: ignore[assignment]
+    create_opendex_sdk_async = None  # type: ignore[assignment]
 
 ADDRESS = "So11111111111111111111111111111111111111112"
 
@@ -134,6 +136,36 @@ class CombinedSdkTests(unittest.TestCase):
                 destination_address=ADDRESS,
                 withdraw_native=True,
             )
+
+    def test_async_facade_prepares_exact_withdrawal(self) -> None:
+        requests: list[httpx.Request] = []
+
+        def handler(request: httpx.Request) -> httpx.Response:
+            requests.append(request)
+            return httpx.Response(
+                200,
+                json={
+                    "transactionToSign": "tx",
+                    "sourceAddress": ADDRESS,
+                    "signatureModel": "server",
+                },
+            )
+
+        async def run() -> None:
+            client = httpx.AsyncClient(transport=httpx.MockTransport(handler))
+            sdk = create_opendex_sdk_async(base_url="https://api.test", client=client)
+            prepared = await sdk.prepare_wallet_withdrawal_exact(
+                amount="0.123456789012345678",
+                chain="RH",
+                destination_address=ADDRESS,
+                withdraw_native=True,
+            )
+            self.assertEqual(prepared.transaction_to_sign, "tx")
+            await client.aclose()
+
+        asyncio.run(run())
+        self.assertEqual(len(requests), 1)
+        self.assertIn(b'"amount": 0.123456789012345678', requests[0].content)
 
     def test_scanner_snapshot_uses_json_body(self) -> None:
         requests: list[httpx.Request] = []

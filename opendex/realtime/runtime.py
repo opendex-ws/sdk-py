@@ -11,6 +11,7 @@ See:
 
 from __future__ import annotations
 
+import heapq
 import json
 import sys
 from dataclasses import dataclass, field
@@ -74,11 +75,38 @@ def exceeds_depth(value: Any, limit: int) -> bool:
     return False
 
 
+def _json_string_bytes(value: str) -> int:
+    return len(json.dumps(value, ensure_ascii=False).encode("utf-8"))
+
+
 def _frame_size(value: Any) -> int:
+    """Estimate the UTF-8 JSON byte size without serializing the whole frame."""
+
     if isinstance(value, str):
         return len(value.encode("utf-8"))
     if isinstance(value, (bytes, bytearray)):
         return len(value)
+    if value is None:
+        return 4
+    if isinstance(value, bool):
+        return 5 if value else 4
+    if isinstance(value, (int, float)):
+        return len(str(value))
+    if isinstance(value, (list, tuple)):
+        if not value:
+            return 2
+        return 2 + sum(_frame_size(item) for item in value) + len(value) - 1
+    if isinstance(value, dict):
+        if not value:
+            return 2
+        total = 2
+        first = True
+        for key, item in value.items():
+            if not first:
+                total += 1
+            first = False
+            total += _json_string_bytes(str(key)) + 1 + _frame_size(item)
+        return total
     try:
         return len(canonical_json(value).encode("utf-8"))
     except (TypeError, ValueError, RecursionError):
@@ -133,9 +161,13 @@ def canonical_json(value: Any) -> str:
 
 
 def clone(value: Any) -> Any:
-    if value is None:
-        return None
-    return json.loads(json.dumps(value))
+    """Copy JSON-shaped state structurally; hot reducers avoid a JSON round-trip."""
+
+    if isinstance(value, dict):
+        return {key: clone(item) for key, item in value.items()}
+    if isinstance(value, list):
+        return [clone(item) for item in value]
+    return value
 
 
 def deep_equal(left: Any, right: Any) -> bool:
@@ -510,7 +542,7 @@ class RealtimeSession:
         self.system_handlers: list[Callable[[dict], None]] = []
 
         self.now = 0
-        self.timers: list[dict] = []
+        self.timers: list[tuple[int, int, dict]] = []
         self.timer_seq = 0
 
         self.sent: list[dict] = []
@@ -614,7 +646,7 @@ class RealtimeSession:
             "fn": callback,
             "cancelled": False,
         }
-        self.timers.append(timer)
+        heapq.heappush(self.timers, (timer["at"], timer["id"], timer))
         return timer
 
     def cancel_timer(self, timer: dict | None) -> None:
@@ -623,16 +655,15 @@ class RealtimeSession:
 
     def advance_time(self, ms: int) -> None:
         self.now += ms
-        while True:
-            due = sorted(
-                (timer for timer in self.timers if not timer["cancelled"] and timer["at"] <= self.now),
-                key=lambda timer: (timer["at"], timer["id"]),
-            )
-            if not due:
+        while self.timers:
+            at, _, timer = self.timers[0]
+            if timer["cancelled"]:
+                heapq.heappop(self.timers)
+                continue
+            if at > self.now:
                 break
-            timer = due[0]
+            heapq.heappop(self.timers)
             timer["cancelled"] = True
-            self.timers.remove(timer)
             timer["fn"]()
 
     # ------------------------------------------------------------------

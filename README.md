@@ -50,6 +50,29 @@ source resolves the rule's OpenAPI operation id through `REST_OPERATIONS`, maps
 - `sdk.withdrawals` — exact-decimal wallet withdrawal preparation
 - `sdk.create_session(...)` — realtime session with snapshots wired
 
+Async REST facade:
+
+```python
+from opendex import create_opendex_sdk_async
+
+sdk = create_opendex_sdk_async(
+    base_url="https://api.example.com",
+    api_key="api-key",
+    token="jwt",
+)
+profile = await sdk.rest.user_v2.user_get_profile()
+prepared = await sdk.prepare_wallet_withdrawal_exact(
+    amount="0.123456789012345678",
+    chain="RH",
+    destination_address=address,
+    withdraw_native=True,
+)
+```
+
+The realtime session is synchronous by contract; the async facade uses a small sync
+generated REST wrapper for snapshot bootstrap so it does not re-enter the async HTTP
+transport. Exact withdrawals and all normal REST calls use the async transport.
+
 REST resources use Fern cursor pagination (`SyncPager` / `AsyncPager`) where the
 OpenAPI declares it.
 
