@@ -38,7 +38,7 @@ class WalletWithdrawalClient:
         self,
         *,
         base_url: str,
-        token: str | Callable[[], str] | None = None,
+        token: str | Callable[[], str | None] | None = None,
         api_key: str = "",
         headers: Mapping[str, str] | None = None,
         client: httpx.Client | None = None,
