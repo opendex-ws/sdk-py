@@ -1449,10 +1449,16 @@ class RealtimeSession:
             "data": frame.get("data"),
             "meta": frame.get("meta"),
         }
-        for handle in entry.handles:
-            handle.events.append(clone(delivered))
+        if len(entry.handles) == 1:
+            handle = entry.handles[0]
+            handle.events.append(delivered)
             for handler in list(handle.event_handlers):
-                handler(clone(delivered))
+                handler(delivered)
+        else:
+            for handle in entry.handles:
+                handle.events.append(clone(delivered))
+                for handler in list(handle.event_handlers):
+                    handler(clone(delivered))
         return delivered
 
     # ------------------------------------------------------------------
