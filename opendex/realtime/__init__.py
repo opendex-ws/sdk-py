@@ -14,6 +14,7 @@ from .runtime import (
     TokenProvider,
     topic_matches,
 )
+from .errors import RealtimeError
 from .standard_rules import STANDARD_RULES, standard_rules
 from .topics_generated import *  # noqa: F401,F403
 from .transport import (
@@ -35,6 +36,7 @@ __all__ = list(
             "Handle",
             "RealtimeBatch",
             "RealtimeEvent",
+            "RealtimeError",
             "RealtimeSession",
             "STANDARD_RULES",
             "TokenProvider",

@@ -10,9 +10,19 @@ import importlib
 from typing import Any
 
 from . import realtime
+from .errors import (
+    OpendexError,
+    OpendexTransportError,
+    OpendexValidationError,
+    as_opendex_error,
+)
 
 __all__ = [
     "OpendexApi",
+    "OpendexError",
+    "OpendexTransportError",
+    "OpendexValidationError",
+    "as_opendex_error",
     "AsyncOpenDexSdk",
     "OpenDexSdk",
     "RestSnapshotSource",

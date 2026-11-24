@@ -2,10 +2,11 @@
 
 from typing import Any, Dict, Optional
 
+from ...errors import OpendexError
 
-class ApiError(Exception):
+
+class ApiError(OpendexError):
     headers: Optional[Dict[str, str]]
-    status_code: Optional[int]
     body: Any
 
     def __init__(
@@ -16,8 +17,36 @@ class ApiError(Exception):
         body: Any = None,
     ) -> None:
         self.headers = headers
-        self.status_code = status_code
         self.body = body
+        super().__init__(
+            layer="rest",
+            code=_code_from_body(body)
+            or (f"HTTP_{status_code}" if status_code is not None else "REST_REQUEST_FAILED"),
+            message=_message_from_body(body)
+            or (f"HTTP {status_code}" if status_code is not None else "REST request failed"),
+            retryable=status_code is not None
+            and (status_code == 408 or status_code == 429 or status_code >= 500),
+            status_code=status_code,
+            details=body,
+        )
 
     def __str__(self) -> str:
         return f"headers: {self.headers}, status_code: {self.status_code}, body: {self.body}"
+
+
+def _code_from_body(body: Any) -> Optional[str]:
+    if isinstance(body, dict):
+        for key in ("code", "error"):
+            value = body.get(key)
+            if isinstance(value, str) and value:
+                return value
+    return None
+
+
+def _message_from_body(body: Any) -> Optional[str]:
+    if isinstance(body, dict):
+        for key in ("message", "error_description", "detail"):
+            value = body.get(key)
+            if isinstance(value, str) and value:
+                return value
+    return None

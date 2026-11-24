@@ -14,6 +14,7 @@ from typing import Any, Callable, Mapping
 
 import httpx
 
+from .errors import OpendexTransportError, OpendexValidationError
 from .rest.core.api_error import ApiError
 from .rest.errors.conflict_error import ConflictError
 from .rest.errors.forbidden_error import ForbiddenError
@@ -34,7 +35,10 @@ def _value(value: Any) -> Any:
 
 def _validate_amount(amount: str) -> None:
     if not _AMOUNT_PATTERN.fullmatch(amount) or not re.search(r"[1-9]", amount):
-        raise ValueError(f"Invalid withdrawal amount: {amount!r}")
+        raise OpendexValidationError(
+            code="INVALID_AMOUNT",
+            message=f"Invalid withdrawal amount: {amount!r}",
+        )
 
 
 def _withdrawal_body(
@@ -54,11 +58,17 @@ def _withdrawal_body(
     }
     if token_address is not None:
         if withdraw_native is not None:
-            raise ValueError("send either token_address or withdraw_native, not both")
+            raise OpendexValidationError(
+                code="INVALID_WITHDRAWAL",
+                message="send either token_address or withdraw_native, not both",
+            )
         payload["tokenAddress"] = token_address
     else:
         if withdraw_native is not True:
-            raise ValueError("withdraw_native must be true for a native withdrawal")
+            raise OpendexValidationError(
+                code="INVALID_WITHDRAWAL",
+                message="withdraw_native must be true for a native withdrawal",
+            )
         payload["withdrawNative"] = True
     if funding_operation_id is not None:
         payload["fundingOperationId"] = funding_operation_id
@@ -151,11 +161,18 @@ class WalletWithdrawalClient:
                 headers["X-API-Key"] = self._api_key
             if self._client is None:
                 self._client = httpx.Client()
-            response = self._client.post(
-                self._base_url + _WITHDRAW_PATH,
-                content=body,
-                headers=headers,
-            )
+            try:
+                response = self._client.post(
+                    self._base_url + _WITHDRAW_PATH,
+                    content=body,
+                    headers=headers,
+                )
+            except httpx.HTTPError as error:
+                raise OpendexTransportError(
+                    code="TRANSPORT_REQUEST_FAILED",
+                    message=str(error) or "withdrawal request failed",
+                    cause=error,
+                ) from error
         _raise_for_withdrawal(response)
         return WalletWithdrawResponse.model_validate(response.json())
 
@@ -215,10 +232,17 @@ class AsyncWalletWithdrawalClient:
                 headers["X-API-Key"] = self._api_key
             if self._client is None:
                 self._client = httpx.AsyncClient()
-            response = await self._client.post(
-                self._base_url + _WITHDRAW_PATH,
-                content=body,
-                headers=headers,
-            )
+            try:
+                response = await self._client.post(
+                    self._base_url + _WITHDRAW_PATH,
+                    content=body,
+                    headers=headers,
+                )
+            except httpx.HTTPError as error:
+                raise OpendexTransportError(
+                    code="TRANSPORT_REQUEST_FAILED",
+                    message=str(error) or "withdrawal request failed",
+                    cause=error,
+                ) from error
         _raise_for_withdrawal(response)
         return WalletWithdrawResponse.model_validate(response.json())
