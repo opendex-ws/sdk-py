@@ -12,6 +12,11 @@ dependencies = [
 [project.optional-dependencies]
 websockets = ["websockets>=12"]
 
+[project.urls]
+Homepage = "https://github.com/opendex-ws/sdk-python"
+Repository = "https://github.com/opendex-ws/sdk-python"
+Documentation = "https://docs.opendex.ws"
+
 [tool.setuptools.packages.find]
 include = ["opendex*"]
 
