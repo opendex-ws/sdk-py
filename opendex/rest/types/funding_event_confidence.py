@@ -2,4 +2,6 @@
 
 import typing
 
-FundingEventConfidence = typing.Union[typing.Literal["low", "medium", "high"], typing.Any]
+FundingEventConfidence = typing.Union[
+    typing.Literal["low", "medium", "high"], typing.Any
+]

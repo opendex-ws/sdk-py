@@ -3,5 +3,8 @@
 import typing
 
 PoolReviewReason = typing.Union[
-    typing.Literal["UNASSESSED", "IDENTITY_UNVERIFIED", "IDENTITY_CHANGED", "IDENTITY_STALE"], typing.Any
+    typing.Literal[
+        "UNASSESSED", "IDENTITY_UNVERIFIED", "IDENTITY_CHANGED", "IDENTITY_STALE"
+    ],
+    typing.Any,
 ]

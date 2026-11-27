@@ -2,4 +2,6 @@
 
 import typing
 
-ScannerGraduation = typing.Union[typing.Literal["all", "onlyGraduated", "ignoreGraduated"], typing.Any]
+ScannerGraduation = typing.Union[
+    typing.Literal["all", "onlyGraduated", "ignoreGraduated"], typing.Any
+]

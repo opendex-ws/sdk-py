@@ -2,4 +2,6 @@
 
 import typing
 
-CustomMetaStringOperator = typing.Union[typing.Literal["eq", "contains", "itemContains"], typing.Any]
+CustomMetaStringOperator = typing.Union[
+    typing.Literal["eq", "contains", "itemContains"], typing.Any
+]

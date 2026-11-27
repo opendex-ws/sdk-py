@@ -2,4 +2,6 @@
 
 import typing
 
-WsTokenHolderBalancesEventMessageEvent = typing.Union[typing.Literal["TOKEN_HOLDER_BALANCES"], typing.Any]
+WsTokenHolderBalancesEventMessageEvent = typing.Union[
+    typing.Literal["TOKEN_HOLDER_BALANCES"], typing.Any
+]

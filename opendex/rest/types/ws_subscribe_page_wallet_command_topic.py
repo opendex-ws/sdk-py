@@ -2,4 +2,6 @@
 
 import typing
 
-WsSubscribePageWalletCommandTopic = typing.Union[typing.Literal["page:wallet"], typing.Any]
+WsSubscribePageWalletCommandTopic = typing.Union[
+    typing.Literal["page:wallet"], typing.Any
+]

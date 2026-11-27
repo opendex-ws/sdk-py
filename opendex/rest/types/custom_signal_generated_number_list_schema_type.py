@@ -2,4 +2,6 @@
 
 import typing
 
-CustomSignalGeneratedNumberListSchemaType = typing.Union[typing.Literal["array"], typing.Any]
+CustomSignalGeneratedNumberListSchemaType = typing.Union[
+    typing.Literal["array"], typing.Any
+]

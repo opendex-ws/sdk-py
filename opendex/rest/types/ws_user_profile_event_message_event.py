@@ -2,4 +2,6 @@
 
 import typing
 
-WsUserProfileEventMessageEvent = typing.Union[typing.Literal["USER_PROFILE"], typing.Any]
+WsUserProfileEventMessageEvent = typing.Union[
+    typing.Literal["USER_PROFILE"], typing.Any
+]

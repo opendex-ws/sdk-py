@@ -2,4 +2,6 @@
 
 import typing
 
-WsBroadcastChartMarkersEventEvent = typing.Union[typing.Literal["CHART_MARKERS"], typing.Any]
+WsBroadcastChartMarkersEventEvent = typing.Union[
+    typing.Literal["CHART_MARKERS"], typing.Any
+]

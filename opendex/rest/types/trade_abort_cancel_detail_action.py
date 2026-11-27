@@ -2,4 +2,6 @@
 
 import typing
 
-TradeAbortCancelDetailAction = typing.Union[typing.Literal["ABORT", "CANCEL", "ABORT_ALL"], typing.Any]
+TradeAbortCancelDetailAction = typing.Union[
+    typing.Literal["ABORT", "CANCEL", "ABORT_ALL"], typing.Any
+]

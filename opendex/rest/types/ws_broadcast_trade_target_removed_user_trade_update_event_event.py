@@ -2,4 +2,6 @@
 
 import typing
 
-WsBroadcastTradeTargetRemovedUserTradeUpdateEventEvent = typing.Union[typing.Literal["USER_TRADE_UPDATE"], typing.Any]
+WsBroadcastTradeTargetRemovedUserTradeUpdateEventEvent = typing.Union[
+    typing.Literal["USER_TRADE_UPDATE"], typing.Any
+]

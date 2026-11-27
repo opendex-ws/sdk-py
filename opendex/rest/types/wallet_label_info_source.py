@@ -2,4 +2,6 @@
 
 import typing
 
-WalletLabelInfoSource = typing.Union[typing.Literal["FOMO", "PUMPFUN", "KOL"], typing.Any]
+WalletLabelInfoSource = typing.Union[
+    typing.Literal["FOMO", "PUMPFUN", "KOL"], typing.Any
+]

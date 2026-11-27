@@ -2,4 +2,6 @@
 
 import typing
 
-WalletWithdrawOwnerProofKind = typing.Union[typing.Literal["wallet", "google"], typing.Any]
+WalletWithdrawOwnerProofKind = typing.Union[
+    typing.Literal["wallet", "google"], typing.Any
+]

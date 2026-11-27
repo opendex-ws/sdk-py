@@ -2,4 +2,6 @@
 
 import typing
 
-WsSubscribeTokenCandleDefaultCommandType = typing.Union[typing.Literal["subscribe"], typing.Any]
+WsSubscribeTokenCandleDefaultCommandType = typing.Union[
+    typing.Literal["subscribe"], typing.Any
+]

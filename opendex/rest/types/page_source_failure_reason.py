@@ -3,5 +3,8 @@
 import typing
 
 PageSourceFailureReason = typing.Union[
-    typing.Literal["unauthorized", "notFound", "dependencyUnavailable", "timeout", "internal"], typing.Any
+    typing.Literal[
+        "unauthorized", "notFound", "dependencyUnavailable", "timeout", "internal"
+    ],
+    typing.Any,
 ]

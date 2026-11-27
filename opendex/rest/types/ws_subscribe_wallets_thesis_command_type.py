@@ -2,4 +2,6 @@
 
 import typing
 
-WsSubscribeWalletsThesisCommandType = typing.Union[typing.Literal["subscribe"], typing.Any]
+WsSubscribeWalletsThesisCommandType = typing.Union[
+    typing.Literal["subscribe"], typing.Any
+]

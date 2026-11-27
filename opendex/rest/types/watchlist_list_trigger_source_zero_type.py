@@ -2,4 +2,6 @@
 
 import typing
 
-WatchlistListTriggerSourceZeroType = typing.Union[typing.Literal["INTEGRATION"], typing.Any]
+WatchlistListTriggerSourceZeroType = typing.Union[
+    typing.Literal["INTEGRATION"], typing.Any
+]

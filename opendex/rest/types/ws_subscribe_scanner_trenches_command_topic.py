@@ -2,4 +2,6 @@
 
 import typing
 
-WsSubscribeScannerTrenchesCommandTopic = typing.Union[typing.Literal["scanner:trenches"], typing.Any]
+WsSubscribeScannerTrenchesCommandTopic = typing.Union[
+    typing.Literal["scanner:trenches"], typing.Any
+]

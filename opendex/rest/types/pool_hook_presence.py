@@ -2,4 +2,6 @@
 
 import typing
 
-PoolHookPresence = typing.Union[typing.Literal["UNKNOWN", "NONE", "PRESENT"], typing.Any]
+PoolHookPresence = typing.Union[
+    typing.Literal["UNKNOWN", "NONE", "PRESENT"], typing.Any
+]

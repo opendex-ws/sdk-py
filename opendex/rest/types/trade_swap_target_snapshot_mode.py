@@ -2,4 +2,6 @@
 
 import typing
 
-TradeSwapTargetSnapshotMode = typing.Union[typing.Literal["NORMAL", "TRAILING"], typing.Any]
+TradeSwapTargetSnapshotMode = typing.Union[
+    typing.Literal["NORMAL", "TRAILING"], typing.Any
+]

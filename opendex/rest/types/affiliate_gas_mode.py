@@ -2,4 +2,6 @@
 
 import typing
 
-AffiliateGasMode = typing.Union[typing.Literal["native", "stable_sponsored", "insufficient"], typing.Any]
+AffiliateGasMode = typing.Union[
+    typing.Literal["native", "stable_sponsored", "insufficient"], typing.Any
+]

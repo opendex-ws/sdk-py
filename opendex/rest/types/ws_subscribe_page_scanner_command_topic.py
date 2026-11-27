@@ -2,4 +2,6 @@
 
 import typing
 
-WsSubscribePageScannerCommandTopic = typing.Union[typing.Literal["page:scanner"], typing.Any]
+WsSubscribePageScannerCommandTopic = typing.Union[
+    typing.Literal["page:scanner"], typing.Any
+]

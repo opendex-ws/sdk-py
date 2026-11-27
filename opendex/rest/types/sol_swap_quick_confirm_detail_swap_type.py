@@ -2,4 +2,6 @@
 
 import typing
 
-SolSwapQuickConfirmDetailSwapType = typing.Union[typing.Literal["BUY", "SELL"], typing.Any]
+SolSwapQuickConfirmDetailSwapType = typing.Union[
+    typing.Literal["BUY", "SELL"], typing.Any
+]

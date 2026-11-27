@@ -2,4 +2,6 @@
 
 import typing
 
-ReceiptVerdict = typing.Union[typing.Literal["NEVER_BOUGHT", "CLEAN_HOLD", "DUMPED", "STAGED_HOLD"], typing.Any]
+ReceiptVerdict = typing.Union[
+    typing.Literal["NEVER_BOUGHT", "CLEAN_HOLD", "DUMPED", "STAGED_HOLD"], typing.Any
+]

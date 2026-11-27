@@ -2,4 +2,6 @@
 
 import typing
 
-CustomSignalWatchlistSourceItemType = typing.Union[typing.Literal["INTEGRATION"], typing.Any]
+CustomSignalWatchlistSourceItemType = typing.Union[
+    typing.Literal["INTEGRATION"], typing.Any
+]

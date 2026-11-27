@@ -2,4 +2,6 @@
 
 import typing
 
-WsTokenDevTokensEventMessageEvent = typing.Union[typing.Literal["TOKEN_DEV_TOKENS"], typing.Any]
+WsTokenDevTokensEventMessageEvent = typing.Union[
+    typing.Literal["TOKEN_DEV_TOKENS"], typing.Any
+]

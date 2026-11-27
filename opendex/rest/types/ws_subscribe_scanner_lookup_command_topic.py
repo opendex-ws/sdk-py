@@ -2,4 +2,6 @@
 
 import typing
 
-WsSubscribeScannerLookupCommandTopic = typing.Union[typing.Literal["scanner:lookup"], typing.Any]
+WsSubscribeScannerLookupCommandTopic = typing.Union[
+    typing.Literal["scanner:lookup"], typing.Any
+]

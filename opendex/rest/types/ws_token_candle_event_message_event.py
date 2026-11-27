@@ -2,4 +2,6 @@
 
 import typing
 
-WsTokenCandleEventMessageEvent = typing.Union[typing.Literal["TOKEN_CANDLE"], typing.Any]
+WsTokenCandleEventMessageEvent = typing.Union[
+    typing.Literal["TOKEN_CANDLE"], typing.Any
+]

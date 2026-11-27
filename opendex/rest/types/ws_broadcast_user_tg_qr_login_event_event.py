@@ -2,4 +2,6 @@
 
 import typing
 
-WsBroadcastUserTgQrLoginEventEvent = typing.Union[typing.Literal["USER_TG_QR_LOGIN"], typing.Any]
+WsBroadcastUserTgQrLoginEventEvent = typing.Union[
+    typing.Literal["USER_TG_QR_LOGIN"], typing.Any
+]

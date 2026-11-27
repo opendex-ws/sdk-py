@@ -2,4 +2,6 @@
 
 import typing
 
-WsChartMarkersEventMessageEvent = typing.Union[typing.Literal["CHART_MARKERS"], typing.Any]
+WsChartMarkersEventMessageEvent = typing.Union[
+    typing.Literal["CHART_MARKERS"], typing.Any
+]

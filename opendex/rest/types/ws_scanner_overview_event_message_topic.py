@@ -2,4 +2,6 @@
 
 import typing
 
-WsScannerOverviewEventMessageTopic = typing.Union[typing.Literal["scanner:stats"], typing.Any]
+WsScannerOverviewEventMessageTopic = typing.Union[
+    typing.Literal["scanner:stats"], typing.Any
+]

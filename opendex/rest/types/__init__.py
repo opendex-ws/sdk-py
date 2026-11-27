@@ -22,9 +22,13 @@ if typing.TYPE_CHECKING:
     from .active_trade_current_value import ActiveTradeCurrentValue
     from .active_trade_pending_swaps_item import ActiveTradePendingSwapsItem
     from .active_trade_pending_swaps_item_one import ActiveTradePendingSwapsItemOne
-    from .active_trade_pending_swaps_item_one_side import ActiveTradePendingSwapsItemOneSide
+    from .active_trade_pending_swaps_item_one_side import (
+        ActiveTradePendingSwapsItemOneSide,
+    )
     from .active_trade_pending_swaps_item_zero import ActiveTradePendingSwapsItemZero
-    from .active_trade_pending_swaps_item_zero_side import ActiveTradePendingSwapsItemZeroSide
+    from .active_trade_pending_swaps_item_zero_side import (
+        ActiveTradePendingSwapsItemZeroSide,
+    )
     from .active_trade_status import ActiveTradeStatus
     from .active_trades_response import ActiveTradesResponse
     from .add_target_detail import AddTargetDetail
@@ -32,7 +36,9 @@ if typing.TYPE_CHECKING:
     from .add_target_request import AddTargetRequest
     from .add_target_trade_response import AddTargetTradeResponse
     from .add_target_trade_response_execution import AddTargetTradeResponseExecution
-    from .add_target_trade_response_execution_action import AddTargetTradeResponseExecutionAction
+    from .add_target_trade_response_execution_action import (
+        AddTargetTradeResponseExecutionAction,
+    )
     from .address import Address
     from .address_pnl import AddressPnl
     from .address_pnl_series import AddressPnlSeries
@@ -44,11 +50,15 @@ if typing.TYPE_CHECKING:
     from .affiliate_withdrawal_leg import AffiliateWithdrawalLeg
     from .affiliate_withdrawal_request import AffiliateWithdrawalRequest
     from .affiliate_withdrawal_response import AffiliateWithdrawalResponse
-    from .affiliate_withdrawal_summary_response import AffiliateWithdrawalSummaryResponse
-    from .all_custom_signals_feed_livecursor_params import AllCustomSignalsFeedLivecursorParams
+    from .affiliate_withdrawal_summary_response import (
+        AffiliateWithdrawalSummaryResponse,
+    )
+    from .all_custom_signals_feed_livecursor_params import (
+        AllCustomSignalsFeedLivecursorParams,
+    )
     from .auth_challenge_method import AuthChallengeMethod
     from .auth_challenge_response import AuthChallengeResponse
-    from .auth_challenge_web3request import AuthChallengeWeb3Request
+    from .auth_challenge_web_3_request import AuthChallengeWeb3Request
     from .auth_refresh_response import AuthRefreshResponse
     from .auth_signin_response import AuthSigninResponse
     from .balance_summary import BalanceSummary
@@ -57,12 +67,20 @@ if typing.TYPE_CHECKING:
     from .bot_balance_changes_livecursor_params import BotBalanceChangesLivecursorParams
     from .bot_balance_changes_response import BotBalanceChangesResponse
     from .bot_buy_core import BotBuyCore
-    from .bot_buy_core_amount import BotBuyCoreAmount, BotBuyCoreAmount_Native, BotBuyCoreAmount_Usd
+    from .bot_buy_core_amount import (
+        BotBuyCoreAmount,
+        BotBuyCoreAmount_Native,
+        BotBuyCoreAmount_Usd,
+    )
     from .bot_buy_core_amount_native import BotBuyCoreAmountNative
     from .bot_buy_core_amount_usd import BotBuyCoreAmountUsd
     from .bot_buy_core_buy_with import BotBuyCoreBuyWith
     from .bot_buy_core_diff import BotBuyCoreDiff
-    from .bot_buy_core_diff_amount import BotBuyCoreDiffAmount, BotBuyCoreDiffAmount_Native, BotBuyCoreDiffAmount_Usd
+    from .bot_buy_core_diff_amount import (
+        BotBuyCoreDiffAmount,
+        BotBuyCoreDiffAmount_Native,
+        BotBuyCoreDiffAmount_Usd,
+    )
     from .bot_buy_core_diff_amount_native import BotBuyCoreDiffAmountNative
     from .bot_buy_core_diff_amount_usd import BotBuyCoreDiffAmountUsd
     from .bot_buy_core_diff_buy_with import BotBuyCoreDiffBuyWith
@@ -133,7 +151,9 @@ if typing.TYPE_CHECKING:
     from .bot_integration_caller_identity import BotIntegrationCallerIdentity
     from .bot_integration_identity import BotIntegrationIdentity
     from .bot_integration_source_identity import BotIntegrationSourceIdentity
-    from .bot_integration_source_identity_meta_filter_item import BotIntegrationSourceIdentityMetaFilterItem
+    from .bot_integration_source_identity_meta_filter_item import (
+        BotIntegrationSourceIdentityMetaFilterItem,
+    )
     from .bot_limits import BotLimits
     from .bot_log import BotLog
     from .bot_log_category import BotLogCategory
@@ -160,27 +180,43 @@ if typing.TYPE_CHECKING:
         BotSourceStrategyBuy_SourceTradeProportion,
         BotSourceStrategyBuy_WalletBalancePercent,
     )
-    from .bot_source_strategy_buy_source_trade_proportion import BotSourceStrategyBuySourceTradeProportion
-    from .bot_source_strategy_buy_wallet_balance_percent import BotSourceStrategyBuyWalletBalancePercent
+    from .bot_source_strategy_buy_source_trade_proportion import (
+        BotSourceStrategyBuySourceTradeProportion,
+    )
+    from .bot_source_strategy_buy_wallet_balance_percent import (
+        BotSourceStrategyBuyWalletBalancePercent,
+    )
     from .bot_source_strategy_sell import (
         BotSourceStrategySell,
         BotSourceStrategySell_BotPositionPercent,
         BotSourceStrategySell_SourceTradeProportion,
     )
-    from .bot_source_strategy_sell_bot_position_percent import BotSourceStrategySellBotPositionPercent
-    from .bot_source_strategy_sell_source_trade_proportion import BotSourceStrategySellSourceTradeProportion
+    from .bot_source_strategy_sell_bot_position_percent import (
+        BotSourceStrategySellBotPositionPercent,
+    )
+    from .bot_source_strategy_sell_source_trade_proportion import (
+        BotSourceStrategySellSourceTradeProportion,
+    )
     from .bot_stats import BotStats
     from .bot_status import BotStatus
-    from .bots_balance_changes_livecursor_params import BotsBalanceChangesLivecursorParams
-    from .bots_balance_changes_livecursor_params_chain import BotsBalanceChangesLivecursorParamsChain
-    from .bots_balance_changes_livecursor_params_source_type import BotsBalanceChangesLivecursorParamsSourceType
+    from .bots_balance_changes_livecursor_params import (
+        BotsBalanceChangesLivecursorParams,
+    )
+    from .bots_balance_changes_livecursor_params_chain import (
+        BotsBalanceChangesLivecursorParamsChain,
+    )
+    from .bots_balance_changes_livecursor_params_source_type import (
+        BotsBalanceChangesLivecursorParamsSourceType,
+    )
     from .bots_balance_changes_page_source import BotsBalanceChangesPageSource
     from .bots_list_page_source import BotsListPageSource
     from .bots_livecursor_params import BotsLivecursorParams
     from .bots_logs_livecursor_params import BotsLogsLivecursorParams
     from .bots_logs_livecursor_params_category import BotsLogsLivecursorParamsCategory
     from .bots_logs_livecursor_params_chain import BotsLogsLivecursorParamsChain
-    from .bots_logs_livecursor_params_source_type import BotsLogsLivecursorParamsSourceType
+    from .bots_logs_livecursor_params_source_type import (
+        BotsLogsLivecursorParamsSourceType,
+    )
     from .bots_logs_livecursor_params_status import BotsLogsLivecursorParamsStatus
     from .bots_logs_page_source import BotsLogsPageSource
     from .bots_page_request import BotsPageRequest
@@ -199,7 +235,12 @@ if typing.TYPE_CHECKING:
     from .buy_core_amount_usd import BuyCoreAmountUsd
     from .buy_core_buy_with import BuyCoreBuyWith
     from .buy_core_partial import BuyCorePartial
-    from .buy_core_strategy import BuyCoreStrategy, BuyCoreStrategy_Dip, BuyCoreStrategy_Limit, BuyCoreStrategy_Market
+    from .buy_core_strategy import (
+        BuyCoreStrategy,
+        BuyCoreStrategy_Dip,
+        BuyCoreStrategy_Limit,
+        BuyCoreStrategy_Market,
+    )
     from .buy_core_strategy_dip import BuyCoreStrategyDip
     from .buy_core_strategy_limit import BuyCoreStrategyLimit
     from .buy_core_strategy_market import BuyCoreStrategyMarket
@@ -211,7 +252,12 @@ if typing.TYPE_CHECKING:
     from .buy_execution_detail import BuyExecutionDetail
     from .buy_execution_detail_applied_settings import BuyExecutionDetailAppliedSettings
     from .buy_intent import BuyIntent
-    from .buy_strategy import BuyStrategy, BuyStrategy_Dip, BuyStrategy_Limit, BuyStrategy_Market
+    from .buy_strategy import (
+        BuyStrategy,
+        BuyStrategy_Dip,
+        BuyStrategy_Limit,
+        BuyStrategy_Market,
+    )
     from .buy_strategy_dip import BuyStrategyDip
     from .buy_strategy_limit import BuyStrategyLimit
     from .buy_strategy_market import BuyStrategyMarket
@@ -264,8 +310,10 @@ if typing.TYPE_CHECKING:
     from .chart_marker_zero_kind import ChartMarkerZeroKind
     from .chat_title_was_edited_serde import ChatTitleWasEditedSerde
     from .cl_factory_key import ClFactoryKey
-    from .cl_factory_key_canonical_v3fee_ppm import ClFactoryKeyCanonicalV3FeePpm
-    from .cl_factory_key_slipstream_tick_spacing import ClFactoryKeySlipstreamTickSpacing
+    from .cl_factory_key_canonical_v_3_fee_ppm import ClFactoryKeyCanonicalV3FeePpm
+    from .cl_factory_key_slipstream_tick_spacing import (
+        ClFactoryKeySlipstreamTickSpacing,
+    )
     from .cl_pool_key import ClPoolKey
     from .commission_item import CommissionItem
     from .commission_summary_response import CommissionSummaryResponse
@@ -282,7 +330,9 @@ if typing.TYPE_CHECKING:
     from .create_wallet_source_bulk_item import CreateWalletSourceBulkItem
     from .create_wallet_source_bulk_response import CreateWalletSourceBulkResponse
     from .create_wallet_source_bulk_result import CreateWalletSourceBulkResult
-    from .create_wallet_source_bulk_result_status import CreateWalletSourceBulkResultStatus
+    from .create_wallet_source_bulk_result_status import (
+        CreateWalletSourceBulkResultStatus,
+    )
     from .cursor_page_source import CursorPageSource
     from .cursor_pagination import CursorPagination
     from .cursor_pagination_with_limit import CursorPaginationWithLimit
@@ -315,41 +365,83 @@ if typing.TYPE_CHECKING:
     from .custom_signal_field_definition import CustomSignalFieldDefinition
     from .custom_signal_filter_field import CustomSignalFilterField
     from .custom_signal_filter_fields_response import CustomSignalFilterFieldsResponse
-    from .custom_signal_generated_address_schema import CustomSignalGeneratedAddressSchema
-    from .custom_signal_generated_address_schema_type import CustomSignalGeneratedAddressSchemaType
+    from .custom_signal_generated_address_schema import (
+        CustomSignalGeneratedAddressSchema,
+    )
+    from .custom_signal_generated_address_schema_type import (
+        CustomSignalGeneratedAddressSchemaType,
+    )
     from .custom_signal_generated_avatar_schema import CustomSignalGeneratedAvatarSchema
-    from .custom_signal_generated_boolean_schema import CustomSignalGeneratedBooleanSchema
-    from .custom_signal_generated_boolean_schema_type import CustomSignalGeneratedBooleanSchemaType
-    from .custom_signal_generated_caller_name_schema import CustomSignalGeneratedCallerNameSchema
-    from .custom_signal_generated_caller_name_schema_type import CustomSignalGeneratedCallerNameSchemaType
+    from .custom_signal_generated_boolean_schema import (
+        CustomSignalGeneratedBooleanSchema,
+    )
+    from .custom_signal_generated_boolean_schema_type import (
+        CustomSignalGeneratedBooleanSchemaType,
+    )
+    from .custom_signal_generated_caller_name_schema import (
+        CustomSignalGeneratedCallerNameSchema,
+    )
+    from .custom_signal_generated_caller_name_schema_type import (
+        CustomSignalGeneratedCallerNameSchemaType,
+    )
     from .custom_signal_generated_caller_name_schema_x_opendex_normalization import (
         CustomSignalGeneratedCallerNameSchemaXOpendexNormalization,
     )
     from .custom_signal_generated_chain_schema import CustomSignalGeneratedChainSchema
-    from .custom_signal_generated_chain_schema_type import CustomSignalGeneratedChainSchemaType
-    from .custom_signal_generated_enum_list_schema import CustomSignalGeneratedEnumListSchema
-    from .custom_signal_generated_enum_list_schema_type import CustomSignalGeneratedEnumListSchemaType
+    from .custom_signal_generated_chain_schema_type import (
+        CustomSignalGeneratedChainSchemaType,
+    )
+    from .custom_signal_generated_enum_list_schema import (
+        CustomSignalGeneratedEnumListSchema,
+    )
+    from .custom_signal_generated_enum_list_schema_type import (
+        CustomSignalGeneratedEnumListSchemaType,
+    )
     from .custom_signal_generated_enum_schema import CustomSignalGeneratedEnumSchema
-    from .custom_signal_generated_enum_schema_type import CustomSignalGeneratedEnumSchemaType
+    from .custom_signal_generated_enum_schema_type import (
+        CustomSignalGeneratedEnumSchemaType,
+    )
     from .custom_signal_generated_enum_schema_x_opendex_enum_match import (
         CustomSignalGeneratedEnumSchemaXOpendexEnumMatch,
     )
     from .custom_signal_generated_enum_schema_x_opendex_normalization import (
         CustomSignalGeneratedEnumSchemaXOpendexNormalization,
     )
-    from .custom_signal_generated_metadata_schema import CustomSignalGeneratedMetadataSchema
-    from .custom_signal_generated_number_list_schema import CustomSignalGeneratedNumberListSchema
-    from .custom_signal_generated_number_list_schema_type import CustomSignalGeneratedNumberListSchemaType
+    from .custom_signal_generated_metadata_schema import (
+        CustomSignalGeneratedMetadataSchema,
+    )
+    from .custom_signal_generated_number_list_schema import (
+        CustomSignalGeneratedNumberListSchema,
+    )
+    from .custom_signal_generated_number_list_schema_type import (
+        CustomSignalGeneratedNumberListSchemaType,
+    )
     from .custom_signal_generated_number_schema import CustomSignalGeneratedNumberSchema
-    from .custom_signal_generated_number_schema_type import CustomSignalGeneratedNumberSchemaType
-    from .custom_signal_generated_request_schema import CustomSignalGeneratedRequestSchema
-    from .custom_signal_generated_request_schema_properties import CustomSignalGeneratedRequestSchemaProperties
-    from .custom_signal_generated_request_schema_schema import CustomSignalGeneratedRequestSchemaSchema
-    from .custom_signal_generated_request_schema_type import CustomSignalGeneratedRequestSchemaType
-    from .custom_signal_generated_string_list_schema import CustomSignalGeneratedStringListSchema
-    from .custom_signal_generated_string_list_schema_type import CustomSignalGeneratedStringListSchemaType
+    from .custom_signal_generated_number_schema_type import (
+        CustomSignalGeneratedNumberSchemaType,
+    )
+    from .custom_signal_generated_request_schema import (
+        CustomSignalGeneratedRequestSchema,
+    )
+    from .custom_signal_generated_request_schema_properties import (
+        CustomSignalGeneratedRequestSchemaProperties,
+    )
+    from .custom_signal_generated_request_schema_schema import (
+        CustomSignalGeneratedRequestSchemaSchema,
+    )
+    from .custom_signal_generated_request_schema_type import (
+        CustomSignalGeneratedRequestSchemaType,
+    )
+    from .custom_signal_generated_string_list_schema import (
+        CustomSignalGeneratedStringListSchema,
+    )
+    from .custom_signal_generated_string_list_schema_type import (
+        CustomSignalGeneratedStringListSchemaType,
+    )
     from .custom_signal_generated_string_schema import CustomSignalGeneratedStringSchema
-    from .custom_signal_generated_string_schema_type import CustomSignalGeneratedStringSchemaType
+    from .custom_signal_generated_string_schema_type import (
+        CustomSignalGeneratedStringSchemaType,
+    )
     from .custom_signal_generated_string_schema_x_opendex_normalization import (
         CustomSignalGeneratedStringSchemaXOpendexNormalization,
     )
@@ -361,31 +453,47 @@ if typing.TYPE_CHECKING:
     from .custom_signal_number_field_type import CustomSignalNumberFieldType
     from .custom_signal_number_filter_field import CustomSignalNumberFilterField
     from .custom_signal_number_list_field import CustomSignalNumberListField
-    from .custom_signal_number_list_filter_field import CustomSignalNumberListFilterField
+    from .custom_signal_number_list_filter_field import (
+        CustomSignalNumberListFilterField,
+    )
     from .custom_signal_number_list_item_type import CustomSignalNumberListItemType
     from .custom_signal_schema_response import CustomSignalSchemaResponse
     from .custom_signal_string_field import CustomSignalStringField
     from .custom_signal_string_field_type import CustomSignalStringFieldType
     from .custom_signal_string_filter_field import CustomSignalStringFilterField
     from .custom_signal_string_list_field import CustomSignalStringListField
-    from .custom_signal_string_list_filter_field import CustomSignalStringListFilterField
+    from .custom_signal_string_list_filter_field import (
+        CustomSignalStringListFilterField,
+    )
     from .custom_signal_string_list_item_type import CustomSignalStringListItemType
     from .custom_signal_trade_automation import CustomSignalTradeAutomation
     from .custom_signal_trade_automation_bot import CustomSignalTradeAutomationBot
     from .custom_signal_watchlist_call_item import CustomSignalWatchlistCallItem
-    from .custom_signal_watchlist_call_item_caller_meta import CustomSignalWatchlistCallItemCallerMeta
-    from .custom_signal_watchlist_caller_ranking_response import CustomSignalWatchlistCallerRankingResponse
+    from .custom_signal_watchlist_call_item_caller_meta import (
+        CustomSignalWatchlistCallItemCallerMeta,
+    )
+    from .custom_signal_watchlist_caller_ranking_response import (
+        CustomSignalWatchlistCallerRankingResponse,
+    )
     from .custom_signal_watchlist_feed_response import CustomSignalWatchlistFeedResponse
     from .custom_signal_watchlist_filters_core import CustomSignalWatchlistFiltersCore
     from .custom_signal_watchlist_rank_item import CustomSignalWatchlistRankItem
     from .custom_signal_watchlist_rank_item_multiplier_buckets_item import (
         CustomSignalWatchlistRankItemMultiplierBucketsItem,
     )
-    from .custom_signal_watchlist_rank_item_timeframe import CustomSignalWatchlistRankItemTimeframe
-    from .custom_signal_watchlist_ranking_response import CustomSignalWatchlistRankingResponse
+    from .custom_signal_watchlist_rank_item_timeframe import (
+        CustomSignalWatchlistRankItemTimeframe,
+    )
+    from .custom_signal_watchlist_ranking_response import (
+        CustomSignalWatchlistRankingResponse,
+    )
     from .custom_signal_watchlist_source_item import CustomSignalWatchlistSourceItem
-    from .custom_signal_watchlist_source_item_type import CustomSignalWatchlistSourceItemType
-    from .custom_signal_watchlist_sources_response import CustomSignalWatchlistSourcesResponse
+    from .custom_signal_watchlist_source_item_type import (
+        CustomSignalWatchlistSourceItemType,
+    )
+    from .custom_signal_watchlist_sources_response import (
+        CustomSignalWatchlistSourcesResponse,
+    )
     from .custom_signal_webhook_response import CustomSignalWebhookResponse
     from .custom_signal_webhook_warning import CustomSignalWebhookWarning
     from .daily_max_multiplier import DailyMaxMultiplier
@@ -449,8 +557,12 @@ if typing.TYPE_CHECKING:
     from .labeled_wallet_feed_response import LabeledWalletFeedResponse
     from .labeled_wallet_filter_params import LabeledWalletFilterParams
     from .labeled_wallet_subscription_response import LabeledWalletSubscriptionResponse
-    from .labeled_wallet_subscription_response_chain import LabeledWalletSubscriptionResponseChain
-    from .labeled_wallet_subscriptions_response import LabeledWalletSubscriptionsResponse
+    from .labeled_wallet_subscription_response_chain import (
+        LabeledWalletSubscriptionResponseChain,
+    )
+    from .labeled_wallet_subscriptions_response import (
+        LabeledWalletSubscriptionsResponse,
+    )
     from .labeled_wallet_swap import LabeledWalletSwap
     from .labeled_wallet_swap_chain import LabeledWalletSwapChain
     from .labeled_wallet_swap_side import LabeledWalletSwapSide
@@ -471,20 +583,22 @@ if typing.TYPE_CHECKING:
     from .market_overview_chain_group import MarketOverviewChainGroup
     from .market_overview_chain_group_chain import MarketOverviewChainGroupChain
     from .market_overview_change_series import MarketOverviewChangeSeries
-    from .market_overview_change_series1h import MarketOverviewChangeSeries1H
-    from .market_overview_change_series24h import MarketOverviewChangeSeries24H
-    from .market_overview_change_series5m import MarketOverviewChangeSeries5M
-    from .market_overview_change_series6h import MarketOverviewChangeSeries6H
+    from .market_overview_change_series_1_h import MarketOverviewChangeSeries1H
+    from .market_overview_change_series_24_h import MarketOverviewChangeSeries24H
+    from .market_overview_change_series_5_m import MarketOverviewChangeSeries5M
+    from .market_overview_change_series_6_h import MarketOverviewChangeSeries6H
     from .market_overview_count_series import MarketOverviewCountSeries
     from .market_overview_decimal_series import MarketOverviewDecimalSeries
-    from .market_overview_decimal_series1h import MarketOverviewDecimalSeries1H
-    from .market_overview_decimal_series24h import MarketOverviewDecimalSeries24H
-    from .market_overview_decimal_series5m import MarketOverviewDecimalSeries5M
-    from .market_overview_decimal_series6h import MarketOverviewDecimalSeries6H
+    from .market_overview_decimal_series_1_h import MarketOverviewDecimalSeries1H
+    from .market_overview_decimal_series_24_h import MarketOverviewDecimalSeries24H
+    from .market_overview_decimal_series_5_m import MarketOverviewDecimalSeries5M
+    from .market_overview_decimal_series_6_h import MarketOverviewDecimalSeries6H
     from .market_overview_named_activity import MarketOverviewNamedActivity
     from .market_overview_named_aggregate import MarketOverviewNamedAggregate
     from .market_overview_response import MarketOverviewResponse
-    from .market_overview_response_fee_estimates_value import MarketOverviewResponseFeeEstimatesValue
+    from .market_overview_response_fee_estimates_value import (
+        MarketOverviewResponseFeeEstimatesValue,
+    )
     from .market_overview_response_fee_estimates_value_combined_fee import (
         MarketOverviewResponseFeeEstimatesValueCombinedFee,
     )
@@ -533,7 +647,7 @@ if typing.TYPE_CHECKING:
     from .option import Option
     from .order_by import OrderBy
     from .org_signature import OrgSignature
-    from .org_signature_v2 import OrgSignatureV2
+    from .org_signature_v_2 import OrgSignatureV2
     from .owner_approval import OwnerApproval
     from .page_family_source_states import PageFamilySourceStates
     from .page_meta import PageMeta
@@ -547,7 +661,11 @@ if typing.TYPE_CHECKING:
     from .paginated_transaction_error_response import PaginatedTransactionErrorResponse
     from .partner_jwt_signin_request import PartnerJwtSigninRequest
     from .pending_buy_core import PendingBuyCore
-    from .pending_buy_core_amount import PendingBuyCoreAmount, PendingBuyCoreAmount_Native, PendingBuyCoreAmount_Usd
+    from .pending_buy_core_amount import (
+        PendingBuyCoreAmount,
+        PendingBuyCoreAmount_Native,
+        PendingBuyCoreAmount_Usd,
+    )
     from .pending_buy_core_amount_native import PendingBuyCoreAmountNative
     from .pending_buy_core_amount_usd import PendingBuyCoreAmountUsd
     from .pending_buy_core_buy_with import PendingBuyCoreBuyWith
@@ -573,7 +691,9 @@ if typing.TYPE_CHECKING:
         PendingTradeSwapLifecycle_Submitted,
     )
     from .pending_trade_swap_lifecycle_pending import PendingTradeSwapLifecyclePending
-    from .pending_trade_swap_lifecycle_submitted import PendingTradeSwapLifecycleSubmitted
+    from .pending_trade_swap_lifecycle_submitted import (
+        PendingTradeSwapLifecycleSubmitted,
+    )
     from .pending_trade_swap_row import PendingTradeSwapRow
     from .pending_trade_swap_row_status import PendingTradeSwapRowStatus
     from .pending_trade_swap_trigger import (
@@ -582,10 +702,16 @@ if typing.TYPE_CHECKING:
         PendingTradeSwapTrigger_Unavailable,
     )
     from .pending_trade_swap_trigger_available import PendingTradeSwapTriggerAvailable
-    from .pending_trade_swap_trigger_unavailable import PendingTradeSwapTriggerUnavailable
+    from .pending_trade_swap_trigger_unavailable import (
+        PendingTradeSwapTriggerUnavailable,
+    )
     from .pending_trade_swap_trigger_value import PendingTradeSwapTriggerValue
-    from .pending_trade_swap_trigger_value_market_cap import PendingTradeSwapTriggerValueMarketCap
-    from .pending_trade_swap_trigger_value_price import PendingTradeSwapTriggerValuePrice
+    from .pending_trade_swap_trigger_value_market_cap import (
+        PendingTradeSwapTriggerValueMarketCap,
+    )
+    from .pending_trade_swap_trigger_value_price import (
+        PendingTradeSwapTriggerValuePrice,
+    )
     from .percent import Percent
     from .platform_info import PlatformInfo
     from .platform_info_platform_type import PlatformInfoPlatformType
@@ -665,12 +791,16 @@ if typing.TYPE_CHECKING:
         QrLoginEventSerde_Success,
     )
     from .qr_login_invalid_password_event import QrLoginInvalidPasswordEvent
-    from .qr_login_invalid_password_event_event_type import QrLoginInvalidPasswordEventEventType
+    from .qr_login_invalid_password_event_event_type import (
+        QrLoginInvalidPasswordEventEventType,
+    )
     from .qr_login_meta import QrLoginMeta
     from .qr_login_new_qr_event import QrLoginNewQrEvent
     from .qr_login_new_qr_event_event_type import QrLoginNewQrEventEventType
     from .qr_login_password_required_event import QrLoginPasswordRequiredEvent
-    from .qr_login_password_required_event_event_type import QrLoginPasswordRequiredEventEventType
+    from .qr_login_password_required_event_event_type import (
+        QrLoginPasswordRequiredEventEventType,
+    )
     from .qr_login_status import QrLoginStatus
     from .qr_login_success_event import QrLoginSuccessEvent
     from .qr_login_success_event_event_type import QrLoginSuccessEventEventType
@@ -695,8 +825,12 @@ if typing.TYPE_CHECKING:
     from .remove_target_detail_applied_settings import RemoveTargetDetailAppliedSettings
     from .remove_target_request import RemoveTargetRequest
     from .remove_target_trade_response import RemoveTargetTradeResponse
-    from .remove_target_trade_response_execution import RemoveTargetTradeResponseExecution
-    from .remove_target_trade_response_execution_action import RemoveTargetTradeResponseExecutionAction
+    from .remove_target_trade_response_execution import (
+        RemoveTargetTradeResponseExecution,
+    )
+    from .remove_target_trade_response_execution_action import (
+        RemoveTargetTradeResponseExecutionAction,
+    )
     from .resolved_referral_response import ResolvedReferralResponse
     from .retained_transfer_confidence import RetainedTransferConfidence
     from .rewards_claimed_confirmed import RewardsClaimedConfirmed
@@ -713,6 +847,7 @@ if typing.TYPE_CHECKING:
     from .ring_size_asset import RingSizeAsset
     from .rings_feed_filter_params import RingsFeedFilterParams
     from .rings_feed_response import RingsFeedResponse
+    from .rings_flows import RingsFlows
     from .rings_funnel_response import RingsFunnelResponse
     from .rings_funnel_step import RingsFunnelStep
     from .rings_funnel_step_key import RingsFunnelStepKey
@@ -722,8 +857,13 @@ if typing.TYPE_CHECKING:
     from .rings_link_row_label import RingsLinkRowLabel
     from .rings_links_precision import RingsLinksPrecision
     from .rings_links_response import RingsLinksResponse
+    from .rings_overview_response import RingsOverviewResponse
+    from .rings_privacy import RingsPrivacy
     from .rings_receiver_row import RingsReceiverRow
+    from .rings_receivers_response import RingsReceiversResponse
+    from .rings_relayer_row import RingsRelayerRow
     from .rings_sender_row import RingsSenderRow
+    from .rings_senders_response import RingsSendersResponse
     from .rings_series_point import RingsSeriesPoint
     from .rings_series_response import RingsSeriesResponse
     from .rings_series_response_bucket import RingsSeriesResponseBucket
@@ -732,11 +872,15 @@ if typing.TYPE_CHECKING:
     from .rings_sizes_response_asset import RingsSizesResponseAsset
     from .rings_summary_response import RingsSummaryResponse
     from .rings_wallet_balance import RingsWalletBalance
+    from .rings_wallet_counts import RingsWalletCounts
     from .rings_wallet_paid_by_row import RingsWalletPaidByRow
     from .rings_wallet_paid_row import RingsWalletPaidRow
+    from .rings_wallet_pool import RingsWalletPool
     from .rings_wallet_response import RingsWalletResponse
     from .router_type import RouterType
-    from .saved_list_integration_caller_identity import SavedListIntegrationCallerIdentity
+    from .saved_list_integration_caller_identity import (
+        SavedListIntegrationCallerIdentity,
+    )
     from .saved_list_integration_clause import SavedListIntegrationClause
     from .saved_list_integration_clause_read import SavedListIntegrationClauseRead
     from .saved_list_integration_identity import SavedListIntegrationIdentity
@@ -768,13 +912,25 @@ if typing.TYPE_CHECKING:
     from .scanner_tokens_request import ScannerTokensRequest
     from .scanner_tokens_snapshot import ScannerTokensSnapshot
     from .scanner_tokens_subscription_params import ScannerTokensSubscriptionParams
-    from .scanner_tokens_subscription_params_call_count import ScannerTokensSubscriptionParamsCallCount
-    from .scanner_tokens_subscription_params_thesis_count import ScannerTokensSubscriptionParamsThesisCount
-    from .scanner_tokens_subscription_params_tweet_count import ScannerTokensSubscriptionParamsTweetCount
+    from .scanner_tokens_subscription_params_call_count import (
+        ScannerTokensSubscriptionParamsCallCount,
+    )
+    from .scanner_tokens_subscription_params_thesis_count import (
+        ScannerTokensSubscriptionParamsThesisCount,
+    )
+    from .scanner_tokens_subscription_params_tweet_count import (
+        ScannerTokensSubscriptionParamsTweetCount,
+    )
     from .scanner_trenches_subscription_params import ScannerTrenchesSubscriptionParams
-    from .scanner_trenches_subscription_params_call_count import ScannerTrenchesSubscriptionParamsCallCount
-    from .scanner_trenches_subscription_params_thesis_count import ScannerTrenchesSubscriptionParamsThesisCount
-    from .scanner_trenches_subscription_params_tweet_count import ScannerTrenchesSubscriptionParamsTweetCount
+    from .scanner_trenches_subscription_params_call_count import (
+        ScannerTrenchesSubscriptionParamsCallCount,
+    )
+    from .scanner_trenches_subscription_params_thesis_count import (
+        ScannerTrenchesSubscriptionParamsThesisCount,
+    )
+    from .scanner_trenches_subscription_params_tweet_count import (
+        ScannerTrenchesSubscriptionParamsTweetCount,
+    )
     from .scanner_view import ScannerView
     from .scanner_ws_meta import ScannerWsMeta
     from .scanner_ws_meta_view import ScannerWsMetaView
@@ -794,7 +950,9 @@ if typing.TYPE_CHECKING:
     from .settings_response import SettingsResponse
     from .settings_updated_detail import SettingsUpdatedDetail
     from .settings_updated_detail_action import SettingsUpdatedDetailAction
-    from .settings_updated_detail_applied_settings import SettingsUpdatedDetailAppliedSettings
+    from .settings_updated_detail_applied_settings import (
+        SettingsUpdatedDetailAppliedSettings,
+    )
     from .signature_protocol import SignatureProtocol
     from .signin_method import SigninMethod
     from .signin_wallet_response import SigninWalletResponse
@@ -816,8 +974,12 @@ if typing.TYPE_CHECKING:
     from .social_twitter_link import SocialTwitterLink
     from .social_twitter_name_change import SocialTwitterNameChange
     from .sol_swap_quick_confirm_detail import SolSwapQuickConfirmDetail
-    from .sol_swap_quick_confirm_detail_message_type import SolSwapQuickConfirmDetailMessageType
-    from .sol_swap_quick_confirm_detail_swap_type import SolSwapQuickConfirmDetailSwapType
+    from .sol_swap_quick_confirm_detail_message_type import (
+        SolSwapQuickConfirmDetailMessageType,
+    )
+    from .sol_swap_quick_confirm_detail_swap_type import (
+        SolSwapQuickConfirmDetailSwapType,
+    )
     from .sol_swap_quick_confirm_message_type import SolSwapQuickConfirmMessageType
     from .source_caller_entry import SourceCallerEntry
     from .source_tg_connection_entry import SourceTgConnectionEntry
@@ -848,10 +1010,14 @@ if typing.TYPE_CHECKING:
     from .target_met_detail import TargetMetDetail
     from .target_removed_detail import TargetRemovedDetail
     from .target_removed_detail_action import TargetRemovedDetailAction
-    from .target_removed_detail_applied_settings import TargetRemovedDetailAppliedSettings
+    from .target_removed_detail_applied_settings import (
+        TargetRemovedDetailAppliedSettings,
+    )
     from .target_updated_detail import TargetUpdatedDetail
     from .target_updated_detail_action import TargetUpdatedDetailAction
-    from .target_updated_detail_applied_settings import TargetUpdatedDetailAppliedSettings
+    from .target_updated_detail_applied_settings import (
+        TargetUpdatedDetailAppliedSettings,
+    )
     from .terminal_page_request import TerminalPageRequest
     from .terminal_page_response import TerminalPageResponse
     from .terminal_page_source_states import TerminalPageSourceStates
@@ -894,11 +1060,19 @@ if typing.TYPE_CHECKING:
     from .token_activity_filter import TokenActivityFilter
     from .token_activity_window_filter import TokenActivityWindowFilter
     from .token_activity_window_filter_buys import TokenActivityWindowFilterBuys
-    from .token_activity_window_filter_price_change_pct import TokenActivityWindowFilterPriceChangePct
+    from .token_activity_window_filter_price_change_pct import (
+        TokenActivityWindowFilterPriceChangePct,
+    )
     from .token_activity_window_filter_sells import TokenActivityWindowFilterSells
-    from .token_activity_window_filter_total_fees_usd import TokenActivityWindowFilterTotalFeesUsd
-    from .token_activity_window_filter_transactions import TokenActivityWindowFilterTransactions
-    from .token_activity_window_filter_volume_usd import TokenActivityWindowFilterVolumeUsd
+    from .token_activity_window_filter_total_fees_usd import (
+        TokenActivityWindowFilterTotalFeesUsd,
+    )
+    from .token_activity_window_filter_transactions import (
+        TokenActivityWindowFilterTransactions,
+    )
+    from .token_activity_window_filter_volume_usd import (
+        TokenActivityWindowFilterVolumeUsd,
+    )
     from .token_ath_query import TokenAthQuery
     from .token_ath_response import TokenAthResponse
     from .token_calls_query import TokenCallsQuery
@@ -932,7 +1106,9 @@ if typing.TYPE_CHECKING:
     from .token_holder_distribution import TokenHolderDistribution
     from .token_holder_distribution_bucket import TokenHolderDistributionBucket
     from .token_holder_distribution_update import TokenHolderDistributionUpdate
-    from .token_holder_distribution_update_bucket import TokenHolderDistributionUpdateBucket
+    from .token_holder_distribution_update_bucket import (
+        TokenHolderDistributionUpdateBucket,
+    )
     from .token_holder_filter import TokenHolderFilter
     from .token_holder_filter_bundler_pct import TokenHolderFilterBundlerPct
     from .token_holder_filter_bundlers import TokenHolderFilterBundlers
@@ -942,7 +1118,7 @@ if typing.TYPE_CHECKING:
     from .token_holder_filter_insiders import TokenHolderFilterInsiders
     from .token_holder_filter_sniper_pct import TokenHolderFilterSniperPct
     from .token_holder_filter_snipers import TokenHolderFilterSnipers
-    from .token_holder_filter_top10pct import TokenHolderFilterTop10Pct
+    from .token_holder_filter_top_10_pct import TokenHolderFilterTop10Pct
     from .token_holder_filter_trader_pct import TokenHolderFilterTraderPct
     from .token_holder_filter_traders import TokenHolderFilterTraders
     from .token_holders_query import TokenHoldersQuery
@@ -973,12 +1149,22 @@ if typing.TYPE_CHECKING:
     from .token_market_live_snapshot import TokenMarketLiveSnapshot
     from .token_market_live_snapshot_capability import TokenMarketLiveSnapshotCapability
     from .token_market_live_snapshot_chain import TokenMarketLiveSnapshotChain
-    from .token_market_live_snapshot_execution_protocol import TokenMarketLiveSnapshotExecutionProtocol
-    from .token_market_live_snapshot_launch_origin import TokenMarketLiveSnapshotLaunchOrigin
-    from .token_market_live_snapshot_pool_assessment import TokenMarketLiveSnapshotPoolAssessment
+    from .token_market_live_snapshot_execution_protocol import (
+        TokenMarketLiveSnapshotExecutionProtocol,
+    )
+    from .token_market_live_snapshot_launch_origin import (
+        TokenMarketLiveSnapshotLaunchOrigin,
+    )
+    from .token_market_live_snapshot_pool_assessment import (
+        TokenMarketLiveSnapshotPoolAssessment,
+    )
     from .token_market_pumpfun import TokenMarketPumpfun
-    from .token_market_pumpfun_fee_share_charity import TokenMarketPumpfunFeeShareCharity
-    from .token_market_pumpfun_fee_share_donation import TokenMarketPumpfunFeeShareDonation
+    from .token_market_pumpfun_fee_share_charity import (
+        TokenMarketPumpfunFeeShareCharity,
+    )
+    from .token_market_pumpfun_fee_share_donation import (
+        TokenMarketPumpfunFeeShareDonation,
+    )
     from .token_market_pumpfun_fee_share_social import TokenMarketPumpfunFeeShareSocial
     from .token_market_pumpfun_fee_shareholder import TokenMarketPumpfunFeeShareholder
     from .token_market_pumpfun_fee_sharing import TokenMarketPumpfunFeeSharing
@@ -990,7 +1176,9 @@ if typing.TYPE_CHECKING:
     from .token_market_valuation import TokenMarketValuation
     from .token_migration_delta import TokenMigrationDelta
     from .token_migration_delta_chain import TokenMigrationDeltaChain
-    from .token_migration_delta_migrated_to_platform_type import TokenMigrationDeltaMigratedToPlatformType
+    from .token_migration_delta_migrated_to_platform_type import (
+        TokenMigrationDeltaMigratedToPlatformType,
+    )
     from .token_migration_marker import TokenMigrationMarker
     from .token_migration_summary import TokenMigrationSummary
     from .token_migration_update import TokenMigrationUpdate
@@ -1013,7 +1201,9 @@ if typing.TYPE_CHECKING:
     from .token_snapshot_base import TokenSnapshotBase
     from .token_snapshot_base_capability import TokenSnapshotBaseCapability
     from .token_snapshot_base_chain import TokenSnapshotBaseChain
-    from .token_snapshot_base_execution_protocol import TokenSnapshotBaseExecutionProtocol
+    from .token_snapshot_base_execution_protocol import (
+        TokenSnapshotBaseExecutionProtocol,
+    )
     from .token_snapshot_base_launch_origin import TokenSnapshotBaseLaunchOrigin
     from .token_snapshot_base_pool_assessment import TokenSnapshotBasePoolAssessment
     from .token_social_data import TokenSocialData
@@ -1117,7 +1307,9 @@ if typing.TYPE_CHECKING:
     from .trade_target_response_config_one_kind import TradeTargetResponseConfigOneKind
     from .trade_target_response_config_one_mode import TradeTargetResponseConfigOneMode
     from .trade_target_response_config_zero import TradeTargetResponseConfigZero
-    from .trade_target_response_config_zero_kind import TradeTargetResponseConfigZeroKind
+    from .trade_target_response_config_zero_kind import (
+        TradeTargetResponseConfigZeroKind,
+    )
     from .trade_target_status import TradeTargetStatus
     from .trade_target_trigger import (
         TradeTargetTrigger,
@@ -1138,60 +1330,102 @@ if typing.TYPE_CHECKING:
     from .trade_ws_trade import TradeWsTrade
     from .trade_ws_trades_update_meta import TradeWsTradesUpdateMeta
     from .trade_ws_trades_update_meta_eight import TradeWsTradesUpdateMetaEight
-    from .trade_ws_trades_update_meta_eight_trade_update import TradeWsTradesUpdateMetaEightTradeUpdate
+    from .trade_ws_trades_update_meta_eight_trade_update import (
+        TradeWsTradesUpdateMetaEightTradeUpdate,
+    )
     from .trade_ws_trades_update_meta_eleven import TradeWsTradesUpdateMetaEleven
-    from .trade_ws_trades_update_meta_eleven_trade_update import TradeWsTradesUpdateMetaElevenTradeUpdate
+    from .trade_ws_trades_update_meta_eleven_trade_update import (
+        TradeWsTradesUpdateMetaElevenTradeUpdate,
+    )
     from .trade_ws_trades_update_meta_five import TradeWsTradesUpdateMetaFive
-    from .trade_ws_trades_update_meta_five_trade_update import TradeWsTradesUpdateMetaFiveTradeUpdate
+    from .trade_ws_trades_update_meta_five_trade_update import (
+        TradeWsTradesUpdateMetaFiveTradeUpdate,
+    )
     from .trade_ws_trades_update_meta_four import TradeWsTradesUpdateMetaFour
-    from .trade_ws_trades_update_meta_four_trade_update import TradeWsTradesUpdateMetaFourTradeUpdate
+    from .trade_ws_trades_update_meta_four_trade_update import (
+        TradeWsTradesUpdateMetaFourTradeUpdate,
+    )
     from .trade_ws_trades_update_meta_nine import TradeWsTradesUpdateMetaNine
-    from .trade_ws_trades_update_meta_nine_trade_update import TradeWsTradesUpdateMetaNineTradeUpdate
+    from .trade_ws_trades_update_meta_nine_trade_update import (
+        TradeWsTradesUpdateMetaNineTradeUpdate,
+    )
     from .trade_ws_trades_update_meta_one import TradeWsTradesUpdateMetaOne
-    from .trade_ws_trades_update_meta_one_trade_update import TradeWsTradesUpdateMetaOneTradeUpdate
+    from .trade_ws_trades_update_meta_one_trade_update import (
+        TradeWsTradesUpdateMetaOneTradeUpdate,
+    )
     from .trade_ws_trades_update_meta_seven import TradeWsTradesUpdateMetaSeven
-    from .trade_ws_trades_update_meta_seven_trade_update import TradeWsTradesUpdateMetaSevenTradeUpdate
+    from .trade_ws_trades_update_meta_seven_trade_update import (
+        TradeWsTradesUpdateMetaSevenTradeUpdate,
+    )
     from .trade_ws_trades_update_meta_six import TradeWsTradesUpdateMetaSix
-    from .trade_ws_trades_update_meta_six_trade_update import TradeWsTradesUpdateMetaSixTradeUpdate
+    from .trade_ws_trades_update_meta_six_trade_update import (
+        TradeWsTradesUpdateMetaSixTradeUpdate,
+    )
     from .trade_ws_trades_update_meta_ten import TradeWsTradesUpdateMetaTen
-    from .trade_ws_trades_update_meta_ten_trade_update import TradeWsTradesUpdateMetaTenTradeUpdate
+    from .trade_ws_trades_update_meta_ten_trade_update import (
+        TradeWsTradesUpdateMetaTenTradeUpdate,
+    )
     from .trade_ws_trades_update_meta_thirteen import TradeWsTradesUpdateMetaThirteen
-    from .trade_ws_trades_update_meta_thirteen_trade_update import TradeWsTradesUpdateMetaThirteenTradeUpdate
+    from .trade_ws_trades_update_meta_thirteen_trade_update import (
+        TradeWsTradesUpdateMetaThirteenTradeUpdate,
+    )
     from .trade_ws_trades_update_meta_three import TradeWsTradesUpdateMetaThree
-    from .trade_ws_trades_update_meta_three_trade_update import TradeWsTradesUpdateMetaThreeTradeUpdate
+    from .trade_ws_trades_update_meta_three_trade_update import (
+        TradeWsTradesUpdateMetaThreeTradeUpdate,
+    )
     from .trade_ws_trades_update_meta_twelve import TradeWsTradesUpdateMetaTwelve
-    from .trade_ws_trades_update_meta_twelve_trade_update import TradeWsTradesUpdateMetaTwelveTradeUpdate
+    from .trade_ws_trades_update_meta_twelve_trade_update import (
+        TradeWsTradesUpdateMetaTwelveTradeUpdate,
+    )
     from .trade_ws_trades_update_meta_two import TradeWsTradesUpdateMetaTwo
-    from .trade_ws_trades_update_meta_two_trade_update import TradeWsTradesUpdateMetaTwoTradeUpdate
+    from .trade_ws_trades_update_meta_two_trade_update import (
+        TradeWsTradesUpdateMetaTwoTradeUpdate,
+    )
     from .trade_ws_trades_update_meta_zero import TradeWsTradesUpdateMetaZero
-    from .trade_ws_trades_update_meta_zero_trade_update import TradeWsTradesUpdateMetaZeroTradeUpdate
+    from .trade_ws_trades_update_meta_zero_trade_update import (
+        TradeWsTradesUpdateMetaZeroTradeUpdate,
+    )
     from .trade_ws_update_meta import TradeWsUpdateMeta
     from .trade_ws_update_meta_eight import TradeWsUpdateMetaEight
-    from .trade_ws_update_meta_eight_trade_update import TradeWsUpdateMetaEightTradeUpdate
+    from .trade_ws_update_meta_eight_trade_update import (
+        TradeWsUpdateMetaEightTradeUpdate,
+    )
     from .trade_ws_update_meta_eleven import TradeWsUpdateMetaEleven
-    from .trade_ws_update_meta_eleven_trade_update import TradeWsUpdateMetaElevenTradeUpdate
+    from .trade_ws_update_meta_eleven_trade_update import (
+        TradeWsUpdateMetaElevenTradeUpdate,
+    )
     from .trade_ws_update_meta_five import TradeWsUpdateMetaFive
     from .trade_ws_update_meta_five_trade_update import TradeWsUpdateMetaFiveTradeUpdate
     from .trade_ws_update_meta_four import TradeWsUpdateMetaFour
     from .trade_ws_update_meta_four_trade_update import TradeWsUpdateMetaFourTradeUpdate
     from .trade_ws_update_meta_fourteen import TradeWsUpdateMetaFourteen
-    from .trade_ws_update_meta_fourteen_trade_update import TradeWsUpdateMetaFourteenTradeUpdate
+    from .trade_ws_update_meta_fourteen_trade_update import (
+        TradeWsUpdateMetaFourteenTradeUpdate,
+    )
     from .trade_ws_update_meta_nine import TradeWsUpdateMetaNine
     from .trade_ws_update_meta_nine_trade_update import TradeWsUpdateMetaNineTradeUpdate
     from .trade_ws_update_meta_one import TradeWsUpdateMetaOne
     from .trade_ws_update_meta_one_trade_update import TradeWsUpdateMetaOneTradeUpdate
     from .trade_ws_update_meta_seven import TradeWsUpdateMetaSeven
-    from .trade_ws_update_meta_seven_trade_update import TradeWsUpdateMetaSevenTradeUpdate
+    from .trade_ws_update_meta_seven_trade_update import (
+        TradeWsUpdateMetaSevenTradeUpdate,
+    )
     from .trade_ws_update_meta_six import TradeWsUpdateMetaSix
     from .trade_ws_update_meta_six_trade_update import TradeWsUpdateMetaSixTradeUpdate
     from .trade_ws_update_meta_ten import TradeWsUpdateMetaTen
     from .trade_ws_update_meta_ten_trade_update import TradeWsUpdateMetaTenTradeUpdate
     from .trade_ws_update_meta_thirteen import TradeWsUpdateMetaThirteen
-    from .trade_ws_update_meta_thirteen_trade_update import TradeWsUpdateMetaThirteenTradeUpdate
+    from .trade_ws_update_meta_thirteen_trade_update import (
+        TradeWsUpdateMetaThirteenTradeUpdate,
+    )
     from .trade_ws_update_meta_three import TradeWsUpdateMetaThree
-    from .trade_ws_update_meta_three_trade_update import TradeWsUpdateMetaThreeTradeUpdate
+    from .trade_ws_update_meta_three_trade_update import (
+        TradeWsUpdateMetaThreeTradeUpdate,
+    )
     from .trade_ws_update_meta_twelve import TradeWsUpdateMetaTwelve
-    from .trade_ws_update_meta_twelve_trade_update import TradeWsUpdateMetaTwelveTradeUpdate
+    from .trade_ws_update_meta_twelve_trade_update import (
+        TradeWsUpdateMetaTwelveTradeUpdate,
+    )
     from .trade_ws_update_meta_two import TradeWsUpdateMetaTwo
     from .trade_ws_update_meta_two_trade_update import TradeWsUpdateMetaTwoTradeUpdate
     from .trade_ws_update_meta_zero import TradeWsUpdateMetaZero
@@ -1203,7 +1437,9 @@ if typing.TYPE_CHECKING:
     from .trader_pnl_sparkline import TraderPnlSparkline
     from .trader_pnl_stats import TraderPnlStats
     from .trader_profile_response import TraderProfileResponse
-    from .trader_profile_response_last_swap_bucket import TraderProfileResponseLastSwapBucket
+    from .trader_profile_response_last_swap_bucket import (
+        TraderProfileResponseLastSwapBucket,
+    )
     from .trader_profile_response_time_range import TraderProfileResponseTimeRange
     from .trader_rank_item import TraderRankItem
     from .trader_ranking_livecursor_params import TraderRankingLivecursorParams
@@ -1211,7 +1447,9 @@ if typing.TYPE_CHECKING:
     from .trader_snapshot_base import TraderSnapshotBase
     from .trader_snapshot_base_chain import TraderSnapshotBaseChain
     from .trader_swaps_livecursor_params import TraderSwapsLivecursorParams
-    from .trader_token_pnl_detail_livecursor_params import TraderTokenPnlDetailLivecursorParams
+    from .trader_token_pnl_detail_livecursor_params import (
+        TraderTokenPnlDetailLivecursorParams,
+    )
     from .trader_token_pnl_detail_response import TraderTokenPnlDetailResponse
     from .trader_token_pnl_item import TraderTokenPnlItem
     from .trader_token_pnl_item_status import TraderTokenPnlItemStatus
@@ -1265,25 +1503,43 @@ if typing.TYPE_CHECKING:
         UpdatePendingBuyTriggerRequestStrategy_Dip,
         UpdatePendingBuyTriggerRequestStrategy_Limit,
     )
-    from .update_pending_buy_trigger_request_strategy_dip import UpdatePendingBuyTriggerRequestStrategyDip
-    from .update_pending_buy_trigger_request_strategy_limit import UpdatePendingBuyTriggerRequestStrategyLimit
-    from .update_pending_buy_trigger_trade_response import UpdatePendingBuyTriggerTradeResponse
-    from .update_pending_buy_trigger_trade_response_execution import UpdatePendingBuyTriggerTradeResponseExecution
+    from .update_pending_buy_trigger_request_strategy_dip import (
+        UpdatePendingBuyTriggerRequestStrategyDip,
+    )
+    from .update_pending_buy_trigger_request_strategy_limit import (
+        UpdatePendingBuyTriggerRequestStrategyLimit,
+    )
+    from .update_pending_buy_trigger_trade_response import (
+        UpdatePendingBuyTriggerTradeResponse,
+    )
+    from .update_pending_buy_trigger_trade_response_execution import (
+        UpdatePendingBuyTriggerTradeResponseExecution,
+    )
     from .update_pending_buy_trigger_trade_response_execution_action import (
         UpdatePendingBuyTriggerTradeResponseExecutionAction,
     )
     from .update_settings_detail import UpdateSettingsDetail
-    from .update_settings_detail_applied_settings import UpdateSettingsDetailAppliedSettings
+    from .update_settings_detail_applied_settings import (
+        UpdateSettingsDetailAppliedSettings,
+    )
     from .update_settings_request import UpdateSettingsRequest
     from .update_settings_trade_response import UpdateSettingsTradeResponse
-    from .update_settings_trade_response_execution import UpdateSettingsTradeResponseExecution
-    from .update_settings_trade_response_execution_action import UpdateSettingsTradeResponseExecutionAction
+    from .update_settings_trade_response_execution import (
+        UpdateSettingsTradeResponseExecution,
+    )
+    from .update_settings_trade_response_execution_action import (
+        UpdateSettingsTradeResponseExecutionAction,
+    )
     from .update_target_detail import UpdateTargetDetail
     from .update_target_detail_applied_settings import UpdateTargetDetailAppliedSettings
     from .update_target_request import UpdateTargetRequest
     from .update_target_trade_response import UpdateTargetTradeResponse
-    from .update_target_trade_response_execution import UpdateTargetTradeResponseExecution
-    from .update_target_trade_response_execution_action import UpdateTargetTradeResponseExecutionAction
+    from .update_target_trade_response_execution import (
+        UpdateTargetTradeResponseExecution,
+    )
+    from .update_target_trade_response_execution_action import (
+        UpdateTargetTradeResponseExecutionAction,
+    )
     from .user_chain_stats import UserChainStats
     from .user_favourite_token import UserFavouriteToken
     from .user_favourites_response import UserFavouritesResponse
@@ -1305,8 +1561,8 @@ if typing.TYPE_CHECKING:
     from .user_wallet_balance_update_chain import UserWalletBalanceUpdateChain
     from .user_wallet_sell_response import UserWalletSellResponse
     from .user_wallets_response import UserWalletsResponse
-    from .v2withdraw_response import V2WithdrawResponse
-    from .v4pool_key import V4PoolKey
+    from .v_2_withdraw_response import V2WithdrawResponse
+    from .v_4_pool_key import V4PoolKey
     from .value import Value
     from .vec import Vec
     from .vec_item import VecItem
@@ -1347,10 +1603,14 @@ if typing.TYPE_CHECKING:
     from .wallet_transfer_event import WalletTransferEvent
     from .wallet_transfer_event_confidence import WalletTransferEventConfidence
     from .wallet_transfer_event_direction import WalletTransferEventDirection
-    from .wallet_transfer_event_transaction_activity import WalletTransferEventTransactionActivity
+    from .wallet_transfer_event_transaction_activity import (
+        WalletTransferEventTransactionActivity,
+    )
     from .wallet_transfer_event_transfer_class import WalletTransferEventTransferClass
     from .wallet_transfer_history_response import WalletTransferHistoryResponse
-    from .wallet_transfer_history_response_chain import WalletTransferHistoryResponseChain
+    from .wallet_transfer_history_response_chain import (
+        WalletTransferHistoryResponseChain,
+    )
     from .wallet_withdraw_confirm_response import WalletWithdrawConfirmResponse
     from .wallet_withdraw_confirm_status import WalletWithdrawConfirmStatus
     from .wallet_withdraw_funding import WalletWithdrawFunding
@@ -1363,9 +1623,13 @@ if typing.TYPE_CHECKING:
     from .wallet_withdraw_signature_model import WalletWithdrawSignatureModel
     from .watchlist_call_ath import WatchlistCallAth
     from .watchlist_call_details import WatchlistCallDetails
-    from .watchlist_call_details_base_token_chain import WatchlistCallDetailsBaseTokenChain
+    from .watchlist_call_details_base_token_chain import (
+        WatchlistCallDetailsBaseTokenChain,
+    )
     from .watchlist_call_details_chain import WatchlistCallDetailsChain
-    from .watchlist_call_details_quote_token_chain import WatchlistCallDetailsQuoteTokenChain
+    from .watchlist_call_details_quote_token_chain import (
+        WatchlistCallDetailsQuoteTokenChain,
+    )
     from .watchlist_call_item import WatchlistCallItem
     from .watchlist_call_item_base import WatchlistCallItemBase
     from .watchlist_call_item_caller_meta import WatchlistCallItemCallerMeta
@@ -1401,16 +1665,26 @@ if typing.TYPE_CHECKING:
     from .watchlist_list_trigger_pair_update import WatchlistListTriggerPairUpdate
     from .watchlist_list_trigger_source import WatchlistListTriggerSource
     from .watchlist_list_trigger_source_four import WatchlistListTriggerSourceFour
-    from .watchlist_list_trigger_source_four_type import WatchlistListTriggerSourceFourType
+    from .watchlist_list_trigger_source_four_type import (
+        WatchlistListTriggerSourceFourType,
+    )
     from .watchlist_list_trigger_source_id import WatchlistListTriggerSourceId
     from .watchlist_list_trigger_source_id_type import WatchlistListTriggerSourceIdType
     from .watchlist_list_trigger_source_three import WatchlistListTriggerSourceThree
-    from .watchlist_list_trigger_source_three_side import WatchlistListTriggerSourceThreeSide
-    from .watchlist_list_trigger_source_three_type import WatchlistListTriggerSourceThreeType
+    from .watchlist_list_trigger_source_three_side import (
+        WatchlistListTriggerSourceThreeSide,
+    )
+    from .watchlist_list_trigger_source_three_type import (
+        WatchlistListTriggerSourceThreeType,
+    )
     from .watchlist_list_trigger_source_two import WatchlistListTriggerSourceTwo
-    from .watchlist_list_trigger_source_two_type import WatchlistListTriggerSourceTwoType
+    from .watchlist_list_trigger_source_two_type import (
+        WatchlistListTriggerSourceTwoType,
+    )
     from .watchlist_list_trigger_source_zero import WatchlistListTriggerSourceZero
-    from .watchlist_list_trigger_source_zero_type import WatchlistListTriggerSourceZeroType
+    from .watchlist_list_trigger_source_zero_type import (
+        WatchlistListTriggerSourceZeroType,
+    )
     from .watchlist_list_trigger_token_call import WatchlistListTriggerTokenCall
     from .watchlist_livecursor_params import WatchlistLivecursorParams
     from .watchlist_page_request import WatchlistPageRequest
@@ -1419,7 +1693,9 @@ if typing.TYPE_CHECKING:
     from .watchlist_page_sources import WatchlistPageSources
     from .watchlist_rank_item import WatchlistRankItem
     from .watchlist_rank_item_base import WatchlistRankItemBase
-    from .watchlist_rank_item_base_multiplier_buckets_item import WatchlistRankItemBaseMultiplierBucketsItem
+    from .watchlist_rank_item_base_multiplier_buckets_item import (
+        WatchlistRankItemBaseMultiplierBucketsItem,
+    )
     from .watchlist_rank_item_base_timeframe import WatchlistRankItemBaseTimeframe
     from .watchlist_rank_token_identity import WatchlistRankTokenIdentity
     from .watchlist_rank_token_identity_chain import WatchlistRankTokenIdentityChain
@@ -1453,10 +1729,16 @@ if typing.TYPE_CHECKING:
     from .watchlist_source_item_one import WatchlistSourceItemOne
     from .watchlist_source_item_one_type import WatchlistSourceItemOneType
     from .watchlist_source_item_source_details import WatchlistSourceItemSourceDetails
-    from .watchlist_source_item_source_details_source_details import WatchlistSourceItemSourceDetailsSourceDetails
-    from .watchlist_source_item_source_details_type import WatchlistSourceItemSourceDetailsType
+    from .watchlist_source_item_source_details_source_details import (
+        WatchlistSourceItemSourceDetailsSourceDetails,
+    )
+    from .watchlist_source_item_source_details_type import (
+        WatchlistSourceItemSourceDetailsType,
+    )
     from .watchlist_source_item_two import WatchlistSourceItemTwo
-    from .watchlist_source_item_two_source_details import WatchlistSourceItemTwoSourceDetails
+    from .watchlist_source_item_two_source_details import (
+        WatchlistSourceItemTwoSourceDetails,
+    )
     from .watchlist_source_item_two_type import WatchlistSourceItemTwoType
     from .watchlist_source_item_zero import WatchlistSourceItemZero
     from .watchlist_source_item_zero_type import WatchlistSourceItemZeroType
@@ -1466,12 +1748,16 @@ if typing.TYPE_CHECKING:
     from .watchlist_sources_page_family import WatchlistSourcesPageFamily
     from .watchlist_sources_page_source import WatchlistSourcesPageSource
     from .watchlist_sources_response import WatchlistSourcesResponse
-    from .web3signin_request import Web3SigninRequest
-    from .web3signin_request_one import Web3SigninRequestOne
-    from .web3signin_request_one_signature_protocol import Web3SigninRequestOneSignatureProtocol
-    from .web3signin_request_zero import Web3SigninRequestZero
-    from .web3signin_request_zero_signature_protocol import Web3SigninRequestZeroSignatureProtocol
-    from .withdraw3action import Withdraw3Action
+    from .web_3_signin_request import Web3SigninRequest
+    from .web_3_signin_request_one import Web3SigninRequestOne
+    from .web_3_signin_request_one_signature_protocol import (
+        Web3SigninRequestOneSignatureProtocol,
+    )
+    from .web_3_signin_request_zero import Web3SigninRequestZero
+    from .web_3_signin_request_zero_signature_protocol import (
+        Web3SigninRequestZeroSignatureProtocol,
+    )
+    from .withdraw_3_action import Withdraw3Action
     from .withdraw_request import WithdrawRequest
     from .withdrawal_chain import WithdrawalChain
     from .withdrawal_confirm_request import WithdrawalConfirmRequest
@@ -1485,7 +1771,9 @@ if typing.TYPE_CHECKING:
     from .ws_auth_success_control import WsAuthSuccessControl
     from .ws_auth_success_control_type import WsAuthSuccessControlType
     from .ws_bots_balance_changes_event_message import WsBotsBalanceChangesEventMessage
-    from .ws_bots_balance_changes_event_message_event import WsBotsBalanceChangesEventMessageEvent
+    from .ws_bots_balance_changes_event_message_event import (
+        WsBotsBalanceChangesEventMessageEvent,
+    )
     from .ws_bots_event_message import WsBotsEventMessage
     from .ws_bots_event_message_event import WsBotsEventMessageEvent
     from .ws_bots_logs_event_message import WsBotsLogsEventMessage
@@ -1495,8 +1783,12 @@ if typing.TYPE_CHECKING:
     from .ws_bots_stats_event_message_topic import WsBotsStatsEventMessageTopic
     from .ws_bots_trades_event_message import WsBotsTradesEventMessage
     from .ws_bots_trades_event_message_event import WsBotsTradesEventMessageEvent
-    from .ws_broadcast_bots_balance_changes_event import WsBroadcastBotsBalanceChangesEvent
-    from .ws_broadcast_bots_balance_changes_event_event import WsBroadcastBotsBalanceChangesEventEvent
+    from .ws_broadcast_bots_balance_changes_event import (
+        WsBroadcastBotsBalanceChangesEvent,
+    )
+    from .ws_broadcast_bots_balance_changes_event_event import (
+        WsBroadcastBotsBalanceChangesEventEvent,
+    )
     from .ws_broadcast_bots_event import WsBroadcastBotsEvent
     from .ws_broadcast_bots_event_event import WsBroadcastBotsEventEvent
     from .ws_broadcast_bots_logs_event import WsBroadcastBotsLogsEvent
@@ -1507,58 +1799,110 @@ if typing.TYPE_CHECKING:
     from .ws_broadcast_bots_trades_event import WsBroadcastBotsTradesEvent
     from .ws_broadcast_bots_trades_event_event import WsBroadcastBotsTradesEventEvent
     from .ws_broadcast_chart_markers_event import WsBroadcastChartMarkersEvent
-    from .ws_broadcast_chart_markers_event_event import WsBroadcastChartMarkersEventEvent
-    from .ws_broadcast_custom_signal_watchlist_feed_event import WsBroadcastCustomSignalWatchlistFeedEvent
-    from .ws_broadcast_custom_signal_watchlist_feed_event_event import WsBroadcastCustomSignalWatchlistFeedEventEvent
-    from .ws_broadcast_custom_signal_watchlist_ranking_event import WsBroadcastCustomSignalWatchlistRankingEvent
+    from .ws_broadcast_chart_markers_event_event import (
+        WsBroadcastChartMarkersEventEvent,
+    )
+    from .ws_broadcast_custom_signal_watchlist_feed_event import (
+        WsBroadcastCustomSignalWatchlistFeedEvent,
+    )
+    from .ws_broadcast_custom_signal_watchlist_feed_event_event import (
+        WsBroadcastCustomSignalWatchlistFeedEventEvent,
+    )
+    from .ws_broadcast_custom_signal_watchlist_ranking_event import (
+        WsBroadcastCustomSignalWatchlistRankingEvent,
+    )
     from .ws_broadcast_custom_signal_watchlist_ranking_event_event import (
         WsBroadcastCustomSignalWatchlistRankingEventEvent,
     )
     from .ws_broadcast_event import WsBroadcastEvent
     from .ws_broadcast_fee_estimate_event import WsBroadcastFeeEstimateEvent
     from .ws_broadcast_fee_estimate_event_event import WsBroadcastFeeEstimateEventEvent
-    from .ws_broadcast_labeled_wallet_swap_event import WsBroadcastLabeledWalletSwapEvent
-    from .ws_broadcast_labeled_wallet_swap_event_event import WsBroadcastLabeledWalletSwapEventEvent
+    from .ws_broadcast_labeled_wallet_swap_event import (
+        WsBroadcastLabeledWalletSwapEvent,
+    )
+    from .ws_broadcast_labeled_wallet_swap_event_event import (
+        WsBroadcastLabeledWalletSwapEventEvent,
+    )
     from .ws_broadcast_peg_prices_event import WsBroadcastPegPricesEvent
     from .ws_broadcast_peg_prices_event_event import WsBroadcastPegPricesEventEvent
     from .ws_broadcast_peg_prices_event_topic import WsBroadcastPegPricesEventTopic
     from .ws_broadcast_referral_code_event import WsBroadcastReferralCodeEvent
-    from .ws_broadcast_referral_code_event_event import WsBroadcastReferralCodeEventEvent
-    from .ws_broadcast_referral_commissions_summary_event import WsBroadcastReferralCommissionsSummaryEvent
-    from .ws_broadcast_referral_commissions_summary_event_event import WsBroadcastReferralCommissionsSummaryEventEvent
-    from .ws_broadcast_rewards_claimed_confirmed_event import WsBroadcastRewardsClaimedConfirmedEvent
-    from .ws_broadcast_rewards_claimed_confirmed_event_event import WsBroadcastRewardsClaimedConfirmedEventEvent
+    from .ws_broadcast_referral_code_event_event import (
+        WsBroadcastReferralCodeEventEvent,
+    )
+    from .ws_broadcast_referral_commissions_summary_event import (
+        WsBroadcastReferralCommissionsSummaryEvent,
+    )
+    from .ws_broadcast_referral_commissions_summary_event_event import (
+        WsBroadcastReferralCommissionsSummaryEventEvent,
+    )
+    from .ws_broadcast_rewards_claimed_confirmed_event import (
+        WsBroadcastRewardsClaimedConfirmedEvent,
+    )
+    from .ws_broadcast_rewards_claimed_confirmed_event_event import (
+        WsBroadcastRewardsClaimedConfirmedEventEvent,
+    )
     from .ws_broadcast_rings_feed_row_event import WsBroadcastRingsFeedRowEvent
-    from .ws_broadcast_rings_feed_row_event_event import WsBroadcastRingsFeedRowEventEvent
+    from .ws_broadcast_rings_feed_row_event_event import (
+        WsBroadcastRingsFeedRowEventEvent,
+    )
     from .ws_broadcast_scanner_overview_event import WsBroadcastScannerOverviewEvent
-    from .ws_broadcast_scanner_overview_event_event import WsBroadcastScannerOverviewEventEvent
-    from .ws_broadcast_scanner_overview_event_topic import WsBroadcastScannerOverviewEventTopic
+    from .ws_broadcast_scanner_overview_event_event import (
+        WsBroadcastScannerOverviewEventEvent,
+    )
+    from .ws_broadcast_scanner_overview_event_topic import (
+        WsBroadcastScannerOverviewEventTopic,
+    )
     from .ws_broadcast_scanner_tokens_event import WsBroadcastScannerTokensEvent
-    from .ws_broadcast_scanner_tokens_event_event import WsBroadcastScannerTokensEventEvent
+    from .ws_broadcast_scanner_tokens_event_event import (
+        WsBroadcastScannerTokensEventEvent,
+    )
     from .ws_broadcast_scanner_update_event import WsBroadcastScannerUpdateEvent
-    from .ws_broadcast_scanner_update_event_event import WsBroadcastScannerUpdateEventEvent
+    from .ws_broadcast_scanner_update_event_event import (
+        WsBroadcastScannerUpdateEventEvent,
+    )
     from .ws_broadcast_thesis_event import WsBroadcastThesisEvent
     from .ws_broadcast_thesis_event_event import WsBroadcastThesisEventEvent
     from .ws_broadcast_token_candle_event import WsBroadcastTokenCandleEvent
     from .ws_broadcast_token_candle_event_event import WsBroadcastTokenCandleEventEvent
     from .ws_broadcast_token_dev_tokens_event import WsBroadcastTokenDevTokensEvent
-    from .ws_broadcast_token_dev_tokens_event_event import WsBroadcastTokenDevTokensEventEvent
+    from .ws_broadcast_token_dev_tokens_event_event import (
+        WsBroadcastTokenDevTokensEventEvent,
+    )
     from .ws_broadcast_token_feed_call_event import WsBroadcastTokenFeedCallEvent
-    from .ws_broadcast_token_feed_call_event_event import WsBroadcastTokenFeedCallEventEvent
+    from .ws_broadcast_token_feed_call_event_event import (
+        WsBroadcastTokenFeedCallEventEvent,
+    )
     from .ws_broadcast_token_feed_event import WsBroadcastTokenFeedEvent
     from .ws_broadcast_token_feed_event_event import WsBroadcastTokenFeedEventEvent
     from .ws_broadcast_token_feed_update_event import WsBroadcastTokenFeedUpdateEvent
-    from .ws_broadcast_token_feed_update_event_event import WsBroadcastTokenFeedUpdateEventEvent
-    from .ws_broadcast_token_holder_balances_event import WsBroadcastTokenHolderBalancesEvent
-    from .ws_broadcast_token_holder_balances_event_event import WsBroadcastTokenHolderBalancesEventEvent
+    from .ws_broadcast_token_feed_update_event_event import (
+        WsBroadcastTokenFeedUpdateEventEvent,
+    )
+    from .ws_broadcast_token_holder_balances_event import (
+        WsBroadcastTokenHolderBalancesEvent,
+    )
+    from .ws_broadcast_token_holder_balances_event_event import (
+        WsBroadcastTokenHolderBalancesEventEvent,
+    )
     from .ws_broadcast_token_holder_count_event import WsBroadcastTokenHolderCountEvent
-    from .ws_broadcast_token_holder_count_event_event import WsBroadcastTokenHolderCountEventEvent
-    from .ws_broadcast_token_holders_change_event import WsBroadcastTokenHoldersChangeEvent
-    from .ws_broadcast_token_holders_change_event_event import WsBroadcastTokenHoldersChangeEventEvent
+    from .ws_broadcast_token_holder_count_event_event import (
+        WsBroadcastTokenHolderCountEventEvent,
+    )
+    from .ws_broadcast_token_holders_change_event import (
+        WsBroadcastTokenHoldersChangeEvent,
+    )
+    from .ws_broadcast_token_holders_change_event_event import (
+        WsBroadcastTokenHoldersChangeEventEvent,
+    )
     from .ws_broadcast_token_holders_event import WsBroadcastTokenHoldersEvent
-    from .ws_broadcast_token_holders_event_event import WsBroadcastTokenHoldersEventEvent
+    from .ws_broadcast_token_holders_event_event import (
+        WsBroadcastTokenHoldersEventEvent,
+    )
     from .ws_broadcast_token_migration_event import WsBroadcastTokenMigrationEvent
-    from .ws_broadcast_token_migration_event_event import WsBroadcastTokenMigrationEventEvent
+    from .ws_broadcast_token_migration_event_event import (
+        WsBroadcastTokenMigrationEventEvent,
+    )
     from .ws_broadcast_token_price_event import WsBroadcastTokenPriceEvent
     from .ws_broadcast_token_price_event_event import WsBroadcastTokenPriceEventEvent
     from .ws_broadcast_token_safety_event import WsBroadcastTokenSafetyEvent
@@ -1568,7 +1912,9 @@ if typing.TYPE_CHECKING:
     from .ws_broadcast_token_swaps_event import WsBroadcastTokenSwapsEvent
     from .ws_broadcast_token_swaps_event_event import WsBroadcastTokenSwapsEventEvent
     from .ws_broadcast_token_top_traders_event import WsBroadcastTokenTopTradersEvent
-    from .ws_broadcast_token_top_traders_event_event import WsBroadcastTokenTopTradersEventEvent
+    from .ws_broadcast_token_top_traders_event_event import (
+        WsBroadcastTokenTopTradersEventEvent,
+    )
     from .ws_broadcast_trade_abort_confirmed_user_trade_update_event import (
         WsBroadcastTradeAbortConfirmedUserTradeUpdateEvent,
     )
@@ -1599,7 +1945,9 @@ if typing.TYPE_CHECKING:
     from .ws_broadcast_trade_abort_confirmed_user_trades_update_event_meta_trade_update import (
         WsBroadcastTradeAbortConfirmedUserTradesUpdateEventMetaTradeUpdate,
     )
-    from .ws_broadcast_trade_buy_created_user_trade_update_event import WsBroadcastTradeBuyCreatedUserTradeUpdateEvent
+    from .ws_broadcast_trade_buy_created_user_trade_update_event import (
+        WsBroadcastTradeBuyCreatedUserTradeUpdateEvent,
+    )
     from .ws_broadcast_trade_buy_created_user_trade_update_event_data import (
         WsBroadcastTradeBuyCreatedUserTradeUpdateEventData,
     )
@@ -1612,7 +1960,9 @@ if typing.TYPE_CHECKING:
     from .ws_broadcast_trade_buy_created_user_trade_update_event_meta_trade_update import (
         WsBroadcastTradeBuyCreatedUserTradeUpdateEventMetaTradeUpdate,
     )
-    from .ws_broadcast_trade_buy_created_user_trades_update_event import WsBroadcastTradeBuyCreatedUserTradesUpdateEvent
+    from .ws_broadcast_trade_buy_created_user_trades_update_event import (
+        WsBroadcastTradeBuyCreatedUserTradesUpdateEvent,
+    )
     from .ws_broadcast_trade_buy_created_user_trades_update_event_data import (
         WsBroadcastTradeBuyCreatedUserTradesUpdateEventData,
     )
@@ -1686,7 +2036,9 @@ if typing.TYPE_CHECKING:
         WsBroadcastTradeCancelConfirmedUserTradesUpdateEventMetaTradeUpdate,
     )
     from .ws_broadcast_trade_presets_event import WsBroadcastTradePresetsEvent
-    from .ws_broadcast_trade_presets_event_event import WsBroadcastTradePresetsEventEvent
+    from .ws_broadcast_trade_presets_event_event import (
+        WsBroadcastTradePresetsEventEvent,
+    )
     from .ws_broadcast_trade_price_updated_user_trades_update_event import (
         WsBroadcastTradePriceUpdatedUserTradesUpdateEvent,
     )
@@ -1704,7 +2056,9 @@ if typing.TYPE_CHECKING:
     )
     from .ws_broadcast_trade_quote_event import WsBroadcastTradeQuoteEvent
     from .ws_broadcast_trade_quote_event_event import WsBroadcastTradeQuoteEventEvent
-    from .ws_broadcast_trade_sell_created_user_trade_update_event import WsBroadcastTradeSellCreatedUserTradeUpdateEvent
+    from .ws_broadcast_trade_sell_created_user_trade_update_event import (
+        WsBroadcastTradeSellCreatedUserTradeUpdateEvent,
+    )
     from .ws_broadcast_trade_sell_created_user_trade_update_event_data import (
         WsBroadcastTradeSellCreatedUserTradeUpdateEventData,
     )
@@ -1867,7 +2221,9 @@ if typing.TYPE_CHECKING:
     from .ws_broadcast_trade_swap_quick_confirm_user_trade_update_event_meta_trade_update import (
         WsBroadcastTradeSwapQuickConfirmUserTradeUpdateEventMetaTradeUpdate,
     )
-    from .ws_broadcast_trade_target_added_user_trade_update_event import WsBroadcastTradeTargetAddedUserTradeUpdateEvent
+    from .ws_broadcast_trade_target_added_user_trade_update_event import (
+        WsBroadcastTradeTargetAddedUserTradeUpdateEvent,
+    )
     from .ws_broadcast_trade_target_added_user_trade_update_event_data import (
         WsBroadcastTradeTargetAddedUserTradeUpdateEventData,
     )
@@ -1895,7 +2251,9 @@ if typing.TYPE_CHECKING:
     from .ws_broadcast_trade_target_added_user_trades_update_event_meta_trade_update import (
         WsBroadcastTradeTargetAddedUserTradesUpdateEventMetaTradeUpdate,
     )
-    from .ws_broadcast_trade_target_met_user_trade_update_event import WsBroadcastTradeTargetMetUserTradeUpdateEvent
+    from .ws_broadcast_trade_target_met_user_trade_update_event import (
+        WsBroadcastTradeTargetMetUserTradeUpdateEvent,
+    )
     from .ws_broadcast_trade_target_met_user_trade_update_event_data import (
         WsBroadcastTradeTargetMetUserTradeUpdateEventData,
     )
@@ -1908,7 +2266,9 @@ if typing.TYPE_CHECKING:
     from .ws_broadcast_trade_target_met_user_trade_update_event_meta_trade_update import (
         WsBroadcastTradeTargetMetUserTradeUpdateEventMetaTradeUpdate,
     )
-    from .ws_broadcast_trade_target_met_user_trades_update_event import WsBroadcastTradeTargetMetUserTradesUpdateEvent
+    from .ws_broadcast_trade_target_met_user_trades_update_event import (
+        WsBroadcastTradeTargetMetUserTradesUpdateEvent,
+    )
     from .ws_broadcast_trade_target_met_user_trades_update_event_data import (
         WsBroadcastTradeTargetMetUserTradesUpdateEventData,
     )
@@ -1994,80 +2354,170 @@ if typing.TYPE_CHECKING:
         WsBroadcastTradeUpdateErrorUserTradeUpdateErrorEventMetaTradeUpdate,
     )
     from .ws_broadcast_trader_overview_event import WsBroadcastTraderOverviewEvent
-    from .ws_broadcast_trader_overview_event_event import WsBroadcastTraderOverviewEventEvent
+    from .ws_broadcast_trader_overview_event_event import (
+        WsBroadcastTraderOverviewEventEvent,
+    )
     from .ws_broadcast_trader_ranking_event import WsBroadcastTraderRankingEvent
-    from .ws_broadcast_trader_ranking_event_event import WsBroadcastTraderRankingEventEvent
-    from .ws_broadcast_trader_ranking_event_topic import WsBroadcastTraderRankingEventTopic
+    from .ws_broadcast_trader_ranking_event_event import (
+        WsBroadcastTraderRankingEventEvent,
+    )
+    from .ws_broadcast_trader_ranking_event_topic import (
+        WsBroadcastTraderRankingEventTopic,
+    )
     from .ws_broadcast_trader_swaps_event import WsBroadcastTraderSwapsEvent
     from .ws_broadcast_trader_swaps_event_event import WsBroadcastTraderSwapsEventEvent
-    from .ws_broadcast_trader_token_pnl_detail_event import WsBroadcastTraderTokenPnlDetailEvent
-    from .ws_broadcast_trader_token_pnl_detail_event_event import WsBroadcastTraderTokenPnlDetailEventEvent
+    from .ws_broadcast_trader_token_pnl_detail_event import (
+        WsBroadcastTraderTokenPnlDetailEvent,
+    )
+    from .ws_broadcast_trader_token_pnl_detail_event_event import (
+        WsBroadcastTraderTokenPnlDetailEventEvent,
+    )
     from .ws_broadcast_trader_token_pnl_event import WsBroadcastTraderTokenPnlEvent
-    from .ws_broadcast_trader_token_pnl_event_event import WsBroadcastTraderTokenPnlEventEvent
+    from .ws_broadcast_trader_token_pnl_event_event import (
+        WsBroadcastTraderTokenPnlEventEvent,
+    )
     from .ws_broadcast_trader_token_swaps_event import WsBroadcastTraderTokenSwapsEvent
-    from .ws_broadcast_trader_token_swaps_event_event import WsBroadcastTraderTokenSwapsEventEvent
+    from .ws_broadcast_trader_token_swaps_event_event import (
+        WsBroadcastTraderTokenSwapsEventEvent,
+    )
     from .ws_broadcast_twitter_event_event import WsBroadcastTwitterEventEvent
-    from .ws_broadcast_twitter_event_event_event import WsBroadcastTwitterEventEventEvent
+    from .ws_broadcast_twitter_event_event_event import (
+        WsBroadcastTwitterEventEventEvent,
+    )
     from .ws_broadcast_user_balance_event import WsBroadcastUserBalanceEvent
     from .ws_broadcast_user_balance_event_event import WsBroadcastUserBalanceEventEvent
     from .ws_broadcast_user_deposit_event import WsBroadcastUserDepositEvent
     from .ws_broadcast_user_deposit_event_event import WsBroadcastUserDepositEventEvent
     from .ws_broadcast_user_favourites_event import WsBroadcastUserFavouritesEvent
-    from .ws_broadcast_user_favourites_event_event import WsBroadcastUserFavouritesEventEvent
-    from .ws_broadcast_user_favourites_event_topic import WsBroadcastUserFavouritesEventTopic
+    from .ws_broadcast_user_favourites_event_event import (
+        WsBroadcastUserFavouritesEventEvent,
+    )
+    from .ws_broadcast_user_favourites_event_topic import (
+        WsBroadcastUserFavouritesEventTopic,
+    )
     from .ws_broadcast_user_pnl_event import WsBroadcastUserPnlEvent
     from .ws_broadcast_user_pnl_event_event import WsBroadcastUserPnlEventEvent
     from .ws_broadcast_user_pnl_event_topic import WsBroadcastUserPnlEventTopic
     from .ws_broadcast_user_profile_event import WsBroadcastUserProfileEvent
     from .ws_broadcast_user_profile_event_event import WsBroadcastUserProfileEventEvent
     from .ws_broadcast_user_settings_event import WsBroadcastUserSettingsEvent
-    from .ws_broadcast_user_settings_event_event import WsBroadcastUserSettingsEventEvent
+    from .ws_broadcast_user_settings_event_event import (
+        WsBroadcastUserSettingsEventEvent,
+    )
     from .ws_broadcast_user_tg_action_event import WsBroadcastUserTgActionEvent
-    from .ws_broadcast_user_tg_action_event_event import WsBroadcastUserTgActionEventEvent
+    from .ws_broadcast_user_tg_action_event_event import (
+        WsBroadcastUserTgActionEventEvent,
+    )
     from .ws_broadcast_user_tg_qr_login_event import WsBroadcastUserTgQrLoginEvent
-    from .ws_broadcast_user_tg_qr_login_event_event import WsBroadcastUserTgQrLoginEventEvent
+    from .ws_broadcast_user_tg_qr_login_event_event import (
+        WsBroadcastUserTgQrLoginEventEvent,
+    )
     from .ws_broadcast_user_tg_status_event import WsBroadcastUserTgStatusEvent
-    from .ws_broadcast_user_tg_status_event_event import WsBroadcastUserTgStatusEventEvent
+    from .ws_broadcast_user_tg_status_event_event import (
+        WsBroadcastUserTgStatusEventEvent,
+    )
     from .ws_broadcast_user_trades_event import WsBroadcastUserTradesEvent
     from .ws_broadcast_user_trades_event_event import WsBroadcastUserTradesEventEvent
     from .ws_broadcast_user_withdraw_event import WsBroadcastUserWithdrawEvent
-    from .ws_broadcast_user_withdraw_event_event import WsBroadcastUserWithdrawEventEvent
-    from .ws_broadcast_venue_funding_status_event import WsBroadcastVenueFundingStatusEvent
-    from .ws_broadcast_venue_funding_status_event_event import WsBroadcastVenueFundingStatusEventEvent
+    from .ws_broadcast_user_withdraw_event_event import (
+        WsBroadcastUserWithdrawEventEvent,
+    )
+    from .ws_broadcast_venue_funding_status_event import (
+        WsBroadcastVenueFundingStatusEvent,
+    )
+    from .ws_broadcast_venue_funding_status_event_event import (
+        WsBroadcastVenueFundingStatusEventEvent,
+    )
     from .ws_broadcast_watchlist_call_event import WsBroadcastWatchlistCallEvent
-    from .ws_broadcast_watchlist_call_event_event import WsBroadcastWatchlistCallEventEvent
-    from .ws_broadcast_watchlist_call_event_topic import WsBroadcastWatchlistCallEventTopic
-    from .ws_broadcast_watchlist_call_event_topic_five import WsBroadcastWatchlistCallEventTopicFive
-    from .ws_broadcast_watchlist_call_event_topic_one import WsBroadcastWatchlistCallEventTopicOne
-    from .ws_broadcast_watchlist_call_event_topic_seven import WsBroadcastWatchlistCallEventTopicSeven
-    from .ws_broadcast_watchlist_call_event_topic_three import WsBroadcastWatchlistCallEventTopicThree
-    from .ws_broadcast_watchlist_call_event_topic_zero import WsBroadcastWatchlistCallEventTopicZero
+    from .ws_broadcast_watchlist_call_event_event import (
+        WsBroadcastWatchlistCallEventEvent,
+    )
+    from .ws_broadcast_watchlist_call_event_topic import (
+        WsBroadcastWatchlistCallEventTopic,
+    )
+    from .ws_broadcast_watchlist_call_event_topic_five import (
+        WsBroadcastWatchlistCallEventTopicFive,
+    )
+    from .ws_broadcast_watchlist_call_event_topic_one import (
+        WsBroadcastWatchlistCallEventTopicOne,
+    )
+    from .ws_broadcast_watchlist_call_event_topic_seven import (
+        WsBroadcastWatchlistCallEventTopicSeven,
+    )
+    from .ws_broadcast_watchlist_call_event_topic_three import (
+        WsBroadcastWatchlistCallEventTopicThree,
+    )
+    from .ws_broadcast_watchlist_call_event_topic_zero import (
+        WsBroadcastWatchlistCallEventTopicZero,
+    )
     from .ws_broadcast_watchlist_feed_event import WsBroadcastWatchlistFeedEvent
-    from .ws_broadcast_watchlist_feed_event_event import WsBroadcastWatchlistFeedEventEvent
-    from .ws_broadcast_watchlist_feed_event_topic import WsBroadcastWatchlistFeedEventTopic
-    from .ws_broadcast_watchlist_feed_event_topic_five import WsBroadcastWatchlistFeedEventTopicFive
-    from .ws_broadcast_watchlist_feed_event_topic_one import WsBroadcastWatchlistFeedEventTopicOne
-    from .ws_broadcast_watchlist_feed_event_topic_seven import WsBroadcastWatchlistFeedEventTopicSeven
-    from .ws_broadcast_watchlist_feed_event_topic_three import WsBroadcastWatchlistFeedEventTopicThree
-    from .ws_broadcast_watchlist_feed_event_topic_zero import WsBroadcastWatchlistFeedEventTopicZero
+    from .ws_broadcast_watchlist_feed_event_event import (
+        WsBroadcastWatchlistFeedEventEvent,
+    )
+    from .ws_broadcast_watchlist_feed_event_topic import (
+        WsBroadcastWatchlistFeedEventTopic,
+    )
+    from .ws_broadcast_watchlist_feed_event_topic_five import (
+        WsBroadcastWatchlistFeedEventTopicFive,
+    )
+    from .ws_broadcast_watchlist_feed_event_topic_one import (
+        WsBroadcastWatchlistFeedEventTopicOne,
+    )
+    from .ws_broadcast_watchlist_feed_event_topic_seven import (
+        WsBroadcastWatchlistFeedEventTopicSeven,
+    )
+    from .ws_broadcast_watchlist_feed_event_topic_three import (
+        WsBroadcastWatchlistFeedEventTopicThree,
+    )
+    from .ws_broadcast_watchlist_feed_event_topic_zero import (
+        WsBroadcastWatchlistFeedEventTopicZero,
+    )
     from .ws_broadcast_watchlist_ranking_event import WsBroadcastWatchlistRankingEvent
-    from .ws_broadcast_watchlist_ranking_event_event import WsBroadcastWatchlistRankingEventEvent
+    from .ws_broadcast_watchlist_ranking_event_event import (
+        WsBroadcastWatchlistRankingEventEvent,
+    )
     from .ws_broadcast_watchlist_sources_event import WsBroadcastWatchlistSourcesEvent
-    from .ws_broadcast_watchlist_sources_event_event import WsBroadcastWatchlistSourcesEventEvent
-    from .ws_broadcast_watchlist_tg_chat_senders_event import WsBroadcastWatchlistTgChatSendersEvent
-    from .ws_broadcast_watchlist_tg_chat_senders_event_event import WsBroadcastWatchlistTgChatSendersEventEvent
-    from .ws_broadcast_watchlist_tg_chat_topics_event import WsBroadcastWatchlistTgChatTopicsEvent
-    from .ws_broadcast_watchlist_tg_chat_topics_event_event import WsBroadcastWatchlistTgChatTopicsEventEvent
+    from .ws_broadcast_watchlist_sources_event_event import (
+        WsBroadcastWatchlistSourcesEventEvent,
+    )
+    from .ws_broadcast_watchlist_tg_chat_senders_event import (
+        WsBroadcastWatchlistTgChatSendersEvent,
+    )
+    from .ws_broadcast_watchlist_tg_chat_senders_event_event import (
+        WsBroadcastWatchlistTgChatSendersEventEvent,
+    )
+    from .ws_broadcast_watchlist_tg_chat_topics_event import (
+        WsBroadcastWatchlistTgChatTopicsEvent,
+    )
+    from .ws_broadcast_watchlist_tg_chat_topics_event_event import (
+        WsBroadcastWatchlistTgChatTopicsEventEvent,
+    )
     from .ws_broadcast_watchlist_tg_chats_event import WsBroadcastWatchlistTgChatsEvent
-    from .ws_broadcast_watchlist_tg_chats_event_event import WsBroadcastWatchlistTgChatsEventEvent
+    from .ws_broadcast_watchlist_tg_chats_event_event import (
+        WsBroadcastWatchlistTgChatsEventEvent,
+    )
     from .ws_broadcast_watchlist_update_event import WsBroadcastWatchlistUpdateEvent
-    from .ws_broadcast_watchlist_update_event_event import WsBroadcastWatchlistUpdateEventEvent
-    from .ws_broadcast_watchlist_update_event_topic import WsBroadcastWatchlistUpdateEventTopic
-    from .ws_broadcast_watchlist_update_event_topic_five import WsBroadcastWatchlistUpdateEventTopicFive
-    from .ws_broadcast_watchlist_update_event_topic_one import WsBroadcastWatchlistUpdateEventTopicOne
-    from .ws_broadcast_watchlist_update_event_topic_seven import WsBroadcastWatchlistUpdateEventTopicSeven
-    from .ws_broadcast_watchlist_update_event_topic_three import WsBroadcastWatchlistUpdateEventTopicThree
-    from .ws_broadcast_watchlist_update_event_topic_zero import WsBroadcastWatchlistUpdateEventTopicZero
+    from .ws_broadcast_watchlist_update_event_event import (
+        WsBroadcastWatchlistUpdateEventEvent,
+    )
+    from .ws_broadcast_watchlist_update_event_topic import (
+        WsBroadcastWatchlistUpdateEventTopic,
+    )
+    from .ws_broadcast_watchlist_update_event_topic_five import (
+        WsBroadcastWatchlistUpdateEventTopicFive,
+    )
+    from .ws_broadcast_watchlist_update_event_topic_one import (
+        WsBroadcastWatchlistUpdateEventTopicOne,
+    )
+    from .ws_broadcast_watchlist_update_event_topic_seven import (
+        WsBroadcastWatchlistUpdateEventTopicSeven,
+    )
+    from .ws_broadcast_watchlist_update_event_topic_three import (
+        WsBroadcastWatchlistUpdateEventTopicThree,
+    )
+    from .ws_broadcast_watchlist_update_event_topic_zero import (
+        WsBroadcastWatchlistUpdateEventTopicZero,
+    )
     from .ws_chart_markers_event_message import WsChartMarkersEventMessage
     from .ws_chart_markers_event_message_event import WsChartMarkersEventMessageEvent
     from .ws_client_message import WsClientMessage
@@ -2079,10 +2529,14 @@ if typing.TYPE_CHECKING:
     from .ws_fee_estimate_event_message import WsFeeEstimateEventMessage
     from .ws_fee_estimate_event_message_event import WsFeeEstimateEventMessageEvent
     from .ws_labeled_wallet_swap_event_message import WsLabeledWalletSwapEventMessage
-    from .ws_labeled_wallet_swap_event_message_event import WsLabeledWalletSwapEventMessageEvent
+    from .ws_labeled_wallet_swap_event_message_event import (
+        WsLabeledWalletSwapEventMessageEvent,
+    )
     from .ws_params_updated_control import WsParamsUpdatedControl
     from .ws_params_updated_control_type import WsParamsUpdatedControlType
-    from .ws_params_updated_control_windows_value import WsParamsUpdatedControlWindowsValue
+    from .ws_params_updated_control_windows_value import (
+        WsParamsUpdatedControlWindowsValue,
+    )
     from .ws_peg_prices_event_message import WsPegPricesEventMessage
     from .ws_peg_prices_event_message_event import WsPegPricesEventMessageEvent
     from .ws_peg_prices_event_message_topic import WsPegPricesEventMessageTopic
@@ -2092,15 +2546,27 @@ if typing.TYPE_CHECKING:
     from .ws_pong_control_type import WsPongControlType
     from .ws_referral_code_event_message import WsReferralCodeEventMessage
     from .ws_referral_code_event_message_event import WsReferralCodeEventMessageEvent
-    from .ws_referral_commissions_summary_event_message import WsReferralCommissionsSummaryEventMessage
-    from .ws_referral_commissions_summary_event_message_event import WsReferralCommissionsSummaryEventMessageEvent
-    from .ws_rewards_claimed_confirmed_event_message import WsRewardsClaimedConfirmedEventMessage
-    from .ws_rewards_claimed_confirmed_event_message_event import WsRewardsClaimedConfirmedEventMessageEvent
+    from .ws_referral_commissions_summary_event_message import (
+        WsReferralCommissionsSummaryEventMessage,
+    )
+    from .ws_referral_commissions_summary_event_message_event import (
+        WsReferralCommissionsSummaryEventMessageEvent,
+    )
+    from .ws_rewards_claimed_confirmed_event_message import (
+        WsRewardsClaimedConfirmedEventMessage,
+    )
+    from .ws_rewards_claimed_confirmed_event_message_event import (
+        WsRewardsClaimedConfirmedEventMessageEvent,
+    )
     from .ws_rings_feed_row_event_message import WsRingsFeedRowEventMessage
     from .ws_rings_feed_row_event_message_event import WsRingsFeedRowEventMessageEvent
     from .ws_scanner_overview_event_message import WsScannerOverviewEventMessage
-    from .ws_scanner_overview_event_message_event import WsScannerOverviewEventMessageEvent
-    from .ws_scanner_overview_event_message_topic import WsScannerOverviewEventMessageTopic
+    from .ws_scanner_overview_event_message_event import (
+        WsScannerOverviewEventMessageEvent,
+    )
+    from .ws_scanner_overview_event_message_topic import (
+        WsScannerOverviewEventMessageTopic,
+    )
     from .ws_scanner_tokens_event_message import WsScannerTokensEventMessage
     from .ws_scanner_tokens_event_message_event import WsScannerTokensEventMessageEvent
     from .ws_scanner_update_event_message import WsScannerUpdateEventMessage
@@ -2121,17 +2587,35 @@ if typing.TYPE_CHECKING:
     from .ws_source_updated_control import WsSourceUpdatedControl
     from .ws_source_updated_control_state import WsSourceUpdatedControlState
     from .ws_source_updated_control_type import WsSourceUpdatedControlType
-    from .ws_subscribe_bot_balance_changes_command import WsSubscribeBotBalanceChangesCommand
-    from .ws_subscribe_bot_balance_changes_command_type import WsSubscribeBotBalanceChangesCommandType
+    from .ws_subscribe_bot_balance_changes_command import (
+        WsSubscribeBotBalanceChangesCommand,
+    )
+    from .ws_subscribe_bot_balance_changes_command_type import (
+        WsSubscribeBotBalanceChangesCommandType,
+    )
     from .ws_subscribe_bot_logs_command import WsSubscribeBotLogsCommand
     from .ws_subscribe_bot_logs_command_type import WsSubscribeBotLogsCommandType
-    from .ws_subscribe_bot_trades_active_command import WsSubscribeBotTradesActiveCommand
-    from .ws_subscribe_bot_trades_active_command_type import WsSubscribeBotTradesActiveCommandType
-    from .ws_subscribe_bot_trades_completed_command import WsSubscribeBotTradesCompletedCommand
-    from .ws_subscribe_bot_trades_completed_command_type import WsSubscribeBotTradesCompletedCommandType
-    from .ws_subscribe_bots_balance_changes_command import WsSubscribeBotsBalanceChangesCommand
-    from .ws_subscribe_bots_balance_changes_command_topic import WsSubscribeBotsBalanceChangesCommandTopic
-    from .ws_subscribe_bots_balance_changes_command_type import WsSubscribeBotsBalanceChangesCommandType
+    from .ws_subscribe_bot_trades_active_command import (
+        WsSubscribeBotTradesActiveCommand,
+    )
+    from .ws_subscribe_bot_trades_active_command_type import (
+        WsSubscribeBotTradesActiveCommandType,
+    )
+    from .ws_subscribe_bot_trades_completed_command import (
+        WsSubscribeBotTradesCompletedCommand,
+    )
+    from .ws_subscribe_bot_trades_completed_command_type import (
+        WsSubscribeBotTradesCompletedCommandType,
+    )
+    from .ws_subscribe_bots_balance_changes_command import (
+        WsSubscribeBotsBalanceChangesCommand,
+    )
+    from .ws_subscribe_bots_balance_changes_command_topic import (
+        WsSubscribeBotsBalanceChangesCommandTopic,
+    )
+    from .ws_subscribe_bots_balance_changes_command_type import (
+        WsSubscribeBotsBalanceChangesCommandType,
+    )
     from .ws_subscribe_bots_list_command import WsSubscribeBotsListCommand
     from .ws_subscribe_bots_list_command_topic import WsSubscribeBotsListCommandTopic
     from .ws_subscribe_bots_list_command_type import WsSubscribeBotsListCommandType
@@ -2141,228 +2625,518 @@ if typing.TYPE_CHECKING:
     from .ws_subscribe_bots_stats_command import WsSubscribeBotsStatsCommand
     from .ws_subscribe_bots_stats_command_topic import WsSubscribeBotsStatsCommandTopic
     from .ws_subscribe_bots_stats_command_type import WsSubscribeBotsStatsCommandType
-    from .ws_subscribe_bots_trades_active_command import WsSubscribeBotsTradesActiveCommand
-    from .ws_subscribe_bots_trades_active_command_topic import WsSubscribeBotsTradesActiveCommandTopic
-    from .ws_subscribe_bots_trades_active_command_type import WsSubscribeBotsTradesActiveCommandType
-    from .ws_subscribe_bots_trades_completed_command import WsSubscribeBotsTradesCompletedCommand
-    from .ws_subscribe_bots_trades_completed_command_topic import WsSubscribeBotsTradesCompletedCommandTopic
-    from .ws_subscribe_bots_trades_completed_command_type import WsSubscribeBotsTradesCompletedCommandType
+    from .ws_subscribe_bots_trades_active_command import (
+        WsSubscribeBotsTradesActiveCommand,
+    )
+    from .ws_subscribe_bots_trades_active_command_topic import (
+        WsSubscribeBotsTradesActiveCommandTopic,
+    )
+    from .ws_subscribe_bots_trades_active_command_type import (
+        WsSubscribeBotsTradesActiveCommandType,
+    )
+    from .ws_subscribe_bots_trades_completed_command import (
+        WsSubscribeBotsTradesCompletedCommand,
+    )
+    from .ws_subscribe_bots_trades_completed_command_topic import (
+        WsSubscribeBotsTradesCompletedCommandTopic,
+    )
+    from .ws_subscribe_bots_trades_completed_command_type import (
+        WsSubscribeBotsTradesCompletedCommandType,
+    )
     from .ws_subscribe_command import WsSubscribeCommand
     from .ws_subscribe_fee_estimate_command import WsSubscribeFeeEstimateCommand
-    from .ws_subscribe_fee_estimate_command_type import WsSubscribeFeeEstimateCommandType
+    from .ws_subscribe_fee_estimate_command_type import (
+        WsSubscribeFeeEstimateCommandType,
+    )
     from .ws_subscribe_page_bots_command import WsSubscribePageBotsCommand
     from .ws_subscribe_page_bots_command_topic import WsSubscribePageBotsCommandTopic
     from .ws_subscribe_page_bots_command_type import WsSubscribePageBotsCommandType
     from .ws_subscribe_page_memepool_command import WsSubscribePageMemepoolCommand
-    from .ws_subscribe_page_memepool_command_topic import WsSubscribePageMemepoolCommandTopic
-    from .ws_subscribe_page_memepool_command_type import WsSubscribePageMemepoolCommandType
+    from .ws_subscribe_page_memepool_command_topic import (
+        WsSubscribePageMemepoolCommandTopic,
+    )
+    from .ws_subscribe_page_memepool_command_type import (
+        WsSubscribePageMemepoolCommandType,
+    )
     from .ws_subscribe_page_scanner_command import WsSubscribePageScannerCommand
-    from .ws_subscribe_page_scanner_command_topic import WsSubscribePageScannerCommandTopic
-    from .ws_subscribe_page_scanner_command_type import WsSubscribePageScannerCommandType
+    from .ws_subscribe_page_scanner_command_topic import (
+        WsSubscribePageScannerCommandTopic,
+    )
+    from .ws_subscribe_page_scanner_command_type import (
+        WsSubscribePageScannerCommandType,
+    )
     from .ws_subscribe_page_search_command import WsSubscribePageSearchCommand
-    from .ws_subscribe_page_search_command_topic import WsSubscribePageSearchCommandTopic
+    from .ws_subscribe_page_search_command_topic import (
+        WsSubscribePageSearchCommandTopic,
+    )
     from .ws_subscribe_page_search_command_type import WsSubscribePageSearchCommandType
     from .ws_subscribe_page_terminal_command import WsSubscribePageTerminalCommand
-    from .ws_subscribe_page_terminal_command_type import WsSubscribePageTerminalCommandType
+    from .ws_subscribe_page_terminal_command_type import (
+        WsSubscribePageTerminalCommandType,
+    )
     from .ws_subscribe_page_trading_command import WsSubscribePageTradingCommand
-    from .ws_subscribe_page_trading_command_topic import WsSubscribePageTradingCommandTopic
-    from .ws_subscribe_page_trading_command_type import WsSubscribePageTradingCommandType
+    from .ws_subscribe_page_trading_command_topic import (
+        WsSubscribePageTradingCommandTopic,
+    )
+    from .ws_subscribe_page_trading_command_type import (
+        WsSubscribePageTradingCommandType,
+    )
     from .ws_subscribe_page_user_command import WsSubscribePageUserCommand
     from .ws_subscribe_page_user_command_topic import WsSubscribePageUserCommandTopic
     from .ws_subscribe_page_user_command_type import WsSubscribePageUserCommandType
     from .ws_subscribe_page_wallet_command import WsSubscribePageWalletCommand
-    from .ws_subscribe_page_wallet_command_topic import WsSubscribePageWalletCommandTopic
+    from .ws_subscribe_page_wallet_command_topic import (
+        WsSubscribePageWalletCommandTopic,
+    )
     from .ws_subscribe_page_wallet_command_type import WsSubscribePageWalletCommandType
     from .ws_subscribe_page_watchlist_command import WsSubscribePageWatchlistCommand
-    from .ws_subscribe_page_watchlist_command_topic import WsSubscribePageWatchlistCommandTopic
-    from .ws_subscribe_page_watchlist_command_type import WsSubscribePageWatchlistCommandType
+    from .ws_subscribe_page_watchlist_command_topic import (
+        WsSubscribePageWatchlistCommandTopic,
+    )
+    from .ws_subscribe_page_watchlist_command_type import (
+        WsSubscribePageWatchlistCommandType,
+    )
     from .ws_subscribe_peg_prices_command import WsSubscribePegPricesCommand
     from .ws_subscribe_peg_prices_command_topic import WsSubscribePegPricesCommandTopic
     from .ws_subscribe_peg_prices_command_type import WsSubscribePegPricesCommandType
     from .ws_subscribe_referral_code_command import WsSubscribeReferralCodeCommand
-    from .ws_subscribe_referral_code_command_topic import WsSubscribeReferralCodeCommandTopic
-    from .ws_subscribe_referral_code_command_type import WsSubscribeReferralCodeCommandType
-    from .ws_subscribe_referral_commissions_summary_command import WsSubscribeReferralCommissionsSummaryCommand
+    from .ws_subscribe_referral_code_command_topic import (
+        WsSubscribeReferralCodeCommandTopic,
+    )
+    from .ws_subscribe_referral_code_command_type import (
+        WsSubscribeReferralCodeCommandType,
+    )
+    from .ws_subscribe_referral_commissions_summary_command import (
+        WsSubscribeReferralCommissionsSummaryCommand,
+    )
     from .ws_subscribe_referral_commissions_summary_command_topic import (
         WsSubscribeReferralCommissionsSummaryCommandTopic,
     )
-    from .ws_subscribe_referral_commissions_summary_command_type import WsSubscribeReferralCommissionsSummaryCommandType
+    from .ws_subscribe_referral_commissions_summary_command_type import (
+        WsSubscribeReferralCommissionsSummaryCommandType,
+    )
     from .ws_subscribe_rings_feed_command import WsSubscribeRingsFeedCommand
     from .ws_subscribe_rings_feed_command_topic import WsSubscribeRingsFeedCommandTopic
     from .ws_subscribe_rings_feed_command_type import WsSubscribeRingsFeedCommandType
     from .ws_subscribe_scanner_lookup_command import WsSubscribeScannerLookupCommand
-    from .ws_subscribe_scanner_lookup_command_topic import WsSubscribeScannerLookupCommandTopic
-    from .ws_subscribe_scanner_lookup_command_type import WsSubscribeScannerLookupCommandType
+    from .ws_subscribe_scanner_lookup_command_topic import (
+        WsSubscribeScannerLookupCommandTopic,
+    )
+    from .ws_subscribe_scanner_lookup_command_type import (
+        WsSubscribeScannerLookupCommandType,
+    )
     from .ws_subscribe_scanner_stats_command import WsSubscribeScannerStatsCommand
-    from .ws_subscribe_scanner_stats_command_topic import WsSubscribeScannerStatsCommandTopic
-    from .ws_subscribe_scanner_stats_command_type import WsSubscribeScannerStatsCommandType
+    from .ws_subscribe_scanner_stats_command_topic import (
+        WsSubscribeScannerStatsCommandTopic,
+    )
+    from .ws_subscribe_scanner_stats_command_type import (
+        WsSubscribeScannerStatsCommandType,
+    )
     from .ws_subscribe_scanner_tokens_command import WsSubscribeScannerTokensCommand
-    from .ws_subscribe_scanner_tokens_command_topic import WsSubscribeScannerTokensCommandTopic
-    from .ws_subscribe_scanner_tokens_command_type import WsSubscribeScannerTokensCommandType
+    from .ws_subscribe_scanner_tokens_command_topic import (
+        WsSubscribeScannerTokensCommandTopic,
+    )
+    from .ws_subscribe_scanner_tokens_command_type import (
+        WsSubscribeScannerTokensCommandType,
+    )
     from .ws_subscribe_scanner_trenches_command import WsSubscribeScannerTrenchesCommand
-    from .ws_subscribe_scanner_trenches_command_topic import WsSubscribeScannerTrenchesCommandTopic
-    from .ws_subscribe_scanner_trenches_command_type import WsSubscribeScannerTrenchesCommandType
+    from .ws_subscribe_scanner_trenches_command_topic import (
+        WsSubscribeScannerTrenchesCommandTopic,
+    )
+    from .ws_subscribe_scanner_trenches_command_type import (
+        WsSubscribeScannerTrenchesCommandType,
+    )
     from .ws_subscribe_token_all_command import WsSubscribeTokenAllCommand
     from .ws_subscribe_token_all_command_type import WsSubscribeTokenAllCommandType
     from .ws_subscribe_token_candle_command import WsSubscribeTokenCandleCommand
-    from .ws_subscribe_token_candle_command_type import WsSubscribeTokenCandleCommandType
-    from .ws_subscribe_token_candle_default_command import WsSubscribeTokenCandleDefaultCommand
-    from .ws_subscribe_token_candle_default_command_type import WsSubscribeTokenCandleDefaultCommandType
-    from .ws_subscribe_token_chart_markers_command import WsSubscribeTokenChartMarkersCommand
-    from .ws_subscribe_token_chart_markers_command_type import WsSubscribeTokenChartMarkersCommandType
+    from .ws_subscribe_token_candle_command_type import (
+        WsSubscribeTokenCandleCommandType,
+    )
+    from .ws_subscribe_token_candle_default_command import (
+        WsSubscribeTokenCandleDefaultCommand,
+    )
+    from .ws_subscribe_token_candle_default_command_type import (
+        WsSubscribeTokenCandleDefaultCommandType,
+    )
+    from .ws_subscribe_token_chart_markers_command import (
+        WsSubscribeTokenChartMarkersCommand,
+    )
+    from .ws_subscribe_token_chart_markers_command_type import (
+        WsSubscribeTokenChartMarkersCommandType,
+    )
     from .ws_subscribe_token_dev_tokens_command import WsSubscribeTokenDevTokensCommand
-    from .ws_subscribe_token_dev_tokens_command_type import WsSubscribeTokenDevTokensCommandType
+    from .ws_subscribe_token_dev_tokens_command_type import (
+        WsSubscribeTokenDevTokensCommandType,
+    )
     from .ws_subscribe_token_feed_command import WsSubscribeTokenFeedCommand
     from .ws_subscribe_token_feed_command_type import WsSubscribeTokenFeedCommandType
     from .ws_subscribe_token_holders_command import WsSubscribeTokenHoldersCommand
-    from .ws_subscribe_token_holders_command_type import WsSubscribeTokenHoldersCommandType
+    from .ws_subscribe_token_holders_command_type import (
+        WsSubscribeTokenHoldersCommandType,
+    )
     from .ws_subscribe_token_migration_command import WsSubscribeTokenMigrationCommand
-    from .ws_subscribe_token_migration_command_type import WsSubscribeTokenMigrationCommandType
+    from .ws_subscribe_token_migration_command_type import (
+        WsSubscribeTokenMigrationCommandType,
+    )
     from .ws_subscribe_token_price_command import WsSubscribeTokenPriceCommand
     from .ws_subscribe_token_price_command_type import WsSubscribeTokenPriceCommandType
     from .ws_subscribe_token_safety_command import WsSubscribeTokenSafetyCommand
-    from .ws_subscribe_token_safety_command_type import WsSubscribeTokenSafetyCommandType
+    from .ws_subscribe_token_safety_command_type import (
+        WsSubscribeTokenSafetyCommandType,
+    )
     from .ws_subscribe_token_stats_command import WsSubscribeTokenStatsCommand
     from .ws_subscribe_token_stats_command_type import WsSubscribeTokenStatsCommandType
     from .ws_subscribe_token_swaps_command import WsSubscribeTokenSwapsCommand
     from .ws_subscribe_token_swaps_command_type import WsSubscribeTokenSwapsCommandType
-    from .ws_subscribe_token_top_traders_command import WsSubscribeTokenTopTradersCommand
-    from .ws_subscribe_token_top_traders_command_type import WsSubscribeTokenTopTradersCommandType
+    from .ws_subscribe_token_top_traders_command import (
+        WsSubscribeTokenTopTradersCommand,
+    )
+    from .ws_subscribe_token_top_traders_command_type import (
+        WsSubscribeTokenTopTradersCommandType,
+    )
     from .ws_subscribe_trade_presets_command import WsSubscribeTradePresetsCommand
-    from .ws_subscribe_trade_presets_command_topic import WsSubscribeTradePresetsCommandTopic
-    from .ws_subscribe_trade_presets_command_type import WsSubscribeTradePresetsCommandType
+    from .ws_subscribe_trade_presets_command_topic import (
+        WsSubscribeTradePresetsCommandTopic,
+    )
+    from .ws_subscribe_trade_presets_command_type import (
+        WsSubscribeTradePresetsCommandType,
+    )
     from .ws_subscribe_trade_quote_command import WsSubscribeTradeQuoteCommand
     from .ws_subscribe_trade_quote_command_type import WsSubscribeTradeQuoteCommandType
     from .ws_subscribe_trader_overview_command import WsSubscribeTraderOverviewCommand
-    from .ws_subscribe_trader_overview_command_type import WsSubscribeTraderOverviewCommandType
+    from .ws_subscribe_trader_overview_command_type import (
+        WsSubscribeTraderOverviewCommandType,
+    )
     from .ws_subscribe_trader_ranking_command import WsSubscribeTraderRankingCommand
-    from .ws_subscribe_trader_ranking_command_topic import WsSubscribeTraderRankingCommandTopic
-    from .ws_subscribe_trader_ranking_command_type import WsSubscribeTraderRankingCommandType
+    from .ws_subscribe_trader_ranking_command_topic import (
+        WsSubscribeTraderRankingCommandTopic,
+    )
+    from .ws_subscribe_trader_ranking_command_type import (
+        WsSubscribeTraderRankingCommandType,
+    )
     from .ws_subscribe_trader_swaps_command import WsSubscribeTraderSwapsCommand
-    from .ws_subscribe_trader_swaps_command_type import WsSubscribeTraderSwapsCommandType
+    from .ws_subscribe_trader_swaps_command_type import (
+        WsSubscribeTraderSwapsCommandType,
+    )
     from .ws_subscribe_trader_token_pnl_command import WsSubscribeTraderTokenPnlCommand
-    from .ws_subscribe_trader_token_pnl_command_type import WsSubscribeTraderTokenPnlCommandType
-    from .ws_subscribe_trader_token_pnl_detail_command import WsSubscribeTraderTokenPnlDetailCommand
-    from .ws_subscribe_trader_token_pnl_detail_command_type import WsSubscribeTraderTokenPnlDetailCommandType
-    from .ws_subscribe_trader_token_swaps_command import WsSubscribeTraderTokenSwapsCommand
-    from .ws_subscribe_trader_token_swaps_command_type import WsSubscribeTraderTokenSwapsCommandType
+    from .ws_subscribe_trader_token_pnl_command_type import (
+        WsSubscribeTraderTokenPnlCommandType,
+    )
+    from .ws_subscribe_trader_token_pnl_detail_command import (
+        WsSubscribeTraderTokenPnlDetailCommand,
+    )
+    from .ws_subscribe_trader_token_pnl_detail_command_type import (
+        WsSubscribeTraderTokenPnlDetailCommandType,
+    )
+    from .ws_subscribe_trader_token_swaps_command import (
+        WsSubscribeTraderTokenSwapsCommand,
+    )
+    from .ws_subscribe_trader_token_swaps_command_type import (
+        WsSubscribeTraderTokenSwapsCommandType,
+    )
     from .ws_subscribe_trades_active_command import WsSubscribeTradesActiveCommand
-    from .ws_subscribe_trades_active_command_topic import WsSubscribeTradesActiveCommandTopic
-    from .ws_subscribe_trades_active_command_type import WsSubscribeTradesActiveCommandType
+    from .ws_subscribe_trades_active_command_topic import (
+        WsSubscribeTradesActiveCommandTopic,
+    )
+    from .ws_subscribe_trades_active_command_type import (
+        WsSubscribeTradesActiveCommandType,
+    )
     from .ws_subscribe_trades_completed_command import WsSubscribeTradesCompletedCommand
-    from .ws_subscribe_trades_completed_command_topic import WsSubscribeTradesCompletedCommandTopic
-    from .ws_subscribe_trades_completed_command_type import WsSubscribeTradesCompletedCommandType
+    from .ws_subscribe_trades_completed_command_topic import (
+        WsSubscribeTradesCompletedCommandTopic,
+    )
+    from .ws_subscribe_trades_completed_command_type import (
+        WsSubscribeTradesCompletedCommandType,
+    )
     from .ws_subscribe_twitter_feed_command import WsSubscribeTwitterFeedCommand
-    from .ws_subscribe_twitter_feed_command_topic import WsSubscribeTwitterFeedCommandTopic
-    from .ws_subscribe_twitter_feed_command_type import WsSubscribeTwitterFeedCommandType
+    from .ws_subscribe_twitter_feed_command_topic import (
+        WsSubscribeTwitterFeedCommandTopic,
+    )
+    from .ws_subscribe_twitter_feed_command_type import (
+        WsSubscribeTwitterFeedCommandType,
+    )
     from .ws_subscribe_twitter_personal_command import WsSubscribeTwitterPersonalCommand
-    from .ws_subscribe_twitter_personal_command_topic import WsSubscribeTwitterPersonalCommandTopic
-    from .ws_subscribe_twitter_personal_command_type import WsSubscribeTwitterPersonalCommandType
+    from .ws_subscribe_twitter_personal_command_topic import (
+        WsSubscribeTwitterPersonalCommandTopic,
+    )
+    from .ws_subscribe_twitter_personal_command_type import (
+        WsSubscribeTwitterPersonalCommandType,
+    )
     from .ws_subscribe_user_favourites_command import WsSubscribeUserFavouritesCommand
-    from .ws_subscribe_user_favourites_command_topic import WsSubscribeUserFavouritesCommandTopic
-    from .ws_subscribe_user_favourites_command_type import WsSubscribeUserFavouritesCommandType
+    from .ws_subscribe_user_favourites_command_topic import (
+        WsSubscribeUserFavouritesCommandTopic,
+    )
+    from .ws_subscribe_user_favourites_command_type import (
+        WsSubscribeUserFavouritesCommandType,
+    )
     from .ws_subscribe_user_pnl_command import WsSubscribeUserPnlCommand
     from .ws_subscribe_user_pnl_command_topic import WsSubscribeUserPnlCommandTopic
     from .ws_subscribe_user_pnl_command_type import WsSubscribeUserPnlCommandType
     from .ws_subscribe_user_profile_command import WsSubscribeUserProfileCommand
-    from .ws_subscribe_user_profile_command_topic import WsSubscribeUserProfileCommandTopic
-    from .ws_subscribe_user_profile_command_type import WsSubscribeUserProfileCommandType
+    from .ws_subscribe_user_profile_command_topic import (
+        WsSubscribeUserProfileCommandTopic,
+    )
+    from .ws_subscribe_user_profile_command_type import (
+        WsSubscribeUserProfileCommandType,
+    )
     from .ws_subscribe_user_settings_command import WsSubscribeUserSettingsCommand
-    from .ws_subscribe_user_settings_command_topic import WsSubscribeUserSettingsCommandTopic
-    from .ws_subscribe_user_settings_command_type import WsSubscribeUserSettingsCommandType
+    from .ws_subscribe_user_settings_command_topic import (
+        WsSubscribeUserSettingsCommandTopic,
+    )
+    from .ws_subscribe_user_settings_command_type import (
+        WsSubscribeUserSettingsCommandType,
+    )
     from .ws_subscribe_user_wallets_command import WsSubscribeUserWalletsCommand
-    from .ws_subscribe_user_wallets_command_topic import WsSubscribeUserWalletsCommandTopic
-    from .ws_subscribe_user_wallets_command_type import WsSubscribeUserWalletsCommandType
+    from .ws_subscribe_user_wallets_command_topic import (
+        WsSubscribeUserWalletsCommandTopic,
+    )
+    from .ws_subscribe_user_wallets_command_type import (
+        WsSubscribeUserWalletsCommandType,
+    )
     from .ws_subscribe_wallets_feed_command import WsSubscribeWalletsFeedCommand
-    from .ws_subscribe_wallets_feed_command_topic import WsSubscribeWalletsFeedCommandTopic
-    from .ws_subscribe_wallets_feed_command_type import WsSubscribeWalletsFeedCommandType
+    from .ws_subscribe_wallets_feed_command_topic import (
+        WsSubscribeWalletsFeedCommandTopic,
+    )
+    from .ws_subscribe_wallets_feed_command_type import (
+        WsSubscribeWalletsFeedCommandType,
+    )
     from .ws_subscribe_wallets_personal_command import WsSubscribeWalletsPersonalCommand
-    from .ws_subscribe_wallets_personal_command_topic import WsSubscribeWalletsPersonalCommandTopic
-    from .ws_subscribe_wallets_personal_command_type import WsSubscribeWalletsPersonalCommandType
+    from .ws_subscribe_wallets_personal_command_topic import (
+        WsSubscribeWalletsPersonalCommandTopic,
+    )
+    from .ws_subscribe_wallets_personal_command_type import (
+        WsSubscribeWalletsPersonalCommandType,
+    )
     from .ws_subscribe_wallets_thesis_command import WsSubscribeWalletsThesisCommand
-    from .ws_subscribe_wallets_thesis_command_topic import WsSubscribeWalletsThesisCommandTopic
-    from .ws_subscribe_wallets_thesis_command_type import WsSubscribeWalletsThesisCommandType
-    from .ws_subscribe_wallets_thesis_personal_command import WsSubscribeWalletsThesisPersonalCommand
-    from .ws_subscribe_wallets_thesis_personal_command_topic import WsSubscribeWalletsThesisPersonalCommandTopic
-    from .ws_subscribe_wallets_thesis_personal_command_type import WsSubscribeWalletsThesisPersonalCommandType
+    from .ws_subscribe_wallets_thesis_command_topic import (
+        WsSubscribeWalletsThesisCommandTopic,
+    )
+    from .ws_subscribe_wallets_thesis_command_type import (
+        WsSubscribeWalletsThesisCommandType,
+    )
+    from .ws_subscribe_wallets_thesis_personal_command import (
+        WsSubscribeWalletsThesisPersonalCommand,
+    )
+    from .ws_subscribe_wallets_thesis_personal_command_topic import (
+        WsSubscribeWalletsThesisPersonalCommandTopic,
+    )
+    from .ws_subscribe_wallets_thesis_personal_command_type import (
+        WsSubscribeWalletsThesisPersonalCommandType,
+    )
     from .ws_subscribe_watchlist_all_command import WsSubscribeWatchlistAllCommand
-    from .ws_subscribe_watchlist_all_command_topic import WsSubscribeWatchlistAllCommandTopic
-    from .ws_subscribe_watchlist_all_command_type import WsSubscribeWatchlistAllCommandType
-    from .ws_subscribe_watchlist_callers_command import WsSubscribeWatchlistCallersCommand
-    from .ws_subscribe_watchlist_callers_command_topic import WsSubscribeWatchlistCallersCommandTopic
-    from .ws_subscribe_watchlist_callers_command_type import WsSubscribeWatchlistCallersCommandType
-    from .ws_subscribe_watchlist_callers_id_command import WsSubscribeWatchlistCallersIdCommand
-    from .ws_subscribe_watchlist_callers_id_command_type import WsSubscribeWatchlistCallersIdCommandType
-    from .ws_subscribe_watchlist_integrations_command import WsSubscribeWatchlistIntegrationsCommand
-    from .ws_subscribe_watchlist_integrations_command_topic import WsSubscribeWatchlistIntegrationsCommandTopic
-    from .ws_subscribe_watchlist_integrations_command_type import WsSubscribeWatchlistIntegrationsCommandType
-    from .ws_subscribe_watchlist_integrations_id_caller_command import WsSubscribeWatchlistIntegrationsIdCallerCommand
+    from .ws_subscribe_watchlist_all_command_topic import (
+        WsSubscribeWatchlistAllCommandTopic,
+    )
+    from .ws_subscribe_watchlist_all_command_type import (
+        WsSubscribeWatchlistAllCommandType,
+    )
+    from .ws_subscribe_watchlist_callers_command import (
+        WsSubscribeWatchlistCallersCommand,
+    )
+    from .ws_subscribe_watchlist_callers_command_topic import (
+        WsSubscribeWatchlistCallersCommandTopic,
+    )
+    from .ws_subscribe_watchlist_callers_command_type import (
+        WsSubscribeWatchlistCallersCommandType,
+    )
+    from .ws_subscribe_watchlist_callers_id_command import (
+        WsSubscribeWatchlistCallersIdCommand,
+    )
+    from .ws_subscribe_watchlist_callers_id_command_type import (
+        WsSubscribeWatchlistCallersIdCommandType,
+    )
+    from .ws_subscribe_watchlist_integrations_command import (
+        WsSubscribeWatchlistIntegrationsCommand,
+    )
+    from .ws_subscribe_watchlist_integrations_command_topic import (
+        WsSubscribeWatchlistIntegrationsCommandTopic,
+    )
+    from .ws_subscribe_watchlist_integrations_command_type import (
+        WsSubscribeWatchlistIntegrationsCommandType,
+    )
+    from .ws_subscribe_watchlist_integrations_id_caller_command import (
+        WsSubscribeWatchlistIntegrationsIdCallerCommand,
+    )
     from .ws_subscribe_watchlist_integrations_id_caller_command_type import (
         WsSubscribeWatchlistIntegrationsIdCallerCommandType,
     )
-    from .ws_subscribe_watchlist_integrations_id_command import WsSubscribeWatchlistIntegrationsIdCommand
-    from .ws_subscribe_watchlist_integrations_id_command_type import WsSubscribeWatchlistIntegrationsIdCommandType
+    from .ws_subscribe_watchlist_integrations_id_command import (
+        WsSubscribeWatchlistIntegrationsIdCommand,
+    )
+    from .ws_subscribe_watchlist_integrations_id_command_type import (
+        WsSubscribeWatchlistIntegrationsIdCommandType,
+    )
     from .ws_subscribe_watchlist_lists_command import WsSubscribeWatchlistListsCommand
-    from .ws_subscribe_watchlist_lists_command_topic import WsSubscribeWatchlistListsCommandTopic
-    from .ws_subscribe_watchlist_lists_command_type import WsSubscribeWatchlistListsCommandType
-    from .ws_subscribe_watchlist_lists_id_command import WsSubscribeWatchlistListsIdCommand
-    from .ws_subscribe_watchlist_lists_id_command_type import WsSubscribeWatchlistListsIdCommandType
-    from .ws_subscribe_watchlist_ranking_all_command import WsSubscribeWatchlistRankingAllCommand
-    from .ws_subscribe_watchlist_ranking_all_command_topic import WsSubscribeWatchlistRankingAllCommandTopic
-    from .ws_subscribe_watchlist_ranking_all_command_type import WsSubscribeWatchlistRankingAllCommandType
-    from .ws_subscribe_watchlist_ranking_callers_command import WsSubscribeWatchlistRankingCallersCommand
-    from .ws_subscribe_watchlist_ranking_callers_command_topic import WsSubscribeWatchlistRankingCallersCommandTopic
-    from .ws_subscribe_watchlist_ranking_callers_command_type import WsSubscribeWatchlistRankingCallersCommandType
-    from .ws_subscribe_watchlist_ranking_integration_command import WsSubscribeWatchlistRankingIntegrationCommand
+    from .ws_subscribe_watchlist_lists_command_topic import (
+        WsSubscribeWatchlistListsCommandTopic,
+    )
+    from .ws_subscribe_watchlist_lists_command_type import (
+        WsSubscribeWatchlistListsCommandType,
+    )
+    from .ws_subscribe_watchlist_lists_id_command import (
+        WsSubscribeWatchlistListsIdCommand,
+    )
+    from .ws_subscribe_watchlist_lists_id_command_type import (
+        WsSubscribeWatchlistListsIdCommandType,
+    )
+    from .ws_subscribe_watchlist_ranking_all_command import (
+        WsSubscribeWatchlistRankingAllCommand,
+    )
+    from .ws_subscribe_watchlist_ranking_all_command_topic import (
+        WsSubscribeWatchlistRankingAllCommandTopic,
+    )
+    from .ws_subscribe_watchlist_ranking_all_command_type import (
+        WsSubscribeWatchlistRankingAllCommandType,
+    )
+    from .ws_subscribe_watchlist_ranking_callers_command import (
+        WsSubscribeWatchlistRankingCallersCommand,
+    )
+    from .ws_subscribe_watchlist_ranking_callers_command_topic import (
+        WsSubscribeWatchlistRankingCallersCommandTopic,
+    )
+    from .ws_subscribe_watchlist_ranking_callers_command_type import (
+        WsSubscribeWatchlistRankingCallersCommandType,
+    )
+    from .ws_subscribe_watchlist_ranking_integration_command import (
+        WsSubscribeWatchlistRankingIntegrationCommand,
+    )
     from .ws_subscribe_watchlist_ranking_integration_command_type import (
         WsSubscribeWatchlistRankingIntegrationCommandType,
     )
-    from .ws_subscribe_watchlist_ranking_lists_command import WsSubscribeWatchlistRankingListsCommand
-    from .ws_subscribe_watchlist_ranking_lists_command_topic import WsSubscribeWatchlistRankingListsCommandTopic
-    from .ws_subscribe_watchlist_ranking_lists_command_type import WsSubscribeWatchlistRankingListsCommandType
-    from .ws_subscribe_watchlist_ranking_tg_command import WsSubscribeWatchlistRankingTgCommand
-    from .ws_subscribe_watchlist_ranking_tg_command_topic import WsSubscribeWatchlistRankingTgCommandTopic
-    from .ws_subscribe_watchlist_ranking_tg_command_type import WsSubscribeWatchlistRankingTgCommandType
-    from .ws_subscribe_watchlist_ranking_wallets_command import WsSubscribeWatchlistRankingWalletsCommand
-    from .ws_subscribe_watchlist_ranking_wallets_command_topic import WsSubscribeWatchlistRankingWalletsCommandTopic
-    from .ws_subscribe_watchlist_ranking_wallets_command_type import WsSubscribeWatchlistRankingWalletsCommandType
-    from .ws_subscribe_watchlist_sources_all_command import WsSubscribeWatchlistSourcesAllCommand
-    from .ws_subscribe_watchlist_sources_all_command_topic import WsSubscribeWatchlistSourcesAllCommandTopic
-    from .ws_subscribe_watchlist_sources_all_command_type import WsSubscribeWatchlistSourcesAllCommandType
-    from .ws_subscribe_watchlist_sources_callers_command import WsSubscribeWatchlistSourcesCallersCommand
-    from .ws_subscribe_watchlist_sources_callers_command_topic import WsSubscribeWatchlistSourcesCallersCommandTopic
-    from .ws_subscribe_watchlist_sources_callers_command_type import WsSubscribeWatchlistSourcesCallersCommandType
-    from .ws_subscribe_watchlist_sources_lists_command import WsSubscribeWatchlistSourcesListsCommand
-    from .ws_subscribe_watchlist_sources_lists_command_topic import WsSubscribeWatchlistSourcesListsCommandTopic
-    from .ws_subscribe_watchlist_sources_lists_command_type import WsSubscribeWatchlistSourcesListsCommandType
-    from .ws_subscribe_watchlist_sources_tg_command import WsSubscribeWatchlistSourcesTgCommand
-    from .ws_subscribe_watchlist_sources_tg_command_topic import WsSubscribeWatchlistSourcesTgCommandTopic
-    from .ws_subscribe_watchlist_sources_tg_command_type import WsSubscribeWatchlistSourcesTgCommandType
-    from .ws_subscribe_watchlist_sources_wallets_command import WsSubscribeWatchlistSourcesWalletsCommand
-    from .ws_subscribe_watchlist_sources_wallets_command_topic import WsSubscribeWatchlistSourcesWalletsCommandTopic
-    from .ws_subscribe_watchlist_sources_wallets_command_type import WsSubscribeWatchlistSourcesWalletsCommandType
-    from .ws_subscribe_watchlist_tg_chat_senders_command import WsSubscribeWatchlistTgChatSendersCommand
-    from .ws_subscribe_watchlist_tg_chat_senders_command_type import WsSubscribeWatchlistTgChatSendersCommandType
-    from .ws_subscribe_watchlist_tg_chat_topics_command import WsSubscribeWatchlistTgChatTopicsCommand
-    from .ws_subscribe_watchlist_tg_chat_topics_command_type import WsSubscribeWatchlistTgChatTopicsCommandType
-    from .ws_subscribe_watchlist_tg_chats_command import WsSubscribeWatchlistTgChatsCommand
-    from .ws_subscribe_watchlist_tg_chats_command_topic import WsSubscribeWatchlistTgChatsCommandTopic
-    from .ws_subscribe_watchlist_tg_chats_command_type import WsSubscribeWatchlistTgChatsCommandType
+    from .ws_subscribe_watchlist_ranking_lists_command import (
+        WsSubscribeWatchlistRankingListsCommand,
+    )
+    from .ws_subscribe_watchlist_ranking_lists_command_topic import (
+        WsSubscribeWatchlistRankingListsCommandTopic,
+    )
+    from .ws_subscribe_watchlist_ranking_lists_command_type import (
+        WsSubscribeWatchlistRankingListsCommandType,
+    )
+    from .ws_subscribe_watchlist_ranking_tg_command import (
+        WsSubscribeWatchlistRankingTgCommand,
+    )
+    from .ws_subscribe_watchlist_ranking_tg_command_topic import (
+        WsSubscribeWatchlistRankingTgCommandTopic,
+    )
+    from .ws_subscribe_watchlist_ranking_tg_command_type import (
+        WsSubscribeWatchlistRankingTgCommandType,
+    )
+    from .ws_subscribe_watchlist_ranking_wallets_command import (
+        WsSubscribeWatchlistRankingWalletsCommand,
+    )
+    from .ws_subscribe_watchlist_ranking_wallets_command_topic import (
+        WsSubscribeWatchlistRankingWalletsCommandTopic,
+    )
+    from .ws_subscribe_watchlist_ranking_wallets_command_type import (
+        WsSubscribeWatchlistRankingWalletsCommandType,
+    )
+    from .ws_subscribe_watchlist_sources_all_command import (
+        WsSubscribeWatchlistSourcesAllCommand,
+    )
+    from .ws_subscribe_watchlist_sources_all_command_topic import (
+        WsSubscribeWatchlistSourcesAllCommandTopic,
+    )
+    from .ws_subscribe_watchlist_sources_all_command_type import (
+        WsSubscribeWatchlistSourcesAllCommandType,
+    )
+    from .ws_subscribe_watchlist_sources_callers_command import (
+        WsSubscribeWatchlistSourcesCallersCommand,
+    )
+    from .ws_subscribe_watchlist_sources_callers_command_topic import (
+        WsSubscribeWatchlistSourcesCallersCommandTopic,
+    )
+    from .ws_subscribe_watchlist_sources_callers_command_type import (
+        WsSubscribeWatchlistSourcesCallersCommandType,
+    )
+    from .ws_subscribe_watchlist_sources_lists_command import (
+        WsSubscribeWatchlistSourcesListsCommand,
+    )
+    from .ws_subscribe_watchlist_sources_lists_command_topic import (
+        WsSubscribeWatchlistSourcesListsCommandTopic,
+    )
+    from .ws_subscribe_watchlist_sources_lists_command_type import (
+        WsSubscribeWatchlistSourcesListsCommandType,
+    )
+    from .ws_subscribe_watchlist_sources_tg_command import (
+        WsSubscribeWatchlistSourcesTgCommand,
+    )
+    from .ws_subscribe_watchlist_sources_tg_command_topic import (
+        WsSubscribeWatchlistSourcesTgCommandTopic,
+    )
+    from .ws_subscribe_watchlist_sources_tg_command_type import (
+        WsSubscribeWatchlistSourcesTgCommandType,
+    )
+    from .ws_subscribe_watchlist_sources_wallets_command import (
+        WsSubscribeWatchlistSourcesWalletsCommand,
+    )
+    from .ws_subscribe_watchlist_sources_wallets_command_topic import (
+        WsSubscribeWatchlistSourcesWalletsCommandTopic,
+    )
+    from .ws_subscribe_watchlist_sources_wallets_command_type import (
+        WsSubscribeWatchlistSourcesWalletsCommandType,
+    )
+    from .ws_subscribe_watchlist_tg_chat_senders_command import (
+        WsSubscribeWatchlistTgChatSendersCommand,
+    )
+    from .ws_subscribe_watchlist_tg_chat_senders_command_type import (
+        WsSubscribeWatchlistTgChatSendersCommandType,
+    )
+    from .ws_subscribe_watchlist_tg_chat_topics_command import (
+        WsSubscribeWatchlistTgChatTopicsCommand,
+    )
+    from .ws_subscribe_watchlist_tg_chat_topics_command_type import (
+        WsSubscribeWatchlistTgChatTopicsCommandType,
+    )
+    from .ws_subscribe_watchlist_tg_chats_command import (
+        WsSubscribeWatchlistTgChatsCommand,
+    )
+    from .ws_subscribe_watchlist_tg_chats_command_topic import (
+        WsSubscribeWatchlistTgChatsCommandTopic,
+    )
+    from .ws_subscribe_watchlist_tg_chats_command_type import (
+        WsSubscribeWatchlistTgChatsCommandType,
+    )
     from .ws_subscribe_watchlist_tg_command import WsSubscribeWatchlistTgCommand
-    from .ws_subscribe_watchlist_tg_command_topic import WsSubscribeWatchlistTgCommandTopic
-    from .ws_subscribe_watchlist_tg_command_type import WsSubscribeWatchlistTgCommandType
-    from .ws_subscribe_watchlist_tg_filter_command import WsSubscribeWatchlistTgFilterCommand
-    from .ws_subscribe_watchlist_tg_filter_command_type import WsSubscribeWatchlistTgFilterCommandType
-    from .ws_subscribe_watchlist_tg_login_status_command import WsSubscribeWatchlistTgLoginStatusCommand
-    from .ws_subscribe_watchlist_tg_login_status_command_topic import WsSubscribeWatchlistTgLoginStatusCommandTopic
-    from .ws_subscribe_watchlist_tg_login_status_command_type import WsSubscribeWatchlistTgLoginStatusCommandType
-    from .ws_subscribe_watchlist_wallets_command import WsSubscribeWatchlistWalletsCommand
-    from .ws_subscribe_watchlist_wallets_command_topic import WsSubscribeWatchlistWalletsCommandTopic
-    from .ws_subscribe_watchlist_wallets_command_type import WsSubscribeWatchlistWalletsCommandType
-    from .ws_subscribe_watchlist_wallets_id_command import WsSubscribeWatchlistWalletsIdCommand
-    from .ws_subscribe_watchlist_wallets_id_command_type import WsSubscribeWatchlistWalletsIdCommandType
+    from .ws_subscribe_watchlist_tg_command_topic import (
+        WsSubscribeWatchlistTgCommandTopic,
+    )
+    from .ws_subscribe_watchlist_tg_command_type import (
+        WsSubscribeWatchlistTgCommandType,
+    )
+    from .ws_subscribe_watchlist_tg_filter_command import (
+        WsSubscribeWatchlistTgFilterCommand,
+    )
+    from .ws_subscribe_watchlist_tg_filter_command_type import (
+        WsSubscribeWatchlistTgFilterCommandType,
+    )
+    from .ws_subscribe_watchlist_tg_login_status_command import (
+        WsSubscribeWatchlistTgLoginStatusCommand,
+    )
+    from .ws_subscribe_watchlist_tg_login_status_command_topic import (
+        WsSubscribeWatchlistTgLoginStatusCommandTopic,
+    )
+    from .ws_subscribe_watchlist_tg_login_status_command_type import (
+        WsSubscribeWatchlistTgLoginStatusCommandType,
+    )
+    from .ws_subscribe_watchlist_wallets_command import (
+        WsSubscribeWatchlistWalletsCommand,
+    )
+    from .ws_subscribe_watchlist_wallets_command_topic import (
+        WsSubscribeWatchlistWalletsCommandTopic,
+    )
+    from .ws_subscribe_watchlist_wallets_command_type import (
+        WsSubscribeWatchlistWalletsCommandType,
+    )
+    from .ws_subscribe_watchlist_wallets_id_command import (
+        WsSubscribeWatchlistWalletsIdCommand,
+    )
+    from .ws_subscribe_watchlist_wallets_id_command_type import (
+        WsSubscribeWatchlistWalletsIdCommandType,
+    )
     from .ws_subscribed_control import WsSubscribedControl
-    from .ws_subscribed_control_source_failures_value import WsSubscribedControlSourceFailuresValue
+    from .ws_subscribed_control_source_failures_value import (
+        WsSubscribedControlSourceFailuresValue,
+    )
     from .ws_subscribed_control_source_states import WsSubscribedControlSourceStates
     from .ws_subscribed_control_type import WsSubscribedControlType
     from .ws_subscribed_control_windows_value import WsSubscribedControlWindowsValue
@@ -2387,23 +3161,37 @@ if typing.TYPE_CHECKING:
     from .ws_token_candle_event_message import WsTokenCandleEventMessage
     from .ws_token_candle_event_message_event import WsTokenCandleEventMessageEvent
     from .ws_token_dev_tokens_event_message import WsTokenDevTokensEventMessage
-    from .ws_token_dev_tokens_event_message_event import WsTokenDevTokensEventMessageEvent
+    from .ws_token_dev_tokens_event_message_event import (
+        WsTokenDevTokensEventMessageEvent,
+    )
     from .ws_token_feed_call_event_message import WsTokenFeedCallEventMessage
     from .ws_token_feed_call_event_message_event import WsTokenFeedCallEventMessageEvent
     from .ws_token_feed_event_message import WsTokenFeedEventMessage
     from .ws_token_feed_event_message_event import WsTokenFeedEventMessageEvent
     from .ws_token_feed_update_event_message import WsTokenFeedUpdateEventMessage
-    from .ws_token_feed_update_event_message_event import WsTokenFeedUpdateEventMessageEvent
-    from .ws_token_holder_balances_event_message import WsTokenHolderBalancesEventMessage
-    from .ws_token_holder_balances_event_message_event import WsTokenHolderBalancesEventMessageEvent
+    from .ws_token_feed_update_event_message_event import (
+        WsTokenFeedUpdateEventMessageEvent,
+    )
+    from .ws_token_holder_balances_event_message import (
+        WsTokenHolderBalancesEventMessage,
+    )
+    from .ws_token_holder_balances_event_message_event import (
+        WsTokenHolderBalancesEventMessageEvent,
+    )
     from .ws_token_holder_count_event_message import WsTokenHolderCountEventMessage
-    from .ws_token_holder_count_event_message_event import WsTokenHolderCountEventMessageEvent
+    from .ws_token_holder_count_event_message_event import (
+        WsTokenHolderCountEventMessageEvent,
+    )
     from .ws_token_holders_change_event_message import WsTokenHoldersChangeEventMessage
-    from .ws_token_holders_change_event_message_event import WsTokenHoldersChangeEventMessageEvent
+    from .ws_token_holders_change_event_message_event import (
+        WsTokenHoldersChangeEventMessageEvent,
+    )
     from .ws_token_holders_event_message import WsTokenHoldersEventMessage
     from .ws_token_holders_event_message_event import WsTokenHoldersEventMessageEvent
     from .ws_token_migration_event_message import WsTokenMigrationEventMessage
-    from .ws_token_migration_event_message_event import WsTokenMigrationEventMessageEvent
+    from .ws_token_migration_event_message_event import (
+        WsTokenMigrationEventMessageEvent,
+    )
     from .ws_token_price_event_message import WsTokenPriceEventMessage
     from .ws_token_price_event_message_event import WsTokenPriceEventMessageEvent
     from .ws_token_safety_event_message import WsTokenSafetyEventMessage
@@ -2413,24 +3201,36 @@ if typing.TYPE_CHECKING:
     from .ws_token_swaps_event_message import WsTokenSwapsEventMessage
     from .ws_token_swaps_event_message_event import WsTokenSwapsEventMessageEvent
     from .ws_token_top_traders_event_message import WsTokenTopTradersEventMessage
-    from .ws_token_top_traders_event_message_event import WsTokenTopTradersEventMessageEvent
+    from .ws_token_top_traders_event_message_event import (
+        WsTokenTopTradersEventMessageEvent,
+    )
     from .ws_trade_presets_event_message import WsTradePresetsEventMessage
     from .ws_trade_presets_event_message_event import WsTradePresetsEventMessageEvent
     from .ws_trade_quote_event_message import WsTradeQuoteEventMessage
     from .ws_trade_quote_event_message_event import WsTradeQuoteEventMessageEvent
     from .ws_trader_overview_event_message import WsTraderOverviewEventMessage
-    from .ws_trader_overview_event_message_event import WsTraderOverviewEventMessageEvent
+    from .ws_trader_overview_event_message_event import (
+        WsTraderOverviewEventMessageEvent,
+    )
     from .ws_trader_ranking_event_message import WsTraderRankingEventMessage
     from .ws_trader_ranking_event_message_event import WsTraderRankingEventMessageEvent
     from .ws_trader_ranking_event_message_topic import WsTraderRankingEventMessageTopic
     from .ws_trader_swaps_event_message import WsTraderSwapsEventMessage
     from .ws_trader_swaps_event_message_event import WsTraderSwapsEventMessageEvent
-    from .ws_trader_token_pnl_detail_event_message import WsTraderTokenPnlDetailEventMessage
-    from .ws_trader_token_pnl_detail_event_message_event import WsTraderTokenPnlDetailEventMessageEvent
+    from .ws_trader_token_pnl_detail_event_message import (
+        WsTraderTokenPnlDetailEventMessage,
+    )
+    from .ws_trader_token_pnl_detail_event_message_event import (
+        WsTraderTokenPnlDetailEventMessageEvent,
+    )
     from .ws_trader_token_pnl_event_message import WsTraderTokenPnlEventMessage
-    from .ws_trader_token_pnl_event_message_event import WsTraderTokenPnlEventMessageEvent
+    from .ws_trader_token_pnl_event_message_event import (
+        WsTraderTokenPnlEventMessageEvent,
+    )
     from .ws_trader_token_swaps_event_message import WsTraderTokenSwapsEventMessage
-    from .ws_trader_token_swaps_event_message_event import WsTraderTokenSwapsEventMessageEvent
+    from .ws_trader_token_swaps_event_message_event import (
+        WsTraderTokenSwapsEventMessageEvent,
+    )
     from .ws_twitter_event_event_message import WsTwitterEventEventMessage
     from .ws_twitter_event_event_message_event import WsTwitterEventEventMessageEvent
     from .ws_unauth_command import WsUnauthCommand
@@ -2443,13 +3243,27 @@ if typing.TYPE_CHECKING:
     from .ws_unsubscribed_control_type import WsUnsubscribedControlType
     from .ws_update_params_command import WsUpdateParamsCommand
     from .ws_update_params_command_type import WsUpdateParamsCommandType
-    from .ws_update_source_active_trades_command import WsUpdateSourceActiveTradesCommand
-    from .ws_update_source_active_trades_command_params import WsUpdateSourceActiveTradesCommandParams
-    from .ws_update_source_active_trades_command_source import WsUpdateSourceActiveTradesCommandSource
-    from .ws_update_source_active_trades_command_type import WsUpdateSourceActiveTradesCommandType
-    from .ws_update_source_balance_changes_command import WsUpdateSourceBalanceChangesCommand
-    from .ws_update_source_balance_changes_command_source import WsUpdateSourceBalanceChangesCommandSource
-    from .ws_update_source_balance_changes_command_type import WsUpdateSourceBalanceChangesCommandType
+    from .ws_update_source_active_trades_command import (
+        WsUpdateSourceActiveTradesCommand,
+    )
+    from .ws_update_source_active_trades_command_params import (
+        WsUpdateSourceActiveTradesCommandParams,
+    )
+    from .ws_update_source_active_trades_command_source import (
+        WsUpdateSourceActiveTradesCommandSource,
+    )
+    from .ws_update_source_active_trades_command_type import (
+        WsUpdateSourceActiveTradesCommandType,
+    )
+    from .ws_update_source_balance_changes_command import (
+        WsUpdateSourceBalanceChangesCommand,
+    )
+    from .ws_update_source_balance_changes_command_source import (
+        WsUpdateSourceBalanceChangesCommandSource,
+    )
+    from .ws_update_source_balance_changes_command_type import (
+        WsUpdateSourceBalanceChangesCommandType,
+    )
     from .ws_update_source_bots_command import WsUpdateSourceBotsCommand
     from .ws_update_source_bots_command_source import WsUpdateSourceBotsCommandSource
     from .ws_update_source_bots_command_type import WsUpdateSourceBotsCommandType
@@ -2457,7 +3271,9 @@ if typing.TYPE_CHECKING:
     from .ws_update_source_calls_command_source import WsUpdateSourceCallsCommandSource
     from .ws_update_source_calls_command_type import WsUpdateSourceCallsCommandType
     from .ws_update_source_candles_command import WsUpdateSourceCandlesCommand
-    from .ws_update_source_candles_command_source import WsUpdateSourceCandlesCommandSource
+    from .ws_update_source_candles_command_source import (
+        WsUpdateSourceCandlesCommandSource,
+    )
     from .ws_update_source_candles_command_type import WsUpdateSourceCandlesCommandType
     from .ws_update_source_command import (
         WsUpdateSourceCommand,
@@ -2509,42 +3325,90 @@ if typing.TYPE_CHECKING:
         WsUpdateSourceCommand_Trending,
         WsUpdateSourceCommand_Wallets,
     )
-    from .ws_update_source_commissions_summary_command import WsUpdateSourceCommissionsSummaryCommand
-    from .ws_update_source_commissions_summary_command_source import WsUpdateSourceCommissionsSummaryCommandSource
-    from .ws_update_source_commissions_summary_command_type import WsUpdateSourceCommissionsSummaryCommandType
-    from .ws_update_source_completed_trades_command import WsUpdateSourceCompletedTradesCommand
-    from .ws_update_source_completed_trades_command_params import WsUpdateSourceCompletedTradesCommandParams
-    from .ws_update_source_completed_trades_command_source import WsUpdateSourceCompletedTradesCommandSource
-    from .ws_update_source_completed_trades_command_type import WsUpdateSourceCompletedTradesCommandType
+    from .ws_update_source_commissions_summary_command import (
+        WsUpdateSourceCommissionsSummaryCommand,
+    )
+    from .ws_update_source_commissions_summary_command_source import (
+        WsUpdateSourceCommissionsSummaryCommandSource,
+    )
+    from .ws_update_source_commissions_summary_command_type import (
+        WsUpdateSourceCommissionsSummaryCommandType,
+    )
+    from .ws_update_source_completed_trades_command import (
+        WsUpdateSourceCompletedTradesCommand,
+    )
+    from .ws_update_source_completed_trades_command_params import (
+        WsUpdateSourceCompletedTradesCommandParams,
+    )
+    from .ws_update_source_completed_trades_command_source import (
+        WsUpdateSourceCompletedTradesCommandSource,
+    )
+    from .ws_update_source_completed_trades_command_type import (
+        WsUpdateSourceCompletedTradesCommandType,
+    )
     from .ws_update_source_dev_tokens_command import WsUpdateSourceDevTokensCommand
-    from .ws_update_source_dev_tokens_command_source import WsUpdateSourceDevTokensCommandSource
-    from .ws_update_source_dev_tokens_command_type import WsUpdateSourceDevTokensCommandType
+    from .ws_update_source_dev_tokens_command_source import (
+        WsUpdateSourceDevTokensCommandSource,
+    )
+    from .ws_update_source_dev_tokens_command_type import (
+        WsUpdateSourceDevTokensCommandType,
+    )
     from .ws_update_source_favourites_command import WsUpdateSourceFavouritesCommand
-    from .ws_update_source_favourites_command_source import WsUpdateSourceFavouritesCommandSource
-    from .ws_update_source_favourites_command_type import WsUpdateSourceFavouritesCommandType
+    from .ws_update_source_favourites_command_source import (
+        WsUpdateSourceFavouritesCommandSource,
+    )
+    from .ws_update_source_favourites_command_type import (
+        WsUpdateSourceFavouritesCommandType,
+    )
     from .ws_update_source_feed_all_command import WsUpdateSourceFeedAllCommand
-    from .ws_update_source_feed_all_command_source import WsUpdateSourceFeedAllCommandSource
+    from .ws_update_source_feed_all_command_source import (
+        WsUpdateSourceFeedAllCommandSource,
+    )
     from .ws_update_source_feed_all_command_type import WsUpdateSourceFeedAllCommandType
     from .ws_update_source_feed_callers_command import WsUpdateSourceFeedCallersCommand
-    from .ws_update_source_feed_callers_command_source import WsUpdateSourceFeedCallersCommandSource
-    from .ws_update_source_feed_callers_command_type import WsUpdateSourceFeedCallersCommandType
+    from .ws_update_source_feed_callers_command_source import (
+        WsUpdateSourceFeedCallersCommandSource,
+    )
+    from .ws_update_source_feed_callers_command_type import (
+        WsUpdateSourceFeedCallersCommandType,
+    )
     from .ws_update_source_feed_lists_command import WsUpdateSourceFeedListsCommand
-    from .ws_update_source_feed_lists_command_source import WsUpdateSourceFeedListsCommandSource
-    from .ws_update_source_feed_lists_command_type import WsUpdateSourceFeedListsCommandType
+    from .ws_update_source_feed_lists_command_source import (
+        WsUpdateSourceFeedListsCommandSource,
+    )
+    from .ws_update_source_feed_lists_command_type import (
+        WsUpdateSourceFeedListsCommandType,
+    )
     from .ws_update_source_feed_tg_command import WsUpdateSourceFeedTgCommand
-    from .ws_update_source_feed_tg_command_source import WsUpdateSourceFeedTgCommandSource
+    from .ws_update_source_feed_tg_command_source import (
+        WsUpdateSourceFeedTgCommandSource,
+    )
     from .ws_update_source_feed_tg_command_type import WsUpdateSourceFeedTgCommandType
     from .ws_update_source_feed_wallets_command import WsUpdateSourceFeedWalletsCommand
-    from .ws_update_source_feed_wallets_command_source import WsUpdateSourceFeedWalletsCommandSource
-    from .ws_update_source_feed_wallets_command_type import WsUpdateSourceFeedWalletsCommandType
+    from .ws_update_source_feed_wallets_command_source import (
+        WsUpdateSourceFeedWalletsCommandSource,
+    )
+    from .ws_update_source_feed_wallets_command_type import (
+        WsUpdateSourceFeedWalletsCommandType,
+    )
     from .ws_update_source_graduated_command import WsUpdateSourceGraduatedCommand
-    from .ws_update_source_graduated_command_source import WsUpdateSourceGraduatedCommandSource
-    from .ws_update_source_graduated_command_type import WsUpdateSourceGraduatedCommandType
+    from .ws_update_source_graduated_command_source import (
+        WsUpdateSourceGraduatedCommandSource,
+    )
+    from .ws_update_source_graduated_command_type import (
+        WsUpdateSourceGraduatedCommandType,
+    )
     from .ws_update_source_graduating_command import WsUpdateSourceGraduatingCommand
-    from .ws_update_source_graduating_command_source import WsUpdateSourceGraduatingCommandSource
-    from .ws_update_source_graduating_command_type import WsUpdateSourceGraduatingCommandType
+    from .ws_update_source_graduating_command_source import (
+        WsUpdateSourceGraduatingCommandSource,
+    )
+    from .ws_update_source_graduating_command_type import (
+        WsUpdateSourceGraduatingCommandType,
+    )
     from .ws_update_source_holders_command import WsUpdateSourceHoldersCommand
-    from .ws_update_source_holders_command_source import WsUpdateSourceHoldersCommandSource
+    from .ws_update_source_holders_command_source import (
+        WsUpdateSourceHoldersCommandSource,
+    )
     from .ws_update_source_holders_command_type import WsUpdateSourceHoldersCommandType
     from .ws_update_source_logs_command import WsUpdateSourceLogsCommand
     from .ws_update_source_logs_command_source import WsUpdateSourceLogsCommandSource
@@ -2554,88 +3418,200 @@ if typing.TYPE_CHECKING:
     from .ws_update_source_new_command_source import WsUpdateSourceNewCommandSource
     from .ws_update_source_new_command_type import WsUpdateSourceNewCommandType
     from .ws_update_source_profile_command import WsUpdateSourceProfileCommand
-    from .ws_update_source_profile_command_source import WsUpdateSourceProfileCommandSource
+    from .ws_update_source_profile_command_source import (
+        WsUpdateSourceProfileCommandSource,
+    )
     from .ws_update_source_profile_command_type import WsUpdateSourceProfileCommandType
     from .ws_update_source_ranking_all_command import WsUpdateSourceRankingAllCommand
-    from .ws_update_source_ranking_all_command_source import WsUpdateSourceRankingAllCommandSource
-    from .ws_update_source_ranking_all_command_type import WsUpdateSourceRankingAllCommandType
-    from .ws_update_source_ranking_callers_command import WsUpdateSourceRankingCallersCommand
-    from .ws_update_source_ranking_callers_command_source import WsUpdateSourceRankingCallersCommandSource
-    from .ws_update_source_ranking_callers_command_type import WsUpdateSourceRankingCallersCommandType
-    from .ws_update_source_ranking_lists_command import WsUpdateSourceRankingListsCommand
-    from .ws_update_source_ranking_lists_command_source import WsUpdateSourceRankingListsCommandSource
-    from .ws_update_source_ranking_lists_command_type import WsUpdateSourceRankingListsCommandType
+    from .ws_update_source_ranking_all_command_source import (
+        WsUpdateSourceRankingAllCommandSource,
+    )
+    from .ws_update_source_ranking_all_command_type import (
+        WsUpdateSourceRankingAllCommandType,
+    )
+    from .ws_update_source_ranking_callers_command import (
+        WsUpdateSourceRankingCallersCommand,
+    )
+    from .ws_update_source_ranking_callers_command_source import (
+        WsUpdateSourceRankingCallersCommandSource,
+    )
+    from .ws_update_source_ranking_callers_command_type import (
+        WsUpdateSourceRankingCallersCommandType,
+    )
+    from .ws_update_source_ranking_lists_command import (
+        WsUpdateSourceRankingListsCommand,
+    )
+    from .ws_update_source_ranking_lists_command_source import (
+        WsUpdateSourceRankingListsCommandSource,
+    )
+    from .ws_update_source_ranking_lists_command_type import (
+        WsUpdateSourceRankingListsCommandType,
+    )
     from .ws_update_source_ranking_tg_command import WsUpdateSourceRankingTgCommand
-    from .ws_update_source_ranking_tg_command_source import WsUpdateSourceRankingTgCommandSource
-    from .ws_update_source_ranking_tg_command_type import WsUpdateSourceRankingTgCommandType
-    from .ws_update_source_ranking_wallets_command import WsUpdateSourceRankingWalletsCommand
-    from .ws_update_source_ranking_wallets_command_source import WsUpdateSourceRankingWalletsCommandSource
-    from .ws_update_source_ranking_wallets_command_type import WsUpdateSourceRankingWalletsCommandType
-    from .ws_update_source_referral_code_command import WsUpdateSourceReferralCodeCommand
-    from .ws_update_source_referral_code_command_source import WsUpdateSourceReferralCodeCommandSource
-    from .ws_update_source_referral_code_command_type import WsUpdateSourceReferralCodeCommandType
+    from .ws_update_source_ranking_tg_command_source import (
+        WsUpdateSourceRankingTgCommandSource,
+    )
+    from .ws_update_source_ranking_tg_command_type import (
+        WsUpdateSourceRankingTgCommandType,
+    )
+    from .ws_update_source_ranking_wallets_command import (
+        WsUpdateSourceRankingWalletsCommand,
+    )
+    from .ws_update_source_ranking_wallets_command_source import (
+        WsUpdateSourceRankingWalletsCommandSource,
+    )
+    from .ws_update_source_ranking_wallets_command_type import (
+        WsUpdateSourceRankingWalletsCommandType,
+    )
+    from .ws_update_source_referral_code_command import (
+        WsUpdateSourceReferralCodeCommand,
+    )
+    from .ws_update_source_referral_code_command_source import (
+        WsUpdateSourceReferralCodeCommandSource,
+    )
+    from .ws_update_source_referral_code_command_type import (
+        WsUpdateSourceReferralCodeCommandType,
+    )
     from .ws_update_source_results_command import WsUpdateSourceResultsCommand
-    from .ws_update_source_results_command_source import WsUpdateSourceResultsCommandSource
+    from .ws_update_source_results_command_source import (
+        WsUpdateSourceResultsCommandSource,
+    )
     from .ws_update_source_results_command_type import WsUpdateSourceResultsCommandType
     from .ws_update_source_safety_command import WsUpdateSourceSafetyCommand
-    from .ws_update_source_safety_command_source import WsUpdateSourceSafetyCommandSource
+    from .ws_update_source_safety_command_source import (
+        WsUpdateSourceSafetyCommandSource,
+    )
     from .ws_update_source_safety_command_type import WsUpdateSourceSafetyCommandType
     from .ws_update_source_settings_command import WsUpdateSourceSettingsCommand
-    from .ws_update_source_settings_command_source import WsUpdateSourceSettingsCommandSource
-    from .ws_update_source_settings_command_type import WsUpdateSourceSettingsCommandType
+    from .ws_update_source_settings_command_source import (
+        WsUpdateSourceSettingsCommandSource,
+    )
+    from .ws_update_source_settings_command_type import (
+        WsUpdateSourceSettingsCommandType,
+    )
     from .ws_update_source_sources_all_command import WsUpdateSourceSourcesAllCommand
-    from .ws_update_source_sources_all_command_source import WsUpdateSourceSourcesAllCommandSource
-    from .ws_update_source_sources_all_command_type import WsUpdateSourceSourcesAllCommandType
-    from .ws_update_source_sources_callers_command import WsUpdateSourceSourcesCallersCommand
-    from .ws_update_source_sources_callers_command_source import WsUpdateSourceSourcesCallersCommandSource
-    from .ws_update_source_sources_callers_command_type import WsUpdateSourceSourcesCallersCommandType
-    from .ws_update_source_sources_lists_command import WsUpdateSourceSourcesListsCommand
-    from .ws_update_source_sources_lists_command_source import WsUpdateSourceSourcesListsCommandSource
-    from .ws_update_source_sources_lists_command_type import WsUpdateSourceSourcesListsCommandType
+    from .ws_update_source_sources_all_command_source import (
+        WsUpdateSourceSourcesAllCommandSource,
+    )
+    from .ws_update_source_sources_all_command_type import (
+        WsUpdateSourceSourcesAllCommandType,
+    )
+    from .ws_update_source_sources_callers_command import (
+        WsUpdateSourceSourcesCallersCommand,
+    )
+    from .ws_update_source_sources_callers_command_source import (
+        WsUpdateSourceSourcesCallersCommandSource,
+    )
+    from .ws_update_source_sources_callers_command_type import (
+        WsUpdateSourceSourcesCallersCommandType,
+    )
+    from .ws_update_source_sources_lists_command import (
+        WsUpdateSourceSourcesListsCommand,
+    )
+    from .ws_update_source_sources_lists_command_source import (
+        WsUpdateSourceSourcesListsCommandSource,
+    )
+    from .ws_update_source_sources_lists_command_type import (
+        WsUpdateSourceSourcesListsCommandType,
+    )
     from .ws_update_source_sources_tg_command import WsUpdateSourceSourcesTgCommand
-    from .ws_update_source_sources_tg_command_source import WsUpdateSourceSourcesTgCommandSource
-    from .ws_update_source_sources_tg_command_type import WsUpdateSourceSourcesTgCommandType
-    from .ws_update_source_sources_wallets_command import WsUpdateSourceSourcesWalletsCommand
-    from .ws_update_source_sources_wallets_command_source import WsUpdateSourceSourcesWalletsCommandSource
-    from .ws_update_source_sources_wallets_command_type import WsUpdateSourceSourcesWalletsCommandType
+    from .ws_update_source_sources_tg_command_source import (
+        WsUpdateSourceSourcesTgCommandSource,
+    )
+    from .ws_update_source_sources_tg_command_type import (
+        WsUpdateSourceSourcesTgCommandType,
+    )
+    from .ws_update_source_sources_wallets_command import (
+        WsUpdateSourceSourcesWalletsCommand,
+    )
+    from .ws_update_source_sources_wallets_command_source import (
+        WsUpdateSourceSourcesWalletsCommandSource,
+    )
+    from .ws_update_source_sources_wallets_command_type import (
+        WsUpdateSourceSourcesWalletsCommandType,
+    )
     from .ws_update_source_stats_command import WsUpdateSourceStatsCommand
     from .ws_update_source_stats_command_source import WsUpdateSourceStatsCommandSource
     from .ws_update_source_stats_command_type import WsUpdateSourceStatsCommandType
     from .ws_update_source_swaps_command import WsUpdateSourceSwapsCommand
     from .ws_update_source_swaps_command_source import WsUpdateSourceSwapsCommandSource
     from .ws_update_source_swaps_command_type import WsUpdateSourceSwapsCommandType
-    from .ws_update_source_tg_chat_senders_command import WsUpdateSourceTgChatSendersCommand
-    from .ws_update_source_tg_chat_senders_command_source import WsUpdateSourceTgChatSendersCommandSource
-    from .ws_update_source_tg_chat_senders_command_type import WsUpdateSourceTgChatSendersCommandType
-    from .ws_update_source_tg_chat_topics_command import WsUpdateSourceTgChatTopicsCommand
-    from .ws_update_source_tg_chat_topics_command_source import WsUpdateSourceTgChatTopicsCommandSource
-    from .ws_update_source_tg_chat_topics_command_type import WsUpdateSourceTgChatTopicsCommandType
+    from .ws_update_source_tg_chat_senders_command import (
+        WsUpdateSourceTgChatSendersCommand,
+    )
+    from .ws_update_source_tg_chat_senders_command_source import (
+        WsUpdateSourceTgChatSendersCommandSource,
+    )
+    from .ws_update_source_tg_chat_senders_command_type import (
+        WsUpdateSourceTgChatSendersCommandType,
+    )
+    from .ws_update_source_tg_chat_topics_command import (
+        WsUpdateSourceTgChatTopicsCommand,
+    )
+    from .ws_update_source_tg_chat_topics_command_source import (
+        WsUpdateSourceTgChatTopicsCommandSource,
+    )
+    from .ws_update_source_tg_chat_topics_command_type import (
+        WsUpdateSourceTgChatTopicsCommandType,
+    )
     from .ws_update_source_tg_chats_command import WsUpdateSourceTgChatsCommand
-    from .ws_update_source_tg_chats_command_source import WsUpdateSourceTgChatsCommandSource
+    from .ws_update_source_tg_chats_command_source import (
+        WsUpdateSourceTgChatsCommandSource,
+    )
     from .ws_update_source_tg_chats_command_type import WsUpdateSourceTgChatsCommandType
-    from .ws_update_source_tg_login_status_command import WsUpdateSourceTgLoginStatusCommand
-    from .ws_update_source_tg_login_status_command_source import WsUpdateSourceTgLoginStatusCommandSource
-    from .ws_update_source_tg_login_status_command_type import WsUpdateSourceTgLoginStatusCommandType
+    from .ws_update_source_tg_login_status_command import (
+        WsUpdateSourceTgLoginStatusCommand,
+    )
+    from .ws_update_source_tg_login_status_command_source import (
+        WsUpdateSourceTgLoginStatusCommandSource,
+    )
+    from .ws_update_source_tg_login_status_command_type import (
+        WsUpdateSourceTgLoginStatusCommandType,
+    )
     from .ws_update_source_token_command import WsUpdateSourceTokenCommand
     from .ws_update_source_token_command_source import WsUpdateSourceTokenCommandSource
     from .ws_update_source_token_command_type import WsUpdateSourceTokenCommandType
     from .ws_update_source_top_gainers_command import WsUpdateSourceTopGainersCommand
-    from .ws_update_source_top_gainers_command_source import WsUpdateSourceTopGainersCommandSource
-    from .ws_update_source_top_gainers_command_type import WsUpdateSourceTopGainersCommandType
+    from .ws_update_source_top_gainers_command_source import (
+        WsUpdateSourceTopGainersCommandSource,
+    )
+    from .ws_update_source_top_gainers_command_type import (
+        WsUpdateSourceTopGainersCommandType,
+    )
     from .ws_update_source_top_traders_command import WsUpdateSourceTopTradersCommand
-    from .ws_update_source_top_traders_command_source import WsUpdateSourceTopTradersCommandSource
-    from .ws_update_source_top_traders_command_type import WsUpdateSourceTopTradersCommandType
+    from .ws_update_source_top_traders_command_source import (
+        WsUpdateSourceTopTradersCommandSource,
+    )
+    from .ws_update_source_top_traders_command_type import (
+        WsUpdateSourceTopTradersCommandType,
+    )
     from .ws_update_source_top_volume_command import WsUpdateSourceTopVolumeCommand
-    from .ws_update_source_top_volume_command_source import WsUpdateSourceTopVolumeCommandSource
-    from .ws_update_source_top_volume_command_type import WsUpdateSourceTopVolumeCommandType
-    from .ws_update_source_trade_presets_command import WsUpdateSourceTradePresetsCommand
-    from .ws_update_source_trade_presets_command_source import WsUpdateSourceTradePresetsCommandSource
-    from .ws_update_source_trade_presets_command_type import WsUpdateSourceTradePresetsCommandType
+    from .ws_update_source_top_volume_command_source import (
+        WsUpdateSourceTopVolumeCommandSource,
+    )
+    from .ws_update_source_top_volume_command_type import (
+        WsUpdateSourceTopVolumeCommandType,
+    )
+    from .ws_update_source_trade_presets_command import (
+        WsUpdateSourceTradePresetsCommand,
+    )
+    from .ws_update_source_trade_presets_command_source import (
+        WsUpdateSourceTradePresetsCommandSource,
+    )
+    from .ws_update_source_trade_presets_command_type import (
+        WsUpdateSourceTradePresetsCommandType,
+    )
     from .ws_update_source_trending_command import WsUpdateSourceTrendingCommand
-    from .ws_update_source_trending_command_source import WsUpdateSourceTrendingCommandSource
-    from .ws_update_source_trending_command_type import WsUpdateSourceTrendingCommandType
+    from .ws_update_source_trending_command_source import (
+        WsUpdateSourceTrendingCommandSource,
+    )
+    from .ws_update_source_trending_command_type import (
+        WsUpdateSourceTrendingCommandType,
+    )
     from .ws_update_source_wallets_command import WsUpdateSourceWalletsCommand
-    from .ws_update_source_wallets_command_source import WsUpdateSourceWalletsCommandSource
+    from .ws_update_source_wallets_command_source import (
+        WsUpdateSourceWalletsCommandSource,
+    )
     from .ws_update_source_wallets_command_type import WsUpdateSourceWalletsCommandType
     from .ws_user_balance import WsUserBalance
     from .ws_user_balance_event_message import WsUserBalanceEventMessage
@@ -2643,8 +3619,12 @@ if typing.TYPE_CHECKING:
     from .ws_user_deposit_event_message import WsUserDepositEventMessage
     from .ws_user_deposit_event_message_event import WsUserDepositEventMessageEvent
     from .ws_user_favourites_event_message import WsUserFavouritesEventMessage
-    from .ws_user_favourites_event_message_event import WsUserFavouritesEventMessageEvent
-    from .ws_user_favourites_event_message_topic import WsUserFavouritesEventMessageTopic
+    from .ws_user_favourites_event_message_event import (
+        WsUserFavouritesEventMessageEvent,
+    )
+    from .ws_user_favourites_event_message_topic import (
+        WsUserFavouritesEventMessageTopic,
+    )
     from .ws_user_pnl_event_message import WsUserPnlEventMessage
     from .ws_user_pnl_event_message_event import WsUserPnlEventMessageEvent
     from .ws_user_pnl_event_message_topic import WsUserPnlEventMessageTopic
@@ -2655,66 +3635,140 @@ if typing.TYPE_CHECKING:
     from .ws_user_tg_action_event_message import WsUserTgActionEventMessage
     from .ws_user_tg_action_event_message_event import WsUserTgActionEventMessageEvent
     from .ws_user_tg_qr_login_event_message import WsUserTgQrLoginEventMessage
-    from .ws_user_tg_qr_login_event_message_event import WsUserTgQrLoginEventMessageEvent
+    from .ws_user_tg_qr_login_event_message_event import (
+        WsUserTgQrLoginEventMessageEvent,
+    )
     from .ws_user_tg_status_event_message import WsUserTgStatusEventMessage
     from .ws_user_tg_status_event_message_event import WsUserTgStatusEventMessageEvent
-    from .ws_user_trade_update_error_event_message import WsUserTradeUpdateErrorEventMessage
-    from .ws_user_trade_update_error_event_message_event import WsUserTradeUpdateErrorEventMessageEvent
-    from .ws_user_trade_update_error_event_message_meta import WsUserTradeUpdateErrorEventMessageMeta
+    from .ws_user_trade_update_error_event_message import (
+        WsUserTradeUpdateErrorEventMessage,
+    )
+    from .ws_user_trade_update_error_event_message_event import (
+        WsUserTradeUpdateErrorEventMessageEvent,
+    )
+    from .ws_user_trade_update_error_event_message_meta import (
+        WsUserTradeUpdateErrorEventMessageMeta,
+    )
     from .ws_user_trade_update_error_event_message_meta_trade_update import (
         WsUserTradeUpdateErrorEventMessageMetaTradeUpdate,
     )
     from .ws_user_trade_update_event_message import WsUserTradeUpdateEventMessage
-    from .ws_user_trade_update_event_message_data import WsUserTradeUpdateEventMessageData
-    from .ws_user_trade_update_event_message_event import WsUserTradeUpdateEventMessageEvent
-    from .ws_user_trade_update_event_message_meta import WsUserTradeUpdateEventMessageMeta
-    from .ws_user_trade_update_event_message_meta_trade_update import WsUserTradeUpdateEventMessageMetaTradeUpdate
+    from .ws_user_trade_update_event_message_data import (
+        WsUserTradeUpdateEventMessageData,
+    )
+    from .ws_user_trade_update_event_message_event import (
+        WsUserTradeUpdateEventMessageEvent,
+    )
+    from .ws_user_trade_update_event_message_meta import (
+        WsUserTradeUpdateEventMessageMeta,
+    )
+    from .ws_user_trade_update_event_message_meta_trade_update import (
+        WsUserTradeUpdateEventMessageMetaTradeUpdate,
+    )
     from .ws_user_trades_event_message import WsUserTradesEventMessage
     from .ws_user_trades_event_message_event import WsUserTradesEventMessageEvent
     from .ws_user_trades_update_event_message import WsUserTradesUpdateEventMessage
-    from .ws_user_trades_update_event_message_data import WsUserTradesUpdateEventMessageData
-    from .ws_user_trades_update_event_message_event import WsUserTradesUpdateEventMessageEvent
-    from .ws_user_trades_update_event_message_meta import WsUserTradesUpdateEventMessageMeta
-    from .ws_user_trades_update_event_message_meta_trade_update import WsUserTradesUpdateEventMessageMetaTradeUpdate
+    from .ws_user_trades_update_event_message_data import (
+        WsUserTradesUpdateEventMessageData,
+    )
+    from .ws_user_trades_update_event_message_event import (
+        WsUserTradesUpdateEventMessageEvent,
+    )
+    from .ws_user_trades_update_event_message_meta import (
+        WsUserTradesUpdateEventMessageMeta,
+    )
+    from .ws_user_trades_update_event_message_meta_trade_update import (
+        WsUserTradesUpdateEventMessageMetaTradeUpdate,
+    )
     from .ws_user_transfer import WsUserTransfer
     from .ws_user_withdraw_event_message import WsUserWithdrawEventMessage
     from .ws_user_withdraw_event_message_event import WsUserWithdrawEventMessageEvent
     from .ws_venue_funding_status_event_message import WsVenueFundingStatusEventMessage
-    from .ws_venue_funding_status_event_message_event import WsVenueFundingStatusEventMessageEvent
+    from .ws_venue_funding_status_event_message_event import (
+        WsVenueFundingStatusEventMessageEvent,
+    )
     from .ws_watchlist_call_event_message import WsWatchlistCallEventMessage
     from .ws_watchlist_call_event_message_event import WsWatchlistCallEventMessageEvent
     from .ws_watchlist_call_event_message_topic import WsWatchlistCallEventMessageTopic
-    from .ws_watchlist_call_event_message_topic_five import WsWatchlistCallEventMessageTopicFive
-    from .ws_watchlist_call_event_message_topic_one import WsWatchlistCallEventMessageTopicOne
-    from .ws_watchlist_call_event_message_topic_seven import WsWatchlistCallEventMessageTopicSeven
-    from .ws_watchlist_call_event_message_topic_three import WsWatchlistCallEventMessageTopicThree
-    from .ws_watchlist_call_event_message_topic_zero import WsWatchlistCallEventMessageTopicZero
+    from .ws_watchlist_call_event_message_topic_five import (
+        WsWatchlistCallEventMessageTopicFive,
+    )
+    from .ws_watchlist_call_event_message_topic_one import (
+        WsWatchlistCallEventMessageTopicOne,
+    )
+    from .ws_watchlist_call_event_message_topic_seven import (
+        WsWatchlistCallEventMessageTopicSeven,
+    )
+    from .ws_watchlist_call_event_message_topic_three import (
+        WsWatchlistCallEventMessageTopicThree,
+    )
+    from .ws_watchlist_call_event_message_topic_zero import (
+        WsWatchlistCallEventMessageTopicZero,
+    )
     from .ws_watchlist_feed_event_message import WsWatchlistFeedEventMessage
     from .ws_watchlist_feed_event_message_event import WsWatchlistFeedEventMessageEvent
     from .ws_watchlist_feed_event_message_topic import WsWatchlistFeedEventMessageTopic
-    from .ws_watchlist_feed_event_message_topic_five import WsWatchlistFeedEventMessageTopicFive
-    from .ws_watchlist_feed_event_message_topic_one import WsWatchlistFeedEventMessageTopicOne
-    from .ws_watchlist_feed_event_message_topic_seven import WsWatchlistFeedEventMessageTopicSeven
-    from .ws_watchlist_feed_event_message_topic_three import WsWatchlistFeedEventMessageTopicThree
-    from .ws_watchlist_feed_event_message_topic_zero import WsWatchlistFeedEventMessageTopicZero
+    from .ws_watchlist_feed_event_message_topic_five import (
+        WsWatchlistFeedEventMessageTopicFive,
+    )
+    from .ws_watchlist_feed_event_message_topic_one import (
+        WsWatchlistFeedEventMessageTopicOne,
+    )
+    from .ws_watchlist_feed_event_message_topic_seven import (
+        WsWatchlistFeedEventMessageTopicSeven,
+    )
+    from .ws_watchlist_feed_event_message_topic_three import (
+        WsWatchlistFeedEventMessageTopicThree,
+    )
+    from .ws_watchlist_feed_event_message_topic_zero import (
+        WsWatchlistFeedEventMessageTopicZero,
+    )
     from .ws_watchlist_ranking_event_message import WsWatchlistRankingEventMessage
-    from .ws_watchlist_ranking_event_message_event import WsWatchlistRankingEventMessageEvent
+    from .ws_watchlist_ranking_event_message_event import (
+        WsWatchlistRankingEventMessageEvent,
+    )
     from .ws_watchlist_sources_event_message import WsWatchlistSourcesEventMessage
-    from .ws_watchlist_sources_event_message_event import WsWatchlistSourcesEventMessageEvent
-    from .ws_watchlist_tg_chat_senders_event_message import WsWatchlistTgChatSendersEventMessage
-    from .ws_watchlist_tg_chat_senders_event_message_event import WsWatchlistTgChatSendersEventMessageEvent
-    from .ws_watchlist_tg_chat_topics_event_message import WsWatchlistTgChatTopicsEventMessage
-    from .ws_watchlist_tg_chat_topics_event_message_event import WsWatchlistTgChatTopicsEventMessageEvent
+    from .ws_watchlist_sources_event_message_event import (
+        WsWatchlistSourcesEventMessageEvent,
+    )
+    from .ws_watchlist_tg_chat_senders_event_message import (
+        WsWatchlistTgChatSendersEventMessage,
+    )
+    from .ws_watchlist_tg_chat_senders_event_message_event import (
+        WsWatchlistTgChatSendersEventMessageEvent,
+    )
+    from .ws_watchlist_tg_chat_topics_event_message import (
+        WsWatchlistTgChatTopicsEventMessage,
+    )
+    from .ws_watchlist_tg_chat_topics_event_message_event import (
+        WsWatchlistTgChatTopicsEventMessageEvent,
+    )
     from .ws_watchlist_tg_chats_event_message import WsWatchlistTgChatsEventMessage
-    from .ws_watchlist_tg_chats_event_message_event import WsWatchlistTgChatsEventMessageEvent
+    from .ws_watchlist_tg_chats_event_message_event import (
+        WsWatchlistTgChatsEventMessageEvent,
+    )
     from .ws_watchlist_update_event_message import WsWatchlistUpdateEventMessage
-    from .ws_watchlist_update_event_message_event import WsWatchlistUpdateEventMessageEvent
-    from .ws_watchlist_update_event_message_topic import WsWatchlistUpdateEventMessageTopic
-    from .ws_watchlist_update_event_message_topic_five import WsWatchlistUpdateEventMessageTopicFive
-    from .ws_watchlist_update_event_message_topic_one import WsWatchlistUpdateEventMessageTopicOne
-    from .ws_watchlist_update_event_message_topic_seven import WsWatchlistUpdateEventMessageTopicSeven
-    from .ws_watchlist_update_event_message_topic_three import WsWatchlistUpdateEventMessageTopicThree
-    from .ws_watchlist_update_event_message_topic_zero import WsWatchlistUpdateEventMessageTopicZero
+    from .ws_watchlist_update_event_message_event import (
+        WsWatchlistUpdateEventMessageEvent,
+    )
+    from .ws_watchlist_update_event_message_topic import (
+        WsWatchlistUpdateEventMessageTopic,
+    )
+    from .ws_watchlist_update_event_message_topic_five import (
+        WsWatchlistUpdateEventMessageTopicFive,
+    )
+    from .ws_watchlist_update_event_message_topic_one import (
+        WsWatchlistUpdateEventMessageTopicOne,
+    )
+    from .ws_watchlist_update_event_message_topic_seven import (
+        WsWatchlistUpdateEventMessageTopicSeven,
+    )
+    from .ws_watchlist_update_event_message_topic_three import (
+        WsWatchlistUpdateEventMessageTopicThree,
+    )
+    from .ws_watchlist_update_event_message_topic_zero import (
+        WsWatchlistUpdateEventMessageTopicZero,
+    )
 _dynamic_imports: typing.Dict[str, str] = {
     "AbortAllExecution": ".abort_all_execution",
     "AbortAllExecutionAction": ".abort_all_execution_action",
@@ -2758,7 +3812,7 @@ _dynamic_imports: typing.Dict[str, str] = {
     "AllCustomSignalsFeedLivecursorParams": ".all_custom_signals_feed_livecursor_params",
     "AuthChallengeMethod": ".auth_challenge_method",
     "AuthChallengeResponse": ".auth_challenge_response",
-    "AuthChallengeWeb3Request": ".auth_challenge_web3request",
+    "AuthChallengeWeb3Request": ".auth_challenge_web_3_request",
     "AuthRefreshResponse": ".auth_refresh_response",
     "AuthSigninResponse": ".auth_signin_response",
     "BalanceSummary": ".balance_summary",
@@ -2964,7 +4018,7 @@ _dynamic_imports: typing.Dict[str, str] = {
     "ChartMarkerZeroKind": ".chart_marker_zero_kind",
     "ChatTitleWasEditedSerde": ".chat_title_was_edited_serde",
     "ClFactoryKey": ".cl_factory_key",
-    "ClFactoryKeyCanonicalV3FeePpm": ".cl_factory_key_canonical_v3fee_ppm",
+    "ClFactoryKeyCanonicalV3FeePpm": ".cl_factory_key_canonical_v_3_fee_ppm",
     "ClFactoryKeySlipstreamTickSpacing": ".cl_factory_key_slipstream_tick_spacing",
     "ClPoolKey": ".cl_pool_key",
     "CommissionItem": ".commission_item",
@@ -3161,16 +4215,16 @@ _dynamic_imports: typing.Dict[str, str] = {
     "MarketOverviewChainGroup": ".market_overview_chain_group",
     "MarketOverviewChainGroupChain": ".market_overview_chain_group_chain",
     "MarketOverviewChangeSeries": ".market_overview_change_series",
-    "MarketOverviewChangeSeries1H": ".market_overview_change_series1h",
-    "MarketOverviewChangeSeries24H": ".market_overview_change_series24h",
-    "MarketOverviewChangeSeries5M": ".market_overview_change_series5m",
-    "MarketOverviewChangeSeries6H": ".market_overview_change_series6h",
+    "MarketOverviewChangeSeries1H": ".market_overview_change_series_1_h",
+    "MarketOverviewChangeSeries24H": ".market_overview_change_series_24_h",
+    "MarketOverviewChangeSeries5M": ".market_overview_change_series_5_m",
+    "MarketOverviewChangeSeries6H": ".market_overview_change_series_6_h",
     "MarketOverviewCountSeries": ".market_overview_count_series",
     "MarketOverviewDecimalSeries": ".market_overview_decimal_series",
-    "MarketOverviewDecimalSeries1H": ".market_overview_decimal_series1h",
-    "MarketOverviewDecimalSeries24H": ".market_overview_decimal_series24h",
-    "MarketOverviewDecimalSeries5M": ".market_overview_decimal_series5m",
-    "MarketOverviewDecimalSeries6H": ".market_overview_decimal_series6h",
+    "MarketOverviewDecimalSeries1H": ".market_overview_decimal_series_1_h",
+    "MarketOverviewDecimalSeries24H": ".market_overview_decimal_series_24_h",
+    "MarketOverviewDecimalSeries5M": ".market_overview_decimal_series_5_m",
+    "MarketOverviewDecimalSeries6H": ".market_overview_decimal_series_6_h",
     "MarketOverviewNamedActivity": ".market_overview_named_activity",
     "MarketOverviewNamedAggregate": ".market_overview_named_aggregate",
     "MarketOverviewResponse": ".market_overview_response",
@@ -3217,7 +4271,7 @@ _dynamic_imports: typing.Dict[str, str] = {
     "Option": ".option",
     "OrderBy": ".order_by",
     "OrgSignature": ".org_signature",
-    "OrgSignatureV2": ".org_signature_v2",
+    "OrgSignatureV2": ".org_signature_v_2",
     "OwnerApproval": ".owner_approval",
     "PageFamilySourceStates": ".page_family_source_states",
     "PageMeta": ".page_meta",
@@ -3391,6 +4445,7 @@ _dynamic_imports: typing.Dict[str, str] = {
     "RingSizeAsset": ".ring_size_asset",
     "RingsFeedFilterParams": ".rings_feed_filter_params",
     "RingsFeedResponse": ".rings_feed_response",
+    "RingsFlows": ".rings_flows",
     "RingsFunnelResponse": ".rings_funnel_response",
     "RingsFunnelStep": ".rings_funnel_step",
     "RingsFunnelStepKey": ".rings_funnel_step_key",
@@ -3400,8 +4455,13 @@ _dynamic_imports: typing.Dict[str, str] = {
     "RingsLinkRowLabel": ".rings_link_row_label",
     "RingsLinksPrecision": ".rings_links_precision",
     "RingsLinksResponse": ".rings_links_response",
+    "RingsOverviewResponse": ".rings_overview_response",
+    "RingsPrivacy": ".rings_privacy",
     "RingsReceiverRow": ".rings_receiver_row",
+    "RingsReceiversResponse": ".rings_receivers_response",
+    "RingsRelayerRow": ".rings_relayer_row",
     "RingsSenderRow": ".rings_sender_row",
+    "RingsSendersResponse": ".rings_senders_response",
     "RingsSeriesPoint": ".rings_series_point",
     "RingsSeriesResponse": ".rings_series_response",
     "RingsSeriesResponseBucket": ".rings_series_response_bucket",
@@ -3410,8 +4470,10 @@ _dynamic_imports: typing.Dict[str, str] = {
     "RingsSizesResponseAsset": ".rings_sizes_response_asset",
     "RingsSummaryResponse": ".rings_summary_response",
     "RingsWalletBalance": ".rings_wallet_balance",
+    "RingsWalletCounts": ".rings_wallet_counts",
     "RingsWalletPaidByRow": ".rings_wallet_paid_by_row",
     "RingsWalletPaidRow": ".rings_wallet_paid_row",
+    "RingsWalletPool": ".rings_wallet_pool",
     "RingsWalletResponse": ".rings_wallet_response",
     "RouterType": ".router_type",
     "SavedListIntegrationCallerIdentity": ".saved_list_integration_caller_identity",
@@ -3620,7 +4682,7 @@ _dynamic_imports: typing.Dict[str, str] = {
     "TokenHolderFilterInsiders": ".token_holder_filter_insiders",
     "TokenHolderFilterSniperPct": ".token_holder_filter_sniper_pct",
     "TokenHolderFilterSnipers": ".token_holder_filter_snipers",
-    "TokenHolderFilterTop10Pct": ".token_holder_filter_top10pct",
+    "TokenHolderFilterTop10Pct": ".token_holder_filter_top_10_pct",
     "TokenHolderFilterTraderPct": ".token_holder_filter_trader_pct",
     "TokenHolderFilterTraders": ".token_holder_filter_traders",
     "TokenHoldersQuery": ".token_holders_query",
@@ -3973,8 +5035,8 @@ _dynamic_imports: typing.Dict[str, str] = {
     "UserWalletBalanceUpdateChain": ".user_wallet_balance_update_chain",
     "UserWalletSellResponse": ".user_wallet_sell_response",
     "UserWalletsResponse": ".user_wallets_response",
-    "V2WithdrawResponse": ".v2withdraw_response",
-    "V4PoolKey": ".v4pool_key",
+    "V2WithdrawResponse": ".v_2_withdraw_response",
+    "V4PoolKey": ".v_4_pool_key",
     "Value": ".value",
     "Vec": ".vec",
     "VecItem": ".vec_item",
@@ -4132,12 +5194,12 @@ _dynamic_imports: typing.Dict[str, str] = {
     "WatchlistSourcesPageFamily": ".watchlist_sources_page_family",
     "WatchlistSourcesPageSource": ".watchlist_sources_page_source",
     "WatchlistSourcesResponse": ".watchlist_sources_response",
-    "Web3SigninRequest": ".web3signin_request",
-    "Web3SigninRequestOne": ".web3signin_request_one",
-    "Web3SigninRequestOneSignatureProtocol": ".web3signin_request_one_signature_protocol",
-    "Web3SigninRequestZero": ".web3signin_request_zero",
-    "Web3SigninRequestZeroSignatureProtocol": ".web3signin_request_zero_signature_protocol",
-    "Withdraw3Action": ".withdraw3action",
+    "Web3SigninRequest": ".web_3_signin_request",
+    "Web3SigninRequestOne": ".web_3_signin_request_one",
+    "Web3SigninRequestOneSignatureProtocol": ".web_3_signin_request_one_signature_protocol",
+    "Web3SigninRequestZero": ".web_3_signin_request_zero",
+    "Web3SigninRequestZeroSignatureProtocol": ".web_3_signin_request_zero_signature_protocol",
+    "Withdraw3Action": ".withdraw_3_action",
     "WithdrawRequest": ".withdraw_request",
     "WithdrawalChain": ".withdrawal_chain",
     "WithdrawalConfirmRequest": ".withdrawal_confirm_request",
@@ -5095,7 +6157,9 @@ _dynamic_imports: typing.Dict[str, str] = {
 def __getattr__(attr_name: str) -> typing.Any:
     module_name = _dynamic_imports.get(attr_name)
     if module_name is None:
-        raise AttributeError(f"No {attr_name} found in _dynamic_imports for module name -> {__name__}")
+        raise AttributeError(
+            f"No {attr_name} found in _dynamic_imports for module name -> {__name__}"
+        )
     try:
         module = import_module(module_name, __package__)
         if module_name == f".{attr_name}":
@@ -5103,9 +6167,13 @@ def __getattr__(attr_name: str) -> typing.Any:
         else:
             return getattr(module, attr_name)
     except ImportError as e:
-        raise ImportError(f"Failed to import {attr_name} from {module_name}: {e}") from e
+        raise ImportError(
+            f"Failed to import {attr_name} from {module_name}: {e}"
+        ) from e
     except AttributeError as e:
-        raise AttributeError(f"Failed to get {attr_name} from {module_name}: {e}") from e
+        raise AttributeError(
+            f"Failed to get {attr_name} from {module_name}: {e}"
+        ) from e
 
 
 def __dir__():
@@ -5789,6 +6857,7 @@ __all__ = [
     "RingSizeAsset",
     "RingsFeedFilterParams",
     "RingsFeedResponse",
+    "RingsFlows",
     "RingsFunnelResponse",
     "RingsFunnelStep",
     "RingsFunnelStepKey",
@@ -5798,8 +6867,13 @@ __all__ = [
     "RingsLinkRowLabel",
     "RingsLinksPrecision",
     "RingsLinksResponse",
+    "RingsOverviewResponse",
+    "RingsPrivacy",
     "RingsReceiverRow",
+    "RingsReceiversResponse",
+    "RingsRelayerRow",
     "RingsSenderRow",
+    "RingsSendersResponse",
     "RingsSeriesPoint",
     "RingsSeriesResponse",
     "RingsSeriesResponseBucket",
@@ -5808,8 +6882,10 @@ __all__ = [
     "RingsSizesResponseAsset",
     "RingsSummaryResponse",
     "RingsWalletBalance",
+    "RingsWalletCounts",
     "RingsWalletPaidByRow",
     "RingsWalletPaidRow",
+    "RingsWalletPool",
     "RingsWalletResponse",
     "RouterType",
     "SavedListIntegrationCallerIdentity",

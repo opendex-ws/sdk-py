@@ -3,5 +3,12 @@
 import typing
 
 RankingRankBy = typing.Union[
-    typing.Literal["performanceScore", "winRatePct", "totalCalls", "averageMultiplier", "highestMultiplier"], typing.Any
+    typing.Literal[
+        "performanceScore",
+        "winRatePct",
+        "totalCalls",
+        "averageMultiplier",
+        "highestMultiplier",
+    ],
+    typing.Any,
 ]

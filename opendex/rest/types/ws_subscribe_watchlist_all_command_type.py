@@ -2,4 +2,6 @@
 
 import typing
 
-WsSubscribeWatchlistAllCommandType = typing.Union[typing.Literal["subscribe"], typing.Any]
+WsSubscribeWatchlistAllCommandType = typing.Union[
+    typing.Literal["subscribe"], typing.Any
+]

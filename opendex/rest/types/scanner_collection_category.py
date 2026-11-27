@@ -3,5 +3,6 @@
 import typing
 
 ScannerCollectionCategory = typing.Union[
-    typing.Literal["crypto", "currencies", "treasuries", "etfs", "metals", "stocks"], typing.Any
+    typing.Literal["crypto", "currencies", "treasuries", "etfs", "metals", "stocks"],
+    typing.Any,
 ]

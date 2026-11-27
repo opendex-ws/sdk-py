@@ -2,4 +2,6 @@
 
 import typing
 
-WatchlistCallDetailsBaseTokenChain = typing.Union[typing.Literal["SOL", "RH"], typing.Any]
+WatchlistCallDetailsBaseTokenChain = typing.Union[
+    typing.Literal["SOL", "RH"], typing.Any
+]

@@ -2,4 +2,6 @@
 
 import typing
 
-WsRewardsClaimedConfirmedEventMessageEvent = typing.Union[typing.Literal["REWARDS_CLAIMED_CONFIRMED"], typing.Any]
+WsRewardsClaimedConfirmedEventMessageEvent = typing.Union[
+    typing.Literal["REWARDS_CLAIMED_CONFIRMED"], typing.Any
+]

@@ -2,4 +2,6 @@
 
 import typing
 
-WsBroadcastWatchlistTgChatsEventEvent = typing.Union[typing.Literal["WATCHLIST_TG_CHATS"], typing.Any]
+WsBroadcastWatchlistTgChatsEventEvent = typing.Union[
+    typing.Literal["WATCHLIST_TG_CHATS"], typing.Any
+]

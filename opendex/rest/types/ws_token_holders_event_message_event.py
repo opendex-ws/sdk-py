@@ -2,4 +2,6 @@
 
 import typing
 
-WsTokenHoldersEventMessageEvent = typing.Union[typing.Literal["TOKEN_HOLDERS"], typing.Any]
+WsTokenHoldersEventMessageEvent = typing.Union[
+    typing.Literal["TOKEN_HOLDERS"], typing.Any
+]

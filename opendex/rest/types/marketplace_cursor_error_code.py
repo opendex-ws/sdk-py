@@ -2,4 +2,6 @@
 
 import typing
 
-MarketplaceCursorErrorCode = typing.Union[typing.Literal["CURSOR_INVALIDATED"], typing.Any]
+MarketplaceCursorErrorCode = typing.Union[
+    typing.Literal["CURSOR_INVALIDATED"], typing.Any
+]

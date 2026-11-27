@@ -2,4 +2,6 @@
 
 import typing
 
-WsBroadcastTokenStatsEventEvent = typing.Union[typing.Literal["TOKEN_STATS"], typing.Any]
+WsBroadcastTokenStatsEventEvent = typing.Union[
+    typing.Literal["TOKEN_STATS"], typing.Any
+]

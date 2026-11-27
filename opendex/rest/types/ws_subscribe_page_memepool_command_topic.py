@@ -2,4 +2,6 @@
 
 import typing
 
-WsSubscribePageMemepoolCommandTopic = typing.Union[typing.Literal["page:memepool"], typing.Any]
+WsSubscribePageMemepoolCommandTopic = typing.Union[
+    typing.Literal["page:memepool"], typing.Any
+]

@@ -2,4 +2,6 @@
 
 import typing
 
-WsSubscribeRingsFeedCommandTopic = typing.Union[typing.Literal["rings:feed"], typing.Any]
+WsSubscribeRingsFeedCommandTopic = typing.Union[
+    typing.Literal["rings:feed"], typing.Any
+]

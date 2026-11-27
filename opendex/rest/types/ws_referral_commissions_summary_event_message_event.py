@@ -2,4 +2,6 @@
 
 import typing
 
-WsReferralCommissionsSummaryEventMessageEvent = typing.Union[typing.Literal["REFERRAL_COMMISSIONS_SUMMARY"], typing.Any]
+WsReferralCommissionsSummaryEventMessageEvent = typing.Union[
+    typing.Literal["REFERRAL_COMMISSIONS_SUMMARY"], typing.Any
+]

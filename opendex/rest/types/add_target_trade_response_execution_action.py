@@ -2,4 +2,6 @@
 
 import typing
 
-AddTargetTradeResponseExecutionAction = typing.Union[typing.Literal["ADD_TARGET"], typing.Any]
+AddTargetTradeResponseExecutionAction = typing.Union[
+    typing.Literal["ADD_TARGET"], typing.Any
+]

@@ -2,4 +2,6 @@
 
 import typing
 
-CustomSignalGeneratedRequestSchemaType = typing.Union[typing.Literal["object"], typing.Any]
+CustomSignalGeneratedRequestSchemaType = typing.Union[
+    typing.Literal["object"], typing.Any
+]

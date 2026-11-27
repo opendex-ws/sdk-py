@@ -2,4 +2,6 @@
 
 import typing
 
-CustomMetaCountOperator = typing.Union[typing.Literal["countEq", "countGte", "countLte"], typing.Any]
+CustomMetaCountOperator = typing.Union[
+    typing.Literal["countEq", "countGte", "countLte"], typing.Any
+]

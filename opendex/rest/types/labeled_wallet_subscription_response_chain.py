@@ -2,4 +2,6 @@
 
 import typing
 
-LabeledWalletSubscriptionResponseChain = typing.Union[typing.Literal["SOL", "RH"], typing.Any]
+LabeledWalletSubscriptionResponseChain = typing.Union[
+    typing.Literal["SOL", "RH"], typing.Any
+]

@@ -3,5 +3,6 @@
 import typing
 
 BotsLogsLivecursorParamsSourceType = typing.Union[
-    typing.Literal["INTEGRATION", "CALLER", "TG", "LIST", "WALLET", "THESIS"], typing.Any
+    typing.Literal["INTEGRATION", "CALLER", "TG", "LIST", "WALLET", "THESIS"],
+    typing.Any,
 ]

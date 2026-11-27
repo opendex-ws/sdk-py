@@ -2,4 +2,6 @@
 
 import typing
 
-WsSubscribeTwitterPersonalCommandTopic = typing.Union[typing.Literal["twitter:personal"], typing.Any]
+WsSubscribeTwitterPersonalCommandTopic = typing.Union[
+    typing.Literal["twitter:personal"], typing.Any
+]

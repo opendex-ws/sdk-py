@@ -2,4 +2,6 @@
 
 import typing
 
-WsSubscribeFeeEstimateCommandType = typing.Union[typing.Literal["subscribe"], typing.Any]
+WsSubscribeFeeEstimateCommandType = typing.Union[
+    typing.Literal["subscribe"], typing.Any
+]

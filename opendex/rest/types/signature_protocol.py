@@ -2,4 +2,6 @@
 
 import typing
 
-SignatureProtocol = typing.Union[typing.Literal["evm_personal_sign", "solana_siws", "solana_legacy"], typing.Any]
+SignatureProtocol = typing.Union[
+    typing.Literal["evm_personal_sign", "solana_siws", "solana_legacy"], typing.Any
+]

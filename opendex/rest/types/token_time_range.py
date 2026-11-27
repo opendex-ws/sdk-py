@@ -2,4 +2,6 @@
 
 import typing
 
-TokenTimeRange = typing.Union[typing.Literal["ONE_HOUR", "ONE_DAY", "NINETY_DAY"], typing.Any]
+TokenTimeRange = typing.Union[
+    typing.Literal["ONE_HOUR", "ONE_DAY", "NINETY_DAY"], typing.Any
+]

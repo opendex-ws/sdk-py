@@ -2,4 +2,6 @@
 
 import typing
 
-WsScannerUpdateEventMessageEvent = typing.Union[typing.Literal["SCANNER_UPDATE"], typing.Any]
+WsScannerUpdateEventMessageEvent = typing.Union[
+    typing.Literal["SCANNER_UPDATE"], typing.Any
+]

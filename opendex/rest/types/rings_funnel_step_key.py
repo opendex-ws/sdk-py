@@ -2,4 +2,6 @@
 
 import typing
 
-RingsFunnelStepKey = typing.Union[typing.Literal["registered", "funded", "sentPrivately"], typing.Any]
+RingsFunnelStepKey = typing.Union[
+    typing.Literal["registered", "funded", "sentPrivately"], typing.Any
+]

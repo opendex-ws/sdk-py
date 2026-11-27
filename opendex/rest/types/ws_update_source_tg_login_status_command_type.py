@@ -2,4 +2,6 @@
 
 import typing
 
-WsUpdateSourceTgLoginStatusCommandType = typing.Union[typing.Literal["update_source"], typing.Any]
+WsUpdateSourceTgLoginStatusCommandType = typing.Union[
+    typing.Literal["update_source"], typing.Any
+]

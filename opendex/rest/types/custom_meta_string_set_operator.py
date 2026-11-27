@@ -2,4 +2,6 @@
 
 import typing
 
-CustomMetaStringSetOperator = typing.Union[typing.Literal["in", "containsAny", "containsAll"], typing.Any]
+CustomMetaStringSetOperator = typing.Union[
+    typing.Literal["in", "containsAny", "containsAll"], typing.Any
+]

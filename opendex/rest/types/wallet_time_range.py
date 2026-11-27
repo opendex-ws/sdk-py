@@ -2,4 +2,6 @@
 
 import typing
 
-WalletTimeRange = typing.Union[typing.Literal["ONE_DAY", "SEVEN_DAY", "THIRTY_DAY", "NINETY_DAY"], typing.Any]
+WalletTimeRange = typing.Union[
+    typing.Literal["ONE_DAY", "SEVEN_DAY", "THIRTY_DAY", "NINETY_DAY"], typing.Any
+]

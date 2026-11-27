@@ -2,4 +2,6 @@
 
 import typing
 
-SwapExecutionProgramKind = typing.Union[typing.Literal["INTERFACE", "AGGREGATOR", "DEX", "UNKNOWN"], typing.Any]
+SwapExecutionProgramKind = typing.Union[
+    typing.Literal["INTERFACE", "AGGREGATOR", "DEX", "UNKNOWN"], typing.Any
+]

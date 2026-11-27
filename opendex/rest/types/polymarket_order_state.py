@@ -2,4 +2,6 @@
 
 import typing
 
-PolymarketOrderState = typing.Union[typing.Literal["SUBMITTED", "REJECTED", "RECONCILIATION_REQUIRED"], typing.Any]
+PolymarketOrderState = typing.Union[
+    typing.Literal["SUBMITTED", "REJECTED", "RECONCILIATION_REQUIRED"], typing.Any
+]

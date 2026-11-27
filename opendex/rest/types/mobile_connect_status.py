@@ -2,4 +2,6 @@
 
 import typing
 
-MobileConnectStatus = typing.Union[typing.Literal["PENDING", "CLAIMED", "EXPIRED"], typing.Any]
+MobileConnectStatus = typing.Union[
+    typing.Literal["PENDING", "CLAIMED", "EXPIRED"], typing.Any
+]

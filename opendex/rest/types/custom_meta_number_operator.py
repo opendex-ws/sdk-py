@@ -2,4 +2,6 @@
 
 import typing
 
-CustomMetaNumberOperator = typing.Union[typing.Literal["eq", "gte", "lte", "itemEq", "itemGte", "itemLte"], typing.Any]
+CustomMetaNumberOperator = typing.Union[
+    typing.Literal["eq", "gte", "lte", "itemEq", "itemGte", "itemLte"], typing.Any
+]

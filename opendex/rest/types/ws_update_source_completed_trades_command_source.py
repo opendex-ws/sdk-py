@@ -2,4 +2,6 @@
 
 import typing
 
-WsUpdateSourceCompletedTradesCommandSource = typing.Union[typing.Literal["completedTrades"], typing.Any]
+WsUpdateSourceCompletedTradesCommandSource = typing.Union[
+    typing.Literal["completedTrades"], typing.Any
+]

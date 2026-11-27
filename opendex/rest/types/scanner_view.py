@@ -2,4 +2,6 @@
 
 import typing
 
-ScannerView = typing.Union[typing.Literal["new", "trending", "topVolume", "topGainers"], typing.Any]
+ScannerView = typing.Union[
+    typing.Literal["new", "trending", "topVolume", "topGainers"], typing.Any
+]

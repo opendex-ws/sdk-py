@@ -2,4 +2,6 @@
 
 import typing
 
-WsUpdateSourceTopGainersCommandSource = typing.Union[typing.Literal["topGainers"], typing.Any]
+WsUpdateSourceTopGainersCommandSource = typing.Union[
+    typing.Literal["topGainers"], typing.Any
+]

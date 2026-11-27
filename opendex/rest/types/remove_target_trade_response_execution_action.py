@@ -2,4 +2,6 @@
 
 import typing
 
-RemoveTargetTradeResponseExecutionAction = typing.Union[typing.Literal["REMOVE_TARGET"], typing.Any]
+RemoveTargetTradeResponseExecutionAction = typing.Union[
+    typing.Literal["REMOVE_TARGET"], typing.Any
+]

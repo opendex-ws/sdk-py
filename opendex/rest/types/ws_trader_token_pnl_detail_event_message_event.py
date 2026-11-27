@@ -2,4 +2,6 @@
 
 import typing
 
-WsTraderTokenPnlDetailEventMessageEvent = typing.Union[typing.Literal["TRADER_TOKEN_PNL_DETAIL"], typing.Any]
+WsTraderTokenPnlDetailEventMessageEvent = typing.Union[
+    typing.Literal["TRADER_TOKEN_PNL_DETAIL"], typing.Any
+]

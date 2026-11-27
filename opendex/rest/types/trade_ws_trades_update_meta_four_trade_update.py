@@ -2,4 +2,6 @@
 
 import typing
 
-TradeWsTradesUpdateMetaFourTradeUpdate = typing.Union[typing.Literal["SWAP_CONFIRMED"], typing.Any]
+TradeWsTradesUpdateMetaFourTradeUpdate = typing.Union[
+    typing.Literal["SWAP_CONFIRMED"], typing.Any
+]

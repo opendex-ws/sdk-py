@@ -2,4 +2,6 @@
 
 import typing
 
-WsUpdateSourceCallsCommandType = typing.Union[typing.Literal["update_source"], typing.Any]
+WsUpdateSourceCallsCommandType = typing.Union[
+    typing.Literal["update_source"], typing.Any
+]

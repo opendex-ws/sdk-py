@@ -2,4 +2,6 @@
 
 import typing
 
-WalletWithdrawSignatureModel = typing.Union[typing.Literal["client", "server", "owner_proof"], typing.Any]
+WalletWithdrawSignatureModel = typing.Union[
+    typing.Literal["client", "server", "owner_proof"], typing.Any
+]

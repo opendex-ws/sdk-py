@@ -2,4 +2,6 @@
 
 import typing
 
-TrenchesPhase = typing.Union[typing.Literal["new", "graduating", "graduated"], typing.Any]
+TrenchesPhase = typing.Union[
+    typing.Literal["new", "graduating", "graduated"], typing.Any
+]

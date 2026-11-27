@@ -2,4 +2,6 @@
 
 import typing
 
-WatchlistListTriggerSourceThreeSide = typing.Union[typing.Literal["BUY", "SELL"], typing.Any]
+WatchlistListTriggerSourceThreeSide = typing.Union[
+    typing.Literal["BUY", "SELL"], typing.Any
+]

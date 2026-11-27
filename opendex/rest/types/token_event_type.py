@@ -3,5 +3,8 @@
 import typing
 
 TokenEventType = typing.Union[
-    typing.Literal["Price", "Stats", "Swaps", "Holders", "TopTraders", "Migration", "ChartMarkers"], typing.Any
+    typing.Literal[
+        "Price", "Stats", "Swaps", "Holders", "TopTraders", "Migration", "ChartMarkers"
+    ],
+    typing.Any,
 ]

@@ -2,4 +2,6 @@
 
 import typing
 
-BotsLogsLivecursorParamsStatus = typing.Union[typing.Literal["SUCCESS", "ERROR"], typing.Any]
+BotsLogsLivecursorParamsStatus = typing.Union[
+    typing.Literal["SUCCESS", "ERROR"], typing.Any
+]

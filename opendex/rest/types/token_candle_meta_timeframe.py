@@ -3,5 +3,20 @@
 import typing
 
 TokenCandleMetaTimeframe = typing.Union[
-    typing.Literal["1s", "5s", "15s", "30s", "1m", "5m", "15m", "30m", "1h", "4h", "6h", "12h", "24h"], typing.Any
+    typing.Literal[
+        "1s",
+        "5s",
+        "15s",
+        "30s",
+        "1m",
+        "5m",
+        "15m",
+        "30m",
+        "1h",
+        "4h",
+        "6h",
+        "12h",
+        "24h",
+    ],
+    typing.Any,
 ]

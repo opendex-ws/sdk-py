@@ -2,4 +2,6 @@
 
 import typing
 
-SettingsUpdatedDetailAction = typing.Union[typing.Literal["UPDATE_SETTINGS"], typing.Any]
+SettingsUpdatedDetailAction = typing.Union[
+    typing.Literal["UPDATE_SETTINGS"], typing.Any
+]

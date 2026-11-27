@@ -2,4 +2,6 @@
 
 import typing
 
-CustomSignalGeneratedStringListSchemaType = typing.Union[typing.Literal["array"], typing.Any]
+CustomSignalGeneratedStringListSchemaType = typing.Union[
+    typing.Literal["array"], typing.Any
+]

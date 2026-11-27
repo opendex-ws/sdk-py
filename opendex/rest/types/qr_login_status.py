@@ -3,5 +3,8 @@
 import typing
 
 QrLoginStatus = typing.Union[
-    typing.Literal["new_qr", "success", "password_required", "invalid_password", "error"], typing.Any
+    typing.Literal[
+        "new_qr", "success", "password_required", "invalid_password", "error"
+    ],
+    typing.Any,
 ]

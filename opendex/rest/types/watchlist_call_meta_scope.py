@@ -2,4 +2,6 @@
 
 import typing
 
-WatchlistCallMetaScope = typing.Union[typing.Literal["all", "family", "source"], typing.Any]
+WatchlistCallMetaScope = typing.Union[
+    typing.Literal["all", "family", "source"], typing.Any
+]

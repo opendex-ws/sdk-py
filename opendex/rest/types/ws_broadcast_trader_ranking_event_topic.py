@@ -2,4 +2,6 @@
 
 import typing
 
-WsBroadcastTraderRankingEventTopic = typing.Union[typing.Literal["traders:ranking"], typing.Any]
+WsBroadcastTraderRankingEventTopic = typing.Union[
+    typing.Literal["traders:ranking"], typing.Any
+]

@@ -2,4 +2,6 @@
 
 import typing
 
-WsUpdateSourceBalanceChangesCommandType = typing.Union[typing.Literal["update_source"], typing.Any]
+WsUpdateSourceBalanceChangesCommandType = typing.Union[
+    typing.Literal["update_source"], typing.Any
+]

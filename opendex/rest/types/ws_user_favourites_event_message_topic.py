@@ -2,4 +2,6 @@
 
 import typing
 
-WsUserFavouritesEventMessageTopic = typing.Union[typing.Literal["user:favourites"], typing.Any]
+WsUserFavouritesEventMessageTopic = typing.Union[
+    typing.Literal["user:favourites"], typing.Any
+]

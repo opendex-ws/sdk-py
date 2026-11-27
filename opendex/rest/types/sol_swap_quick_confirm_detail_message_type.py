@@ -2,4 +2,6 @@
 
 import typing
 
-SolSwapQuickConfirmDetailMessageType = typing.Union[typing.Literal["SWAP_QUICK_CONFIRM"], typing.Any]
+SolSwapQuickConfirmDetailMessageType = typing.Union[
+    typing.Literal["SWAP_QUICK_CONFIRM"], typing.Any
+]

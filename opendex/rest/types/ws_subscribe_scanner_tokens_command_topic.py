@@ -2,4 +2,6 @@
 
 import typing
 
-WsSubscribeScannerTokensCommandTopic = typing.Union[typing.Literal["scanner:tokens"], typing.Any]
+WsSubscribeScannerTokensCommandTopic = typing.Union[
+    typing.Literal["scanner:tokens"], typing.Any
+]

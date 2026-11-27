@@ -2,4 +2,6 @@
 
 import typing
 
-WsBroadcastWatchlistCallEventTopicFive = typing.Union[typing.Literal["watchlist:lists"], typing.Any]
+WsBroadcastWatchlistCallEventTopicFive = typing.Union[
+    typing.Literal["watchlist:lists"], typing.Any
+]

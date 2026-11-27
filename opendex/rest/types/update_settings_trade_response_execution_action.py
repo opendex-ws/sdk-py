@@ -2,4 +2,6 @@
 
 import typing
 
-UpdateSettingsTradeResponseExecutionAction = typing.Union[typing.Literal["UPDATE_SETTINGS"], typing.Any]
+UpdateSettingsTradeResponseExecutionAction = typing.Union[
+    typing.Literal["UPDATE_SETTINGS"], typing.Any
+]

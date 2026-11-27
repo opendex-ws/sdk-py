@@ -2,4 +2,6 @@
 
 import typing
 
-WsBroadcastCustomSignalWatchlistRankingEventEvent = typing.Union[typing.Literal["WATCHLIST_RANKING"], typing.Any]
+WsBroadcastCustomSignalWatchlistRankingEventEvent = typing.Union[
+    typing.Literal["WATCHLIST_RANKING"], typing.Any
+]

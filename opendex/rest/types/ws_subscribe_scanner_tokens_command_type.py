@@ -2,4 +2,6 @@
 
 import typing
 
-WsSubscribeScannerTokensCommandType = typing.Union[typing.Literal["subscribe"], typing.Any]
+WsSubscribeScannerTokensCommandType = typing.Union[
+    typing.Literal["subscribe"], typing.Any
+]

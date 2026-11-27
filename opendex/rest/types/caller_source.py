@@ -2,4 +2,7 @@
 
 import typing
 
-CallerSource = typing.Union[typing.Literal["INTEGRATION", "CALLER", "TG", "LIST", "WALLET", "THESIS"], typing.Any]
+CallerSource = typing.Union[
+    typing.Literal["INTEGRATION", "CALLER", "TG", "LIST", "WALLET", "THESIS"],
+    typing.Any,
+]

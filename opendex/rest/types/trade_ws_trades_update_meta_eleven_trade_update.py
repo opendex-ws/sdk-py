@@ -2,4 +2,6 @@
 
 import typing
 
-TradeWsTradesUpdateMetaElevenTradeUpdate = typing.Union[typing.Literal["TARGET_REMOVED"], typing.Any]
+TradeWsTradesUpdateMetaElevenTradeUpdate = typing.Union[
+    typing.Literal["TARGET_REMOVED"], typing.Any
+]

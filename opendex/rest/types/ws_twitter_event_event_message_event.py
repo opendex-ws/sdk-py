@@ -2,4 +2,6 @@
 
 import typing
 
-WsTwitterEventEventMessageEvent = typing.Union[typing.Literal["TWITTER_EVENT"], typing.Any]
+WsTwitterEventEventMessageEvent = typing.Union[
+    typing.Literal["TWITTER_EVENT"], typing.Any
+]

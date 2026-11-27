@@ -2,4 +2,6 @@
 
 import typing
 
-WsBroadcastUserTgStatusEventEvent = typing.Union[typing.Literal["USER_TG_STATUS"], typing.Any]
+WsBroadcastUserTgStatusEventEvent = typing.Union[
+    typing.Literal["USER_TG_STATUS"], typing.Any
+]

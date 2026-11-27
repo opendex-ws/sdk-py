@@ -2,4 +2,6 @@
 
 import typing
 
-WsUserSettingsEventMessageEvent = typing.Union[typing.Literal["USER_SETTINGS"], typing.Any]
+WsUserSettingsEventMessageEvent = typing.Union[
+    typing.Literal["USER_SETTINGS"], typing.Any
+]

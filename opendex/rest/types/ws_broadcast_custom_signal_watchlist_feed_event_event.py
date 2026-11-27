@@ -2,4 +2,6 @@
 
 import typing
 
-WsBroadcastCustomSignalWatchlistFeedEventEvent = typing.Union[typing.Literal["WATCHLIST_FEED"], typing.Any]
+WsBroadcastCustomSignalWatchlistFeedEventEvent = typing.Union[
+    typing.Literal["WATCHLIST_FEED"], typing.Any
+]

@@ -2,4 +2,6 @@
 
 import typing
 
-WsUpdateSourceTgChatsCommandType = typing.Union[typing.Literal["update_source"], typing.Any]
+WsUpdateSourceTgChatsCommandType = typing.Union[
+    typing.Literal["update_source"], typing.Any
+]

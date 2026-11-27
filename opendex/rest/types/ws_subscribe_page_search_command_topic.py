@@ -2,4 +2,6 @@
 
 import typing
 
-WsSubscribePageSearchCommandTopic = typing.Union[typing.Literal["page:search"], typing.Any]
+WsSubscribePageSearchCommandTopic = typing.Union[
+    typing.Literal["page:search"], typing.Any
+]

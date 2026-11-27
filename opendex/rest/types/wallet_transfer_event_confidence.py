@@ -2,4 +2,6 @@
 
 import typing
 
-WalletTransferEventConfidence = typing.Union[typing.Literal["low", "medium", "high"], typing.Any]
+WalletTransferEventConfidence = typing.Union[
+    typing.Literal["low", "medium", "high"], typing.Any
+]

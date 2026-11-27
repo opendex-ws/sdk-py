@@ -2,4 +2,6 @@
 
 import typing
 
-QrLoginPasswordRequiredEventEventType = typing.Union[typing.Literal["password_required"], typing.Any]
+QrLoginPasswordRequiredEventEventType = typing.Union[
+    typing.Literal["password_required"], typing.Any
+]

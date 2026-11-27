@@ -2,4 +2,6 @@
 
 import typing
 
-WsTradePresetsEventMessageEvent = typing.Union[typing.Literal["TRADE_PRESETS"], typing.Any]
+WsTradePresetsEventMessageEvent = typing.Union[
+    typing.Literal["TRADE_PRESETS"], typing.Any
+]

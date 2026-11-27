@@ -2,4 +2,6 @@
 
 import typing
 
-PendingTradeSwapRowStatus = typing.Union[typing.Literal["PENDING", "SUBMITTED"], typing.Any]
+PendingTradeSwapRowStatus = typing.Union[
+    typing.Literal["PENDING", "SUBMITTED"], typing.Any
+]

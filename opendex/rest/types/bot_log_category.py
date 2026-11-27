@@ -2,4 +2,6 @@
 
 import typing
 
-BotLogCategory = typing.Union[typing.Literal["CONFIG", "SOURCE_EVENT", "EXECUTION", "SYSTEM"], typing.Any]
+BotLogCategory = typing.Union[
+    typing.Literal["CONFIG", "SOURCE_EVENT", "EXECUTION", "SYSTEM"], typing.Any
+]

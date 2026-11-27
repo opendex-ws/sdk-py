@@ -2,4 +2,6 @@
 
 import typing
 
-TransferAddressDetailsEntityType = typing.Union[typing.Literal["slot", "external"], typing.Any]
+TransferAddressDetailsEntityType = typing.Union[
+    typing.Literal["slot", "external"], typing.Any
+]

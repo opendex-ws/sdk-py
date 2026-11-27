@@ -2,4 +2,6 @@
 
 import typing
 
-WsUpdateSourceCommissionsSummaryCommandType = typing.Union[typing.Literal["update_source"], typing.Any]
+WsUpdateSourceCommissionsSummaryCommandType = typing.Union[
+    typing.Literal["update_source"], typing.Any
+]

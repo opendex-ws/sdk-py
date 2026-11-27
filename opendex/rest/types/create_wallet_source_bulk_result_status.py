@@ -3,5 +3,6 @@
 import typing
 
 CreateWalletSourceBulkResultStatus = typing.Union[
-    typing.Literal["CREATED", "ALREADY_EXISTS", "DUPLICATE_INPUT", "INVALID", "FAILED"], typing.Any
+    typing.Literal["CREATED", "ALREADY_EXISTS", "DUPLICATE_INPUT", "INVALID", "FAILED"],
+    typing.Any,
 ]

@@ -2,4 +2,6 @@
 
 import typing
 
-WsBroadcastLabeledWalletSwapEventEvent = typing.Union[typing.Literal["LABELED_WALLET_SWAP"], typing.Any]
+WsBroadcastLabeledWalletSwapEventEvent = typing.Union[
+    typing.Literal["LABELED_WALLET_SWAP"], typing.Any
+]

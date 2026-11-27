@@ -2,4 +2,6 @@
 
 import typing
 
-RingAssetFilter = typing.Union[typing.Literal["all", "sol", "usdc", "other"], typing.Any]
+RingAssetFilter = typing.Union[
+    typing.Literal["all", "sol", "usdc", "other"], typing.Any
+]

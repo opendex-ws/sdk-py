@@ -2,4 +2,6 @@
 
 import typing
 
-WsWatchlistSourcesEventMessageEvent = typing.Union[typing.Literal["WATCHLIST_SOURCES"], typing.Any]
+WsWatchlistSourcesEventMessageEvent = typing.Union[
+    typing.Literal["WATCHLIST_SOURCES"], typing.Any
+]

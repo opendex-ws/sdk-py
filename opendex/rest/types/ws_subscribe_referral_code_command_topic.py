@@ -2,4 +2,6 @@
 
 import typing
 
-WsSubscribeReferralCodeCommandTopic = typing.Union[typing.Literal["referral:code"], typing.Any]
+WsSubscribeReferralCodeCommandTopic = typing.Union[
+    typing.Literal["referral:code"], typing.Any
+]

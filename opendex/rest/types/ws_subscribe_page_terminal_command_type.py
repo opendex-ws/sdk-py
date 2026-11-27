@@ -2,4 +2,6 @@
 
 import typing
 
-WsSubscribePageTerminalCommandType = typing.Union[typing.Literal["subscribe"], typing.Any]
+WsSubscribePageTerminalCommandType = typing.Union[
+    typing.Literal["subscribe"], typing.Any
+]

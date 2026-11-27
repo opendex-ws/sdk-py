@@ -2,4 +2,6 @@
 
 import typing
 
-WsUpdateSourceTopVolumeCommandSource = typing.Union[typing.Literal["topVolume"], typing.Any]
+WsUpdateSourceTopVolumeCommandSource = typing.Union[
+    typing.Literal["topVolume"], typing.Any
+]

@@ -2,4 +2,6 @@
 
 import typing
 
-WsSubscribeTokenChartMarkersCommandType = typing.Union[typing.Literal["subscribe"], typing.Any]
+WsSubscribeTokenChartMarkersCommandType = typing.Union[
+    typing.Literal["subscribe"], typing.Any
+]

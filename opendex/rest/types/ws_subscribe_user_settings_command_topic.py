@@ -2,4 +2,6 @@
 
 import typing
 
-WsSubscribeUserSettingsCommandTopic = typing.Union[typing.Literal["user:settings"], typing.Any]
+WsSubscribeUserSettingsCommandTopic = typing.Union[
+    typing.Literal["user:settings"], typing.Any
+]

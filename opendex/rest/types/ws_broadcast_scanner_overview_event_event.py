@@ -2,4 +2,6 @@
 
 import typing
 
-WsBroadcastScannerOverviewEventEvent = typing.Union[typing.Literal["SCANNER_OVERVIEW"], typing.Any]
+WsBroadcastScannerOverviewEventEvent = typing.Union[
+    typing.Literal["SCANNER_OVERVIEW"], typing.Any
+]

@@ -3,5 +3,8 @@
 import typing
 
 MarketplaceView = typing.Union[
-    typing.Literal["PUBLIC", "ACTIVE", "SAVED", "OWNED", "PUBLISHED_OWNED", "PRIVATE_OWNED"], typing.Any
+    typing.Literal[
+        "PUBLIC", "ACTIVE", "SAVED", "OWNED", "PUBLISHED_OWNED", "PRIVATE_OWNED"
+    ],
+    typing.Any,
 ]

@@ -2,4 +2,6 @@
 
 import typing
 
-WsUserDepositEventMessageEvent = typing.Union[typing.Literal["USER_DEPOSIT"], typing.Any]
+WsUserDepositEventMessageEvent = typing.Union[
+    typing.Literal["USER_DEPOSIT"], typing.Any
+]

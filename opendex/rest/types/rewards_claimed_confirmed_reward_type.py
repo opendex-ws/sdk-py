@@ -2,4 +2,6 @@
 
 import typing
 
-RewardsClaimedConfirmedRewardType = typing.Union[typing.Literal["AFFILIATE", "CASHBACK"], typing.Any]
+RewardsClaimedConfirmedRewardType = typing.Union[
+    typing.Literal["AFFILIATE", "CASHBACK"], typing.Any
+]

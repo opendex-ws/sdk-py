@@ -2,4 +2,6 @@
 
 import typing
 
-WsSubscribePageTradingCommandTopic = typing.Union[typing.Literal["page:trading"], typing.Any]
+WsSubscribePageTradingCommandTopic = typing.Union[
+    typing.Literal["page:trading"], typing.Any
+]

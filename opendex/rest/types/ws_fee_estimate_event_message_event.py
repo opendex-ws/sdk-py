@@ -2,4 +2,6 @@
 
 import typing
 
-WsFeeEstimateEventMessageEvent = typing.Union[typing.Literal["FEE_ESTIMATE"], typing.Any]
+WsFeeEstimateEventMessageEvent = typing.Union[
+    typing.Literal["FEE_ESTIMATE"], typing.Any
+]

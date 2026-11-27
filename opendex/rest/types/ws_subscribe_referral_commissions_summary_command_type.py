@@ -2,4 +2,6 @@
 
 import typing
 
-WsSubscribeReferralCommissionsSummaryCommandType = typing.Union[typing.Literal["subscribe"], typing.Any]
+WsSubscribeReferralCommissionsSummaryCommandType = typing.Union[
+    typing.Literal["subscribe"], typing.Any
+]

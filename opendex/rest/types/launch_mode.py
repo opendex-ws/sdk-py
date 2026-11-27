@@ -2,4 +2,6 @@
 
 import typing
 
-LaunchMode = typing.Union[typing.Literal["DIRECT_POOL", "BONDING_CURVE", "AUCTION"], typing.Any]
+LaunchMode = typing.Union[
+    typing.Literal["DIRECT_POOL", "BONDING_CURVE", "AUCTION"], typing.Any
+]

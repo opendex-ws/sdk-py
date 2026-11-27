@@ -2,4 +2,6 @@
 
 import typing
 
-WsUpdateSourceBalanceChangesCommandSource = typing.Union[typing.Literal["balanceChanges"], typing.Any]
+WsUpdateSourceBalanceChangesCommandSource = typing.Union[
+    typing.Literal["balanceChanges"], typing.Any
+]

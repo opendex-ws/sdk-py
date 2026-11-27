@@ -2,4 +2,6 @@
 
 import typing
 
-WsVenueFundingStatusEventMessageEvent = typing.Union[typing.Literal["VENUE_FUNDING_STATUS"], typing.Any]
+WsVenueFundingStatusEventMessageEvent = typing.Union[
+    typing.Literal["VENUE_FUNDING_STATUS"], typing.Any
+]

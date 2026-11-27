@@ -2,4 +2,6 @@
 
 import typing
 
-WsUpdateSourceDevTokensCommandSource = typing.Union[typing.Literal["devTokens"], typing.Any]
+WsUpdateSourceDevTokensCommandSource = typing.Union[
+    typing.Literal["devTokens"], typing.Any
+]

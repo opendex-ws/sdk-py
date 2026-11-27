@@ -3,5 +3,8 @@
 import typing
 
 ProfileReceiptSoldAfterPost = typing.Union[
-    typing.Literal["BEFORE_POST", "UNDER_1H", "UNDER_24H", "UNDER_7D", "LATER", "NEVER"], typing.Any
+    typing.Literal[
+        "BEFORE_POST", "UNDER_1H", "UNDER_24H", "UNDER_7D", "LATER", "NEVER"
+    ],
+    typing.Any,
 ]

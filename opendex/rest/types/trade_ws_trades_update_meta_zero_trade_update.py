@@ -2,4 +2,6 @@
 
 import typing
 
-TradeWsTradesUpdateMetaZeroTradeUpdate = typing.Union[typing.Literal["BUY_CREATED"], typing.Any]
+TradeWsTradesUpdateMetaZeroTradeUpdate = typing.Union[
+    typing.Literal["BUY_CREATED"], typing.Any
+]

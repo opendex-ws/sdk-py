@@ -2,4 +2,6 @@
 
 import typing
 
-WsBroadcastTokenHolderCountEventEvent = typing.Union[typing.Literal["TOKEN_HOLDER_COUNT"], typing.Any]
+WsBroadcastTokenHolderCountEventEvent = typing.Union[
+    typing.Literal["TOKEN_HOLDER_COUNT"], typing.Any
+]

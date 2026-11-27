@@ -2,4 +2,6 @@
 
 import typing
 
-WsBroadcastReferralCodeEventEvent = typing.Union[typing.Literal["REFERRAL_CODE"], typing.Any]
+WsBroadcastReferralCodeEventEvent = typing.Union[
+    typing.Literal["REFERRAL_CODE"], typing.Any
+]

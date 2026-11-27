@@ -1465,6 +1465,7 @@ REST_OPERATIONS: dict[str, dict] = json.loads(r'''
       "kind",
       "asset",
       "minAmount",
+      "maxAmount",
       "wallet",
       "hideBots",
       "from",
@@ -1481,7 +1482,8 @@ REST_OPERATIONS: dict[str, dict] = json.loads(r'''
     "pathParams": [],
     "queryParams": [
       "from",
-      "to"
+      "to",
+      "hideBots"
     ],
     "body": false,
     "contentType": null
@@ -1492,7 +1494,8 @@ REST_OPERATIONS: dict[str, dict] = json.loads(r'''
     "pathParams": [],
     "queryParams": [
       "from",
-      "to"
+      "to",
+      "hideBots"
     ],
     "body": false,
     "contentType": null
@@ -1504,7 +1507,26 @@ REST_OPERATIONS: dict[str, dict] = json.loads(r'''
     "queryParams": [
       "from",
       "to",
-      "minLabel"
+      "minLabel",
+      "hideBots"
+    ],
+    "body": false,
+    "contentType": null
+  },
+  "rings_overview": {
+    "method": "GET",
+    "path": "/v2/rings/overview",
+    "pathParams": [],
+    "queryParams": [
+      "range",
+      "from",
+      "to",
+      "hideBots",
+      "kind",
+      "asset",
+      "wallet",
+      "minAmount",
+      "maxAmount"
     ],
     "body": false,
     "contentType": null
@@ -1516,7 +1538,8 @@ REST_OPERATIONS: dict[str, dict] = json.loads(r'''
     "queryParams": [
       "from",
       "to",
-      "limit"
+      "limit",
+      "hideBots"
     ],
     "body": false,
     "contentType": null
@@ -1528,7 +1551,8 @@ REST_OPERATIONS: dict[str, dict] = json.loads(r'''
     "queryParams": [
       "from",
       "to",
-      "limit"
+      "limit",
+      "hideBots"
     ],
     "body": false,
     "contentType": null
@@ -1553,7 +1577,8 @@ REST_OPERATIONS: dict[str, dict] = json.loads(r'''
     "queryParams": [
       "from",
       "to",
-      "asset"
+      "asset",
+      "hideBots"
     ],
     "body": false,
     "contentType": null

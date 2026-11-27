@@ -2,4 +2,6 @@
 
 import typing
 
-WsSubscribePegPricesCommandTopic = typing.Union[typing.Literal["peg-prices"], typing.Any]
+WsSubscribePegPricesCommandTopic = typing.Union[
+    typing.Literal["peg-prices"], typing.Any
+]

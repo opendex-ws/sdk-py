@@ -2,4 +2,6 @@
 
 import typing
 
-WsSubscribeWalletsPersonalCommandTopic = typing.Union[typing.Literal["wallets:personal"], typing.Any]
+WsSubscribeWalletsPersonalCommandTopic = typing.Union[
+    typing.Literal["wallets:personal"], typing.Any
+]

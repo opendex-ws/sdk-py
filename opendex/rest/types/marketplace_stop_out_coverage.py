@@ -2,4 +2,6 @@
 
 import typing
 
-MarketplaceStopOutCoverage = typing.Union[typing.Literal["PENDING", "INCOMPLETE", "COMPLETE"], typing.Any]
+MarketplaceStopOutCoverage = typing.Union[
+    typing.Literal["PENDING", "INCOMPLETE", "COMPLETE"], typing.Any
+]

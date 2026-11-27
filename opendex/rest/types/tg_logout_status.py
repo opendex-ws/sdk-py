@@ -2,4 +2,6 @@
 
 import typing
 
-TgLogoutStatus = typing.Union[typing.Literal["LOGOUT_SUCCESS", "NOT_LOGGED_IN"], typing.Any]
+TgLogoutStatus = typing.Union[
+    typing.Literal["LOGOUT_SUCCESS", "NOT_LOGGED_IN"], typing.Any
+]

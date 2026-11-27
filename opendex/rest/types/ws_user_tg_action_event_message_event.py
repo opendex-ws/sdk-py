@@ -2,4 +2,6 @@
 
 import typing
 
-WsUserTgActionEventMessageEvent = typing.Union[typing.Literal["USER_TG_ACTION"], typing.Any]
+WsUserTgActionEventMessageEvent = typing.Union[
+    typing.Literal["USER_TG_ACTION"], typing.Any
+]

@@ -2,4 +2,6 @@
 
 import typing
 
-CustomSignalGeneratedStringSchemaType = typing.Union[typing.Literal["string"], typing.Any]
+CustomSignalGeneratedStringSchemaType = typing.Union[
+    typing.Literal["string"], typing.Any
+]

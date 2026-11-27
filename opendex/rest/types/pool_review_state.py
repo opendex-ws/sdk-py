@@ -2,4 +2,6 @@
 
 import typing
 
-PoolReviewState = typing.Union[typing.Literal["UNKNOWN", "REVIEWED", "UNSAFE"], typing.Any]
+PoolReviewState = typing.Union[
+    typing.Literal["UNKNOWN", "REVIEWED", "UNSAFE"], typing.Any
+]

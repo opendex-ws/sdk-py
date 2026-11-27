@@ -2,4 +2,6 @@
 
 import typing
 
-CustomSignalGeneratedBooleanSchemaType = typing.Union[typing.Literal["boolean"], typing.Any]
+CustomSignalGeneratedBooleanSchemaType = typing.Union[
+    typing.Literal["boolean"], typing.Any
+]

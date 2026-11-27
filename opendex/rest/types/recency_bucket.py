@@ -2,4 +2,6 @@
 
 import typing
 
-RecencyBucket = typing.Union[typing.Literal["UNDER_1H", "UNDER_24H", "UNDER_7D", "OLDER"], typing.Any]
+RecencyBucket = typing.Union[
+    typing.Literal["UNDER_1H", "UNDER_24H", "UNDER_7D", "OLDER"], typing.Any
+]

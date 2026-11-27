@@ -2,4 +2,6 @@
 
 import typing
 
-TraderTokenPnlSnapshotTimeRange = typing.Union[typing.Literal["ONE_HOUR", "ONE_DAY", "NINETY_DAY"], typing.Any]
+TraderTokenPnlSnapshotTimeRange = typing.Union[
+    typing.Literal["ONE_HOUR", "ONE_DAY", "NINETY_DAY"], typing.Any
+]

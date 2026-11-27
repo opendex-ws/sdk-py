@@ -2,4 +2,6 @@
 
 import typing
 
-CustomSignalWatchlistRankItemTimeframe = typing.Union[typing.Literal["1d", "3d", "7d", "30d"], typing.Any]
+CustomSignalWatchlistRankItemTimeframe = typing.Union[
+    typing.Literal["1d", "3d", "7d", "30d"], typing.Any
+]

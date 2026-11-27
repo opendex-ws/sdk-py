@@ -2,4 +2,6 @@
 
 import typing
 
-WsUserTradesUpdateEventMessageMetaTradeUpdate = typing.Union[typing.Literal["TRADE_CANCEL_CONFIRMED"], typing.Any]
+WsUserTradesUpdateEventMessageMetaTradeUpdate = typing.Union[
+    typing.Literal["TRADE_CANCEL_CONFIRMED"], typing.Any
+]

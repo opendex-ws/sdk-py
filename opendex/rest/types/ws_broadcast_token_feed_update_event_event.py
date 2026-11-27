@@ -2,4 +2,6 @@
 
 import typing
 
-WsBroadcastTokenFeedUpdateEventEvent = typing.Union[typing.Literal["TOKEN_FEED_UPDATE"], typing.Any]
+WsBroadcastTokenFeedUpdateEventEvent = typing.Union[
+    typing.Literal["TOKEN_FEED_UPDATE"], typing.Any
+]

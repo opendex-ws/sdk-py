@@ -2,4 +2,6 @@
 
 import typing
 
-FundingLabelEvidenceEntityType = typing.Union[typing.Literal["cex", "bridge", "dex", "service", "unknown"], typing.Any]
+FundingLabelEvidenceEntityType = typing.Union[
+    typing.Literal["cex", "bridge", "dex", "service", "unknown"], typing.Any
+]

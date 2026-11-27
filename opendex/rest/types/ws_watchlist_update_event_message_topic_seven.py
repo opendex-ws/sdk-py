@@ -2,4 +2,6 @@
 
 import typing
 
-WsWatchlistUpdateEventMessageTopicSeven = typing.Union[typing.Literal["watchlist:wallets"], typing.Any]
+WsWatchlistUpdateEventMessageTopicSeven = typing.Union[
+    typing.Literal["watchlist:wallets"], typing.Any
+]

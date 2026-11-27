@@ -2,4 +2,6 @@
 
 import typing
 
-WalletTransferEventDirection = typing.Union[typing.Literal["incoming", "outgoing", "selfTransfer"], typing.Any]
+WalletTransferEventDirection = typing.Union[
+    typing.Literal["incoming", "outgoing", "selfTransfer"], typing.Any
+]

@@ -2,4 +2,6 @@
 
 import typing
 
-TradeWsUpdateMetaEightTradeUpdate = typing.Union[typing.Literal["SETTINGS_UPDATED"], typing.Any]
+TradeWsUpdateMetaEightTradeUpdate = typing.Union[
+    typing.Literal["SETTINGS_UPDATED"], typing.Any
+]

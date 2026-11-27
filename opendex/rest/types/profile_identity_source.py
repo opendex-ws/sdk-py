@@ -2,4 +2,6 @@
 
 import typing
 
-ProfileIdentitySource = typing.Union[typing.Literal["FOMO", "PUMPFUN", "KOL"], typing.Any]
+ProfileIdentitySource = typing.Union[
+    typing.Literal["FOMO", "PUMPFUN", "KOL"], typing.Any
+]

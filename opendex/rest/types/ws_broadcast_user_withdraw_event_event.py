@@ -2,4 +2,6 @@
 
 import typing
 
-WsBroadcastUserWithdrawEventEvent = typing.Union[typing.Literal["USER_WITHDRAW"], typing.Any]
+WsBroadcastUserWithdrawEventEvent = typing.Union[
+    typing.Literal["USER_WITHDRAW"], typing.Any
+]

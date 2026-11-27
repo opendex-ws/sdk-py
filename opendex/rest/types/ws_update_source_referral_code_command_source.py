@@ -2,4 +2,6 @@
 
 import typing
 
-WsUpdateSourceReferralCodeCommandSource = typing.Union[typing.Literal["referralCode"], typing.Any]
+WsUpdateSourceReferralCodeCommandSource = typing.Union[
+    typing.Literal["referralCode"], typing.Any
+]

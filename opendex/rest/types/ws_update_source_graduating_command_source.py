@@ -2,4 +2,6 @@
 
 import typing
 
-WsUpdateSourceGraduatingCommandSource = typing.Union[typing.Literal["graduating"], typing.Any]
+WsUpdateSourceGraduatingCommandSource = typing.Union[
+    typing.Literal["graduating"], typing.Any
+]

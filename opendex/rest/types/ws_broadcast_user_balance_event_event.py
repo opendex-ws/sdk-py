@@ -2,4 +2,6 @@
 
 import typing
 
-WsBroadcastUserBalanceEventEvent = typing.Union[typing.Literal["USER_BALANCE"], typing.Any]
+WsBroadcastUserBalanceEventEvent = typing.Union[
+    typing.Literal["USER_BALANCE"], typing.Any
+]

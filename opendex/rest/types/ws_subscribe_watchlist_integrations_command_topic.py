@@ -2,4 +2,6 @@
 
 import typing
 
-WsSubscribeWatchlistIntegrationsCommandTopic = typing.Union[typing.Literal["watchlist:integrations"], typing.Any]
+WsSubscribeWatchlistIntegrationsCommandTopic = typing.Union[
+    typing.Literal["watchlist:integrations"], typing.Any
+]

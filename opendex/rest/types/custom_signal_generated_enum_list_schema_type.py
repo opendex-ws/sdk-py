@@ -2,4 +2,6 @@
 
 import typing
 
-CustomSignalGeneratedEnumListSchemaType = typing.Union[typing.Literal["array"], typing.Any]
+CustomSignalGeneratedEnumListSchemaType = typing.Union[
+    typing.Literal["array"], typing.Any
+]

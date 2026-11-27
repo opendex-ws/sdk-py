@@ -2,4 +2,6 @@
 
 import typing
 
-CustomSignalGeneratedNumberSchemaType = typing.Union[typing.Literal["number"], typing.Any]
+CustomSignalGeneratedNumberSchemaType = typing.Union[
+    typing.Literal["number"], typing.Any
+]

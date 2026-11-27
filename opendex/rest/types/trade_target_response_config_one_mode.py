@@ -2,4 +2,6 @@
 
 import typing
 
-TradeTargetResponseConfigOneMode = typing.Union[typing.Literal["NORMAL", "TRAILING"], typing.Any]
+TradeTargetResponseConfigOneMode = typing.Union[
+    typing.Literal["NORMAL", "TRAILING"], typing.Any
+]

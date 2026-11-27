@@ -2,4 +2,6 @@
 
 import typing
 
-WsBroadcastTradeQuoteEventEvent = typing.Union[typing.Literal["TRADE_QUOTE"], typing.Any]
+WsBroadcastTradeQuoteEventEvent = typing.Union[
+    typing.Literal["TRADE_QUOTE"], typing.Any
+]

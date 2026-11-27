@@ -2,4 +2,6 @@
 
 import typing
 
-ProfileConfidence = typing.Union[typing.Literal["SWAP_VERIFIED", "PLATFORM_WALLET", "LABEL_ONLY"], typing.Any]
+ProfileConfidence = typing.Union[
+    typing.Literal["SWAP_VERIFIED", "PLATFORM_WALLET", "LABEL_ONLY"], typing.Any
+]

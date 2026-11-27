@@ -2,4 +2,6 @@
 
 import typing
 
-WsUserTradeUpdateEventMessageMetaTradeUpdate = typing.Union[typing.Literal["SWAP_QUICK_CONFIRM"], typing.Any]
+WsUserTradeUpdateEventMessageMetaTradeUpdate = typing.Union[
+    typing.Literal["SWAP_QUICK_CONFIRM"], typing.Any
+]

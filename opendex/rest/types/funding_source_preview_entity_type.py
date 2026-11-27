@@ -2,4 +2,6 @@
 
 import typing
 
-FundingSourcePreviewEntityType = typing.Union[typing.Literal["cex", "bridge", "dex", "service", "unknown"], typing.Any]
+FundingSourcePreviewEntityType = typing.Union[
+    typing.Literal["cex", "bridge", "dex", "service", "unknown"], typing.Any
+]

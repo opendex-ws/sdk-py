@@ -71,7 +71,9 @@ def _requires_conversion(type_: typing.Any) -> bool:
     return cached
 
 
-def _compute_requires_conversion(type_: typing.Any, seen: typing.Set[typing.Any]) -> bool:
+def _compute_requires_conversion(
+    type_: typing.Any, seen: typing.Set[typing.Any]
+) -> bool:
     clean_type = _remove_annotations(type_)
 
     try:
@@ -83,16 +85,21 @@ def _compute_requires_conversion(type_: typing.Any, seen: typing.Set[typing.Any]
         pass
 
     # Models / TypedDicts: a field alias here means we must dealias; otherwise recurse into fields.
-    if (inspect.isclass(clean_type) and issubclass(clean_type, pydantic.BaseModel)) or typing_extensions.is_typeddict(
-        clean_type
-    ):
+    if (
+        inspect.isclass(clean_type) and issubclass(clean_type, pydantic.BaseModel)
+    ) or typing_extensions.is_typeddict(clean_type):
         annotations = _get_cached_type_hints(clean_type)
         if _get_alias_to_field_name(annotations):
             return True
-        return any(_compute_requires_conversion(hint, seen) for hint in annotations.values())
+        return any(
+            _compute_requires_conversion(hint, seen) for hint in annotations.values()
+        )
 
     # Containers / unions: recurse into the type arguments (List/Set/Sequence/Dict/Union/etc.).
-    return any(_compute_requires_conversion(arg, seen) for arg in typing_extensions.get_args(clean_type))
+    return any(
+        _compute_requires_conversion(arg, seen)
+        for arg in typing_extensions.get_args(clean_type)
+    )
 
 
 def convert_and_respect_annotation_metadata(
@@ -143,7 +150,9 @@ def convert_and_respect_annotation_metadata(
     ):
         return _convert_mapping(object_, clean_type, direction)
     # TypedDicts
-    if typing_extensions.is_typeddict(clean_type) and isinstance(object_, typing.Mapping):
+    if typing_extensions.is_typeddict(clean_type) and isinstance(
+        object_, typing.Mapping
+    ):
         return _convert_mapping(object_, clean_type, direction)
 
     if (
@@ -256,8 +265,10 @@ def _convert_mapping(
                 object_=value, annotation=type_, direction=direction
             )
         else:
-            converted_object[_alias_key(key, type_, direction, aliases_to_field_names)] = (
-                convert_and_respect_annotation_metadata(object_=value, annotation=type_, direction=direction)
+            converted_object[
+                _alias_key(key, type_, direction, aliases_to_field_names)
+            ] = convert_and_respect_annotation_metadata(
+                object_=value, annotation=type_, direction=direction
             )
     return converted_object
 

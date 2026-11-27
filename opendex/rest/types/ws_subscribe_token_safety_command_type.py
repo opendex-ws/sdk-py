@@ -2,4 +2,6 @@
 
 import typing
 
-WsSubscribeTokenSafetyCommandType = typing.Union[typing.Literal["subscribe"], typing.Any]
+WsSubscribeTokenSafetyCommandType = typing.Union[
+    typing.Literal["subscribe"], typing.Any
+]

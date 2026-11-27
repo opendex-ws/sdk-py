@@ -2,4 +2,6 @@
 
 import typing
 
-TraderOverviewTimeRange = typing.Union[typing.Literal["ONE_DAY", "SEVEN_DAY", "THIRTY_DAY", "NINETY_DAY"], typing.Any]
+TraderOverviewTimeRange = typing.Union[
+    typing.Literal["ONE_DAY", "SEVEN_DAY", "THIRTY_DAY", "NINETY_DAY"], typing.Any
+]

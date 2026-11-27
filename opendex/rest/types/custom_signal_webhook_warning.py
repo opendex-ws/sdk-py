@@ -2,4 +2,6 @@
 
 import typing
 
-CustomSignalWebhookWarning = typing.Union[typing.Literal["callerAvatarUpdateFailed"], typing.Any]
+CustomSignalWebhookWarning = typing.Union[
+    typing.Literal["callerAvatarUpdateFailed"], typing.Any
+]

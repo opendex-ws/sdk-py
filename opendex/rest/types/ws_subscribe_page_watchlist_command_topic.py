@@ -2,4 +2,6 @@
 
 import typing
 
-WsSubscribePageWatchlistCommandTopic = typing.Union[typing.Literal["page:watchlist"], typing.Any]
+WsSubscribePageWatchlistCommandTopic = typing.Union[
+    typing.Literal["page:watchlist"], typing.Any
+]

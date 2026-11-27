@@ -2,4 +2,6 @@
 
 import typing
 
-RingFeedRowKind = typing.Union[typing.Literal["deposit", "withdrawal", "transfer"], typing.Any]
+RingFeedRowKind = typing.Union[
+    typing.Literal["deposit", "withdrawal", "transfer"], typing.Any
+]

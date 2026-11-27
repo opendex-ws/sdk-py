@@ -2,4 +2,6 @@
 
 import typing
 
-WsUpdateSourceGraduatedCommandType = typing.Union[typing.Literal["update_source"], typing.Any]
+WsUpdateSourceGraduatedCommandType = typing.Union[
+    typing.Literal["update_source"], typing.Any
+]

@@ -2,4 +2,6 @@
 
 import typing
 
-WalletWithdrawConfirmStatus = typing.Union[typing.Literal["confirmed", "pending"], typing.Any]
+WalletWithdrawConfirmStatus = typing.Union[
+    typing.Literal["confirmed", "pending"], typing.Any
+]

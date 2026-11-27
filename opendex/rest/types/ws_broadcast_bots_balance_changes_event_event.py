@@ -2,4 +2,6 @@
 
 import typing
 
-WsBroadcastBotsBalanceChangesEventEvent = typing.Union[typing.Literal["BOTS_BALANCE_CHANGES"], typing.Any]
+WsBroadcastBotsBalanceChangesEventEvent = typing.Union[
+    typing.Literal["BOTS_BALANCE_CHANGES"], typing.Any
+]

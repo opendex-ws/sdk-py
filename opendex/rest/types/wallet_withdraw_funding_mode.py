@@ -2,4 +2,6 @@
 
 import typing
 
-WalletWithdrawFundingMode = typing.Union[typing.Literal["wallet", "sponsored"], typing.Any]
+WalletWithdrawFundingMode = typing.Union[
+    typing.Literal["wallet", "sponsored"], typing.Any
+]

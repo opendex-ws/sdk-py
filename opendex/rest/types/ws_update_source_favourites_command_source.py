@@ -2,4 +2,6 @@
 
 import typing
 
-WsUpdateSourceFavouritesCommandSource = typing.Union[typing.Literal["favourites"], typing.Any]
+WsUpdateSourceFavouritesCommandSource = typing.Union[
+    typing.Literal["favourites"], typing.Any
+]

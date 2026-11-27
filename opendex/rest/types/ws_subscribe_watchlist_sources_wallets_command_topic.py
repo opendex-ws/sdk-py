@@ -2,4 +2,6 @@
 
 import typing
 
-WsSubscribeWatchlistSourcesWalletsCommandTopic = typing.Union[typing.Literal["watchlist:sources:wallets"], typing.Any]
+WsSubscribeWatchlistSourcesWalletsCommandTopic = typing.Union[
+    typing.Literal["watchlist:sources:wallets"], typing.Any
+]

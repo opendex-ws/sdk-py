@@ -2,4 +2,6 @@
 
 import typing
 
-WsUserTradeUpdateErrorEventMessageMetaTradeUpdate = typing.Union[typing.Literal["TRADE_UPDATE_ERROR"], typing.Any]
+WsUserTradeUpdateErrorEventMessageMetaTradeUpdate = typing.Union[
+    typing.Literal["TRADE_UPDATE_ERROR"], typing.Any
+]

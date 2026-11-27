@@ -2,4 +2,6 @@
 
 import typing
 
-WatchlistSourceIdentityZeroType = typing.Union[typing.Literal["INTEGRATION"], typing.Any]
+WatchlistSourceIdentityZeroType = typing.Union[
+    typing.Literal["INTEGRATION"], typing.Any
+]

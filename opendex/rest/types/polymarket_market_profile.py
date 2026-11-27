@@ -2,4 +2,6 @@
 
 import typing
 
-PolymarketMarketProfile = typing.Union[typing.Literal["normal", "neg_risk", "v2"], typing.Any]
+PolymarketMarketProfile = typing.Union[
+    typing.Literal["normal", "neg_risk", "v2"], typing.Any
+]

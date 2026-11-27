@@ -2,4 +2,6 @@
 
 import typing
 
-WsUpdateSourceSourcesWalletsCommandSource = typing.Union[typing.Literal["sources.wallets"], typing.Any]
+WsUpdateSourceSourcesWalletsCommandSource = typing.Union[
+    typing.Literal["sources.wallets"], typing.Any
+]

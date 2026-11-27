@@ -2,4 +2,6 @@
 
 import typing
 
-WsSubscribeBotsBalanceChangesCommandType = typing.Union[typing.Literal["subscribe"], typing.Any]
+WsSubscribeBotsBalanceChangesCommandType = typing.Union[
+    typing.Literal["subscribe"], typing.Any
+]

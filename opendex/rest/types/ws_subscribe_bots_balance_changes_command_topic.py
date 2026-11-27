@@ -2,4 +2,6 @@
 
 import typing
 
-WsSubscribeBotsBalanceChangesCommandTopic = typing.Union[typing.Literal["bots:balance-changes"], typing.Any]
+WsSubscribeBotsBalanceChangesCommandTopic = typing.Union[
+    typing.Literal["bots:balance-changes"], typing.Any
+]

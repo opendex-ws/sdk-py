@@ -2,4 +2,6 @@
 
 import typing
 
-ScannerWsMetaView = typing.Union[typing.Literal["new", "trending", "topVolume", "topGainers"], typing.Any]
+ScannerWsMetaView = typing.Union[
+    typing.Literal["new", "trending", "topVolume", "topGainers"], typing.Any
+]

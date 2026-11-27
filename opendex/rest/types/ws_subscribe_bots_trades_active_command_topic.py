@@ -2,4 +2,6 @@
 
 import typing
 
-WsSubscribeBotsTradesActiveCommandTopic = typing.Union[typing.Literal["bots:trades:active"], typing.Any]
+WsSubscribeBotsTradesActiveCommandTopic = typing.Union[
+    typing.Literal["bots:trades:active"], typing.Any
+]

@@ -2,4 +2,6 @@
 
 import typing
 
-WsUpdateSourceSourcesTgCommandSource = typing.Union[typing.Literal["sources.tg"], typing.Any]
+WsUpdateSourceSourcesTgCommandSource = typing.Union[
+    typing.Literal["sources.tg"], typing.Any
+]

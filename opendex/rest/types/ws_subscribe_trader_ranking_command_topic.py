@@ -2,4 +2,6 @@
 
 import typing
 
-WsSubscribeTraderRankingCommandTopic = typing.Union[typing.Literal["traders:ranking"], typing.Any]
+WsSubscribeTraderRankingCommandTopic = typing.Union[
+    typing.Literal["traders:ranking"], typing.Any
+]

@@ -2,4 +2,6 @@
 
 import typing
 
-PolymarketPositionStatus = typing.Union[typing.Literal["OPEN", "CLOSED", "REDEEMABLE"], typing.Any]
+PolymarketPositionStatus = typing.Union[
+    typing.Literal["OPEN", "CLOSED", "REDEEMABLE"], typing.Any
+]

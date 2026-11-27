@@ -2,4 +2,6 @@
 
 import typing
 
-WsSubscribeUserProfileCommandType = typing.Union[typing.Literal["subscribe"], typing.Any]
+WsSubscribeUserProfileCommandType = typing.Union[
+    typing.Literal["subscribe"], typing.Any
+]

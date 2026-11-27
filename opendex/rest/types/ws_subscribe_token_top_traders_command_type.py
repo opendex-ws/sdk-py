@@ -2,4 +2,6 @@
 
 import typing
 
-WsSubscribeTokenTopTradersCommandType = typing.Union[typing.Literal["subscribe"], typing.Any]
+WsSubscribeTokenTopTradersCommandType = typing.Union[
+    typing.Literal["subscribe"], typing.Any
+]

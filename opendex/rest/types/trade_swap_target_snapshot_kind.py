@@ -2,4 +2,6 @@
 
 import typing
 
-TradeSwapTargetSnapshotKind = typing.Union[typing.Literal["TAKE_PROFIT", "STOP_LOSS"], typing.Any]
+TradeSwapTargetSnapshotKind = typing.Union[
+    typing.Literal["TAKE_PROFIT", "STOP_LOSS"], typing.Any
+]

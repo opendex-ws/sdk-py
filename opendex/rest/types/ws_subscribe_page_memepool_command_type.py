@@ -2,4 +2,6 @@
 
 import typing
 
-WsSubscribePageMemepoolCommandType = typing.Union[typing.Literal["subscribe"], typing.Any]
+WsSubscribePageMemepoolCommandType = typing.Union[
+    typing.Literal["subscribe"], typing.Any
+]

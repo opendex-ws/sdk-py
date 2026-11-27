@@ -2,4 +2,6 @@
 
 import typing
 
-WsBroadcastTradeTargetMetUserTradeUpdateEventMetaTradeUpdate = typing.Union[typing.Literal["TARGET_MET"], typing.Any]
+WsBroadcastTradeTargetMetUserTradeUpdateEventMetaTradeUpdate = typing.Union[
+    typing.Literal["TARGET_MET"], typing.Any
+]

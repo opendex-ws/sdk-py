@@ -2,4 +2,7 @@
 
 import typing
 
-TgActionKind = typing.Union[typing.Literal["USER_JOINED_CHAT", "USER_LEFT_CHAT", "CHAT_TITLE_WAS_EDITED"], typing.Any]
+TgActionKind = typing.Union[
+    typing.Literal["USER_JOINED_CHAT", "USER_LEFT_CHAT", "CHAT_TITLE_WAS_EDITED"],
+    typing.Any,
+]

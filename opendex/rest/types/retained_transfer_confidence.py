@@ -2,4 +2,6 @@
 
 import typing
 
-RetainedTransferConfidence = typing.Union[typing.Literal["low", "medium", "high"], typing.Any]
+RetainedTransferConfidence = typing.Union[
+    typing.Literal["low", "medium", "high"], typing.Any
+]

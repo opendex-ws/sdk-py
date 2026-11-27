@@ -2,4 +2,6 @@
 
 import typing
 
-WsUpdateSourceRankingAllCommandSource = typing.Union[typing.Literal["ranking.all"], typing.Any]
+WsUpdateSourceRankingAllCommandSource = typing.Union[
+    typing.Literal["ranking.all"], typing.Any
+]

@@ -2,4 +2,6 @@
 
 import typing
 
-MarketplaceMetricState = typing.Union[typing.Literal["PENDING", "READY", "STALE", "UNAVAILABLE"], typing.Any]
+MarketplaceMetricState = typing.Union[
+    typing.Literal["PENDING", "READY", "STALE", "UNAVAILABLE"], typing.Any
+]

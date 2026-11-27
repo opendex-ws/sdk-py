@@ -2,4 +2,6 @@
 
 import typing
 
-WsBroadcastTokenMigrationEventEvent = typing.Union[typing.Literal["TOKEN_MIGRATION"], typing.Any]
+WsBroadcastTokenMigrationEventEvent = typing.Union[
+    typing.Literal["TOKEN_MIGRATION"], typing.Any
+]

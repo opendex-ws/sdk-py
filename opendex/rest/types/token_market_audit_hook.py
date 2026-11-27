@@ -2,4 +2,6 @@
 
 import typing
 
-TokenMarketAuditHook = typing.Union[typing.Literal["NONE", "UNKNOWN", "SAFE", "UNSAFE"], typing.Any]
+TokenMarketAuditHook = typing.Union[
+    typing.Literal["NONE", "UNKNOWN", "SAFE", "UNSAFE"], typing.Any
+]

@@ -2,4 +2,6 @@
 
 import typing
 
-TradeWsErrorMetaTradeUpdate = typing.Union[typing.Literal["TRADE_UPDATE_ERROR"], typing.Any]
+TradeWsErrorMetaTradeUpdate = typing.Union[
+    typing.Literal["TRADE_UPDATE_ERROR"], typing.Any
+]

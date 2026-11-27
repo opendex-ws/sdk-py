@@ -2,4 +2,6 @@
 
 import typing
 
-WsBroadcastRingsFeedRowEventEvent = typing.Union[typing.Literal["RINGS_FEED_ROW"], typing.Any]
+WsBroadcastRingsFeedRowEventEvent = typing.Union[
+    typing.Literal["RINGS_FEED_ROW"], typing.Any
+]

@@ -2,4 +2,6 @@
 
 import typing
 
-WsUpdateSourceReferralCodeCommandType = typing.Union[typing.Literal["update_source"], typing.Any]
+WsUpdateSourceReferralCodeCommandType = typing.Union[
+    typing.Literal["update_source"], typing.Any
+]

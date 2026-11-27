@@ -3,5 +3,14 @@
 import typing
 
 WalletTransferEventTransactionActivity = typing.Union[
-    typing.Literal["transfer", "swap", "liquidity", "stake", "bridge", "program_interaction", "unknown"], typing.Any
+    typing.Literal[
+        "transfer",
+        "swap",
+        "liquidity",
+        "stake",
+        "bridge",
+        "program_interaction",
+        "unknown",
+    ],
+    typing.Any,
 ]

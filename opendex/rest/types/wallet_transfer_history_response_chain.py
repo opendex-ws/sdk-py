@@ -2,4 +2,6 @@
 
 import typing
 
-WalletTransferHistoryResponseChain = typing.Union[typing.Literal["SOL", "RH"], typing.Any]
+WalletTransferHistoryResponseChain = typing.Union[
+    typing.Literal["SOL", "RH"], typing.Any
+]

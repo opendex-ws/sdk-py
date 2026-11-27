@@ -2,4 +2,6 @@
 
 import typing
 
-CustomSignalGeneratedCallerNameSchemaType = typing.Union[typing.Literal["string"], typing.Any]
+CustomSignalGeneratedCallerNameSchemaType = typing.Union[
+    typing.Literal["string"], typing.Any
+]

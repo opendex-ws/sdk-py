@@ -2,4 +2,6 @@
 
 import typing
 
-TradeTargetResponseConfigZeroKind = typing.Union[typing.Literal["TAKE_PROFIT"], typing.Any]
+TradeTargetResponseConfigZeroKind = typing.Union[
+    typing.Literal["TAKE_PROFIT"], typing.Any
+]

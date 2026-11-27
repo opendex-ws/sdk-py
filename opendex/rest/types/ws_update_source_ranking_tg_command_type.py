@@ -2,4 +2,6 @@
 
 import typing
 
-WsUpdateSourceRankingTgCommandType = typing.Union[typing.Literal["update_source"], typing.Any]
+WsUpdateSourceRankingTgCommandType = typing.Union[
+    typing.Literal["update_source"], typing.Any
+]
