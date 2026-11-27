@@ -1,8 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
 [project]
 name = "opendex"
-version = "0.1.0"
+version = "1.0.0"
 description = "OpenDEX REST and realtime SDK"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "OpenDEX" }]
 requires-python = ">=3.10"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
 dependencies = [
     "httpx>=0.27",
     "pydantic>=2",
@@ -15,7 +30,8 @@ websockets = ["websockets>=12"]
 [project.urls]
 Homepage = "https://github.com/opendex-ws/sdk-python"
 Repository = "https://github.com/opendex-ws/sdk-python"
-Documentation = "https://docs.opendex.ws"
+Documentation = "https://docs.opendex.ws/docs/sdk/python"
+Issues = "https://github.com/opendex-ws/sdk-python/issues"
 
 [tool.setuptools.packages.find]
 include = ["opendex*"]
