@@ -223,30 +223,30 @@ def subscribe_page_bots(session: RealtimeSession, params: BotsPageRequest | None
         "params": payload,
     }))
 
-def subscribe_page_memepool(session: RealtimeSession, params: MemepoolPageRequest | None = None) -> Handle[Union[ScannerTokensSnapshot, ScannerItemsUpdate]]:
+def subscribe_page_memepool(session: RealtimeSession, params: MemepoolPageRequest | None = None) -> Handle[Union[ScannerListResponse, ScannerItemsUpdate]]:
     topic = "page:memepool"
     payload = dict(params or {})
-    return cast(Handle[Union[ScannerTokensSnapshot, ScannerItemsUpdate]], session.subscribe({
+    return cast(Handle[Union[ScannerListResponse, ScannerItemsUpdate]], session.subscribe({
         "id": session.next_handle_id(topic),
         "topic": topic,
         "keyParams": {key: value for key, value in payload.items() if key not in CURSOR_FIELDS},
         "params": payload,
     }))
 
-def subscribe_page_scanner(session: RealtimeSession, params: ScannerPageRequest | None = None) -> Handle[Union[ScannerTokensSnapshot, ScannerItemsUpdate]]:
+def subscribe_page_scanner(session: RealtimeSession, params: ScannerPageRequest | None = None) -> Handle[Union[ScannerListResponse, ScannerItemsUpdate]]:
     topic = "page:scanner"
     payload = dict(params or {})
-    return cast(Handle[Union[ScannerTokensSnapshot, ScannerItemsUpdate]], session.subscribe({
+    return cast(Handle[Union[ScannerListResponse, ScannerItemsUpdate]], session.subscribe({
         "id": session.next_handle_id(topic),
         "topic": topic,
         "keyParams": {key: value for key, value in payload.items() if key not in CURSOR_FIELDS},
         "params": payload,
     }))
 
-def subscribe_page_search(session: RealtimeSession, params: SearchPageRequest | None = None) -> Handle[Union[ScannerTokensSnapshot, ScannerItemsUpdate]]:
+def subscribe_page_search(session: RealtimeSession, params: SearchPageRequest | None = None) -> Handle[Union[ScannerListResponse, ScannerItemsUpdate]]:
     topic = "page:search"
     payload = dict(params or {})
-    return cast(Handle[Union[ScannerTokensSnapshot, ScannerItemsUpdate]], session.subscribe({
+    return cast(Handle[Union[ScannerListResponse, ScannerItemsUpdate]], session.subscribe({
         "id": session.next_handle_id(topic),
         "topic": topic,
         "keyParams": {key: value for key, value in payload.items() if key not in CURSOR_FIELDS},
@@ -373,20 +373,20 @@ def bootstrap_rings_feed(session: RealtimeSession, params: RingsFeedFilterParams
         "params": payload,
     }, fetch, operation_id=operation_id, snapshot_params=snapshot_params, select=select, retries=retries))
 
-def subscribe_scanner_lookup(session: RealtimeSession, params: ScannerLookupSubscriptionParams) -> Handle[Union[ScannerTokensSnapshot, ScannerItemsUpdate]]:
+def subscribe_scanner_lookup(session: RealtimeSession, params: ScannerLookupSubscriptionParams) -> Handle[Union[ScannerListResponse, ScannerItemsUpdate]]:
     topic = "scanner:lookup"
     payload = dict(params)
-    return cast(Handle[Union[ScannerTokensSnapshot, ScannerItemsUpdate]], session.subscribe({
+    return cast(Handle[Union[ScannerListResponse, ScannerItemsUpdate]], session.subscribe({
         "id": session.next_handle_id(topic),
         "topic": topic,
         "keyParams": {key: value for key, value in payload.items() if key not in CURSOR_FIELDS},
         "params": payload,
     }))
 
-def bootstrap_scanner_lookup(session: RealtimeSession, params: ScannerLookupSubscriptionParams, *, fetch: Any = None, operation_id: str | None = None, snapshot_params: Dict[str, Any] | None = None, select: Any = None, retries: int | None = None) -> Handle[Union[ScannerTokensSnapshot, ScannerItemsUpdate]]:
+def bootstrap_scanner_lookup(session: RealtimeSession, params: ScannerLookupSubscriptionParams, *, fetch: Any = None, operation_id: str | None = None, snapshot_params: Dict[str, Any] | None = None, select: Any = None, retries: int | None = None) -> Handle[Union[ScannerListResponse, ScannerItemsUpdate]]:
     topic = "scanner:lookup"
     payload = dict(params)
-    return cast(Handle[Union[ScannerTokensSnapshot, ScannerItemsUpdate]], session.subscribe_with_snapshot({
+    return cast(Handle[Union[ScannerListResponse, ScannerItemsUpdate]], session.subscribe_with_snapshot({
         "id": session.next_handle_id(topic),
         "topic": topic,
         "keyParams": {key: value for key, value in payload.items() if key not in CURSOR_FIELDS},
@@ -413,40 +413,40 @@ def bootstrap_scanner_stats(session: RealtimeSession, params: ScannerStatsSubscr
         "params": payload,
     }, fetch, operation_id=operation_id, snapshot_params=snapshot_params, select=select, retries=retries))
 
-def subscribe_scanner_tokens(session: RealtimeSession, params: ScannerTokensSubscriptionParams | None = None) -> Handle[Union[ScannerTokensSnapshot, ScannerItemsUpdate]]:
+def subscribe_scanner_tokens(session: RealtimeSession, params: ScannerTokensSubscriptionParams | None = None) -> Handle[Union[ScannerListResponse, ScannerItemsUpdate]]:
     topic = "scanner:tokens"
     payload = dict(params or {})
-    return cast(Handle[Union[ScannerTokensSnapshot, ScannerItemsUpdate]], session.subscribe({
+    return cast(Handle[Union[ScannerListResponse, ScannerItemsUpdate]], session.subscribe({
         "id": session.next_handle_id(topic),
         "topic": topic,
         "keyParams": {key: value for key, value in payload.items() if key not in CURSOR_FIELDS},
         "params": payload,
     }))
 
-def bootstrap_scanner_tokens(session: RealtimeSession, params: ScannerTokensSubscriptionParams | None = None, *, fetch: Any = None, operation_id: str | None = None, snapshot_params: Dict[str, Any] | None = None, select: Any = None, retries: int | None = None) -> Handle[Union[ScannerTokensSnapshot, ScannerItemsUpdate]]:
+def bootstrap_scanner_tokens(session: RealtimeSession, params: ScannerTokensSubscriptionParams | None = None, *, fetch: Any = None, operation_id: str | None = None, snapshot_params: Dict[str, Any] | None = None, select: Any = None, retries: int | None = None) -> Handle[Union[ScannerListResponse, ScannerItemsUpdate]]:
     topic = "scanner:tokens"
     payload = dict(params or {})
-    return cast(Handle[Union[ScannerTokensSnapshot, ScannerItemsUpdate]], session.subscribe_with_snapshot({
+    return cast(Handle[Union[ScannerListResponse, ScannerItemsUpdate]], session.subscribe_with_snapshot({
         "id": session.next_handle_id(topic),
         "topic": topic,
         "keyParams": {key: value for key, value in payload.items() if key not in CURSOR_FIELDS},
         "params": payload,
     }, fetch, operation_id=operation_id, snapshot_params=snapshot_params, select=select, retries=retries))
 
-def subscribe_scanner_trenches(session: RealtimeSession, params: ScannerTrenchesSubscriptionParams | None = None) -> Handle[Union[ScannerTokensSnapshot, ScannerItemsUpdate]]:
+def subscribe_scanner_trenches(session: RealtimeSession, params: ScannerTrenchesSubscriptionParams | None = None) -> Handle[Union[ScannerListResponse, ScannerItemsUpdate]]:
     topic = "scanner:trenches"
     payload = dict(params or {})
-    return cast(Handle[Union[ScannerTokensSnapshot, ScannerItemsUpdate]], session.subscribe({
+    return cast(Handle[Union[ScannerListResponse, ScannerItemsUpdate]], session.subscribe({
         "id": session.next_handle_id(topic),
         "topic": topic,
         "keyParams": {key: value for key, value in payload.items() if key not in CURSOR_FIELDS},
         "params": payload,
     }))
 
-def bootstrap_scanner_trenches(session: RealtimeSession, params: ScannerTrenchesSubscriptionParams | None = None, *, fetch: Any = None, operation_id: str | None = None, snapshot_params: Dict[str, Any] | None = None, select: Any = None, retries: int | None = None) -> Handle[Union[ScannerTokensSnapshot, ScannerItemsUpdate]]:
+def bootstrap_scanner_trenches(session: RealtimeSession, params: ScannerTrenchesSubscriptionParams | None = None, *, fetch: Any = None, operation_id: str | None = None, snapshot_params: Dict[str, Any] | None = None, select: Any = None, retries: int | None = None) -> Handle[Union[ScannerListResponse, ScannerItemsUpdate]]:
     topic = "scanner:trenches"
     payload = dict(params or {})
-    return cast(Handle[Union[ScannerTokensSnapshot, ScannerItemsUpdate]], session.subscribe_with_snapshot({
+    return cast(Handle[Union[ScannerListResponse, ScannerItemsUpdate]], session.subscribe_with_snapshot({
         "id": session.next_handle_id(topic),
         "topic": topic,
         "keyParams": {key: value for key, value in payload.items() if key not in CURSOR_FIELDS},
