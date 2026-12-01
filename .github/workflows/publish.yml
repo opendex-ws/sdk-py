@@ -21,9 +21,6 @@ jobs:
       - run: pip install build twine
       - run: python -m build
       - run: twine check dist/*
-      # Trusted publishing: configure the publisher on PyPI for this repo and
-      # workflow, then remove the `password` line below. Otherwise set the
-      # PYPI_TOKEN secret.
+      # Trusted publishing: PyPI verifies this workflow's OIDC identity. The
+      # pending publisher for `opendex` is registered for opendex-ws/sdk-py.
       - uses: pypa/gh-action-pypi-publish@release/v1
-        with:
-          password: ${{ secrets.PYPI_TOKEN }}
