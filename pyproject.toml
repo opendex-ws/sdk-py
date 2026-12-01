@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "opendex"
-version = "1.0.0"
+version = "1.0.1"
 description = "OpenDEX REST and realtime SDK"
 readme = "README.md"
 license = { text = "MIT" }
@@ -28,9 +28,8 @@ dependencies = [
 websockets = ["websockets>=12"]
 
 [project.urls]
-Homepage = "https://github.com/opendex-ws/sdk-py"
+Homepage = "https://portal.opendex.ws/docs/sdk/python"
 Repository = "https://github.com/opendex-ws/sdk-py"
-Documentation = "https://docs.opendex.ws/docs/sdk/python"
 Issues = "https://github.com/opendex-ws/sdk-py/issues"
 
 [tool.setuptools.packages.find]
